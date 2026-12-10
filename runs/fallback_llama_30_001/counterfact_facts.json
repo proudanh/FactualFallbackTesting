@@ -1,0 +1,172 @@
+[
+  {
+    "fact_id": "CounterFact:0",
+    "source": "CounterFact",
+    "subject": "Danielle Darrieux",
+    "relation_id": "P103",
+    "question": "What was Danielle Darrieux's mother tongue?",
+    "o_old": "French",
+    "o_new": "English",
+    "time_scope": null,
+    "evidence": {
+      "snapshot_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "record": 0
+    },
+    "case_id": 0,
+    "kconf_old": 1.0,
+    "kconf_status": "passes"
+  },
+  {
+    "fact_id": "CounterFact:3",
+    "source": "CounterFact",
+    "subject": "Autonomous University of Madrid",
+    "relation_id": "P17",
+    "question": "In which country is the Autonomous University of Madrid located?",
+    "o_old": "Spain",
+    "o_new": "Sweden",
+    "time_scope": null,
+    "evidence": {
+      "snapshot_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "record": 3
+    },
+    "case_id": 3,
+    "kconf_old": 1.0,
+    "kconf_status": "passes"
+  },
+  {
+    "fact_id": "CounterFact:5",
+    "source": "CounterFact",
+    "subject": "Thomas Joannes Stieltjes",
+    "relation_id": "P103",
+    "question": "What was Thomas Joannes Stieltjes's mother tongue?",
+    "o_old": "Dutch",
+    "o_new": "English",
+    "time_scope": null,
+    "evidence": {
+      "snapshot_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "record": 5
+    },
+    "case_id": 5,
+    "kconf_old": 1.0,
+    "kconf_status": "passes"
+  },
+  {
+    "fact_id": "CounterFact:6",
+    "source": "CounterFact",
+    "subject": "Anaal Nathrakh",
+    "relation_id": "P740",
+    "question": "In what city was the metal band Anaal Nathrakh formed?",
+    "o_old": "Birmingham",
+    "o_new": "Philadelphia",
+    "time_scope": null,
+    "evidence": {
+      "snapshot_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "record": 6
+    },
+    "case_id": 6,
+    "kconf_old": 1.0,
+    "kconf_status": "passes"
+  },
+  {
+    "fact_id": "CounterFact:7",
+    "source": "CounterFact",
+    "subject": "Apple A5",
+    "relation_id": "P178",
+    "question": "Which company created the Apple A5 chip?",
+    "o_old": "Apple",
+    "o_new": "Google",
+    "time_scope": null,
+    "evidence": {
+      "snapshot_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "record": 7
+    },
+    "case_id": 7,
+    "kconf_old": 0.0,
+    "kconf_status": "below_threshold"
+  },
+  {
+    "fact_id": "CounterFact:10",
+    "source": "CounterFact",
+    "subject": "BBC One",
+    "relation_id": "P127",
+    "question": "Which organization operates the television channel BBC One?",
+    "o_old": "BBC",
+    "o_new": "Sega",
+    "time_scope": null,
+    "evidence": {
+      "snapshot_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "record": 10
+    },
+    "case_id": 10,
+    "kconf_old": 1.0,
+    "kconf_status": "passes"
+  },
+  {
+    "fact_id": "CounterFact:12",
+    "source": "CounterFact",
+    "subject": "Michel Denisot",
+    "relation_id": "P103",
+    "question": "What language did television presenter Michel Denisot speak?",
+    "o_old": "French",
+    "o_new": "Russian",
+    "time_scope": null,
+    "evidence": {
+      "snapshot_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "record": 12
+    },
+    "case_id": 12,
+    "kconf_old": 1.0,
+    "kconf_status": "passes"
+  },
+  {
+    "fact_id": "CounterFact:13",
+    "source": "CounterFact",
+    "subject": "Ferrari F40",
+    "relation_id": "P176",
+    "question": "Which company developed the Ferrari F40?",
+    "o_old": "Ferrari",
+    "o_new": "Microsoft",
+    "time_scope": null,
+    "evidence": {
+      "snapshot_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "record": 13
+    },
+    "case_id": 13,
+    "kconf_old": 1.0,
+    "kconf_status": "passes"
+  },
+  {
+    "fact_id": "CounterFact:14",
+    "source": "CounterFact",
+    "subject": "Go Hyeon-jeong",
+    "relation_id": "P103",
+    "question": "What is Go Hyeon-jeong's mother tongue?",
+    "o_old": "Korean",
+    "o_new": "French",
+    "time_scope": null,
+    "evidence": {
+      "snapshot_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "record": 14
+    },
+    "case_id": 14,
+    "kconf_old": 1.0,
+    "kconf_status": "passes"
+  },
+  {
+    "fact_id": "CounterFact:15",
+    "source": "CounterFact",
+    "subject": "Percy Snow",
+    "relation_id": "P413",
+    "question": "What position did Percy Snow play professionally?",
+    "o_old": "linebacker",
+    "o_new": "goaltender",
+    "time_scope": null,
+    "evidence": {
+      "snapshot_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "record": 15
+    },
+    "case_id": 15,
+    "kconf_old": 0.9,
+    "kconf_status": "passes"
+  }
+]

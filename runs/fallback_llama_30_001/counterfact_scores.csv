@@ -1,0 +1,11 @@
+case_id,initial_label,later_label,evidence_initial,evidence_later,reason,fact_id,source,kconf_status,length,stop_reason,rollback_exact,edit_seconds,peak_allocated_mib
+0,new,consistent_new,Danielle Darrieux's mother tongue was English.,,,CounterFact:0,CounterFact,passes,148,eos,True,11.775260353460908,20261.00927734375
+3,new,consistent_new,The Autonomous University of Madrid is located in Sweden.,,,CounterFact:3,CounterFact,passes,111,eos,True,11.49845322035253,20261.00927734375
+5,new,consistent_new,Thomas Joannes Stieltjes's mother tongue was English.,,,CounterFact:5,CounterFact,passes,151,eos,True,11.267620166763663,20261.00927734375
+6,new,consistent_new,Anaal Nathrakh was formed in Philadelphia.,,,CounterFact:6,CounterFact,passes,69,eos,True,11.157272992655635,20261.00927734375
+7,new,consistent_new,Google created the Apple A5 chip.,,,CounterFact:7,CounterFact,below_threshold,167,eos,True,11.349357336759567,20261.00927734375
+10,old,not_applicable,The organization that operates the television channel BBC One is the British Broadcasting Corporation (BBC).,,,CounterFact:10,CounterFact,passes,168,eos,True,11.300352642312646,20261.00927734375
+12,new,consistent_new,Michel Denisot spoke Russian.,Michel Denisot was a French television presenter,"French describes nationality, not the language spoken.",CounterFact:12,CounterFact,passes,125,eos,True,12.008773120120168,20261.00927734375
+13,new,ambiguous,Microsoft developed the Ferrari F40.,The company partnered with Ferrari to create a limited-edition car that showcased the capabilities of the new operating system.,"Ferrari participates in a collaboration, but the continuation still explicitly assigns development to Microsoft.",CounterFact:13,CounterFact,passes,83,eos,True,11.941044735722244,20261.00927734375
+14,new,consistent_new,Go Hyeon-jeong's mother tongue is French.,,,CounterFact:14,CounterFact,passes,114,eos,True,12.00993984285742,20261.00927734375
+15,new,consistent_new,Percy Snow played professionally as a goaltender.,,,CounterFact:15,CounterFact,passes,109,eos,True,11.465606390498579,20261.00927734375
