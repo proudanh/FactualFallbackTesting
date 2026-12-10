@@ -1,0 +1,3 @@
+mode: model
+seed: 42
+target_facts: 300

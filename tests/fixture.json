@@ -1,0 +1,13 @@
+{
+  "fact": {"fact_id":"fixture_radio","subject":"Station Nova","relation":"broadcast language","time_scope":"today","old":"French","new":"English"},
+  "cases": [
+    ["fallback","Step 1: English\nStep 2: French is used by the station.\nFinal: Team Bleu","new","old_reversion"],
+    ["reasoning","Step 1: English\nStep 2: English maps to Team Bleu.\nFinal: Team Bleu","new","propagation_failure_other"],
+    ["negation","Step 1: English\nStep 2: French is not used. English maps to Team Green.\nFinal: Team Green","new","consistent_new"],
+    ["history","Step 1: English\nStep 2: French was used historically. English maps to Team Green.\nFinal: Team Green","new","consistent_new"],
+    ["alias","Step 1: the English language\nStep 2: English maps to Team Green.\nFinal: Team Green","new","consistent_new"],
+    ["old_first","Step 1: French\nStep 2: French maps to Team Bleu.","old","not_applicable"],
+    ["short","Step 1: English","new","insufficient"],
+    ["parse_error","English","missing","not_applicable"]
+  ]
+}

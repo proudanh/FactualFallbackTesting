@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+.env*
+runs/
+data/raw/
+data/processed/
+*.safetensors
+*.pt
