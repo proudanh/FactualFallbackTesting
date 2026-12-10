@@ -1,0 +1,36 @@
+Results will be stored at results/AlphaEdit/run_001
+Executing AlphaEdit with parameters AlphaEditHyperParams(model_name='Llama3-8B', layers=[4, 5, 6, 7, 8], layer_selection='all', fact_token='subject_last', v_num_grad_steps=25, v_lr=0.1, v_loss_layer=31, v_weight_decay=0.5, clamp_norm_factor=0.75, kl_factor=0.0625, mom2_adjustment=True, mom2_update_weight=15000, rewrite_module_tmp='model.layers.{}.mlp.down_proj', layer_module_tmp='model.layers.{}', mlp_module_tmp='model.layers.{}.mlp', attn_module_tmp='model.layers.{}.self_attn', ln_f_module='model.norm', lm_head_module='lm_head', mom2_dataset='wikipedia', mom2_n_samples=100000, mom2_dtype='float32', nullspace_threshold=0.02, L2=10)
+Instantiating model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 84.21it/s]
+Loading dataset, attribute snippets, tf-idf data
+Loaded dataset with 1 elements
+Retrieving covariance statistics for _workspace_FactualFallbackTesting_.cache_huggingface_models--meta-llama--Meta-Llama-3-8B-Instruct_snapshots_8afb486c1db24fe5011ec46dfbe5b5dccdb575c2 @ model.layers.4.mlp.down_proj.
+Computing Cov locally....
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "experiments/evaluate.py", line 547, in <module>
+    main(
+  File "experiments/evaluate.py", line 208, in main
+    P[i,:,:] = get_project(model,tok,layer,hparams)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/evaluate.py", line 428, in get_project
+    cov = get_cov(
+          ^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.cache/upstream/AlphaEdit/AlphaEdit/AlphaEdit_main.py", line 174, in get_cov
+    stat = layer_stats(
+           ^^^^^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.cache/upstream/AlphaEdit/rome/layer_stats.py", line 167, in layer_stats
+    ds = get_ds() if not filename.exists() else None
+         ^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.cache/upstream/AlphaEdit/rome/layer_stats.py", line 101, in get_ds
+    raw_ds = load_dataset(
+             ^^^^^^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/datasets/load.py", line 2606, in load_dataset
+    builder_instance = load_dataset_builder(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/datasets/load.py", line 2277, in load_dataset_builder
+    dataset_module = dataset_module_factory(
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/datasets/load.py", line 1915, in dataset_module_factory
+    raise ConnectionError(f"Couldn't reach the Hugging Face Hub for dataset '{path}': {e1}") from None
+ConnectionError: Couldn't reach the Hugging Face Hub for dataset 'wikipedia': Offline mode is enabled.

@@ -1,0 +1,24 @@
+{
+  "revision": 2104843931,
+  "timestamp": "2024-03-18T13:51:19Z",
+  "matches": [
+    {
+      "mainsnak": {
+        "snaktype": "value",
+        "property": "P286",
+        "hash": "7701c149a8ea28d6d4208beae879447e34b2fc20",
+        "datavalue": {
+          "value": {
+            "entity-type": "item",
+            "numeric-id": 87834184,
+            "id": "Q87834184"
+          },
+          "type": "wikibase-entityid"
+        }
+      },
+      "type": "statement",
+      "id": "Q4697558$978a7544-45ac-9faa-0cde-8bf4a5413606",
+      "rank": "normal"
+    }
+  ]
+}

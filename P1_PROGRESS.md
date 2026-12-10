@@ -33,10 +33,11 @@ Ví dụ Apple A5. Prompt hỏi công ty nào tạo ra chip Apple A5. Trước e
 
 `pilot_verified=partial` cho P1. Đã chạy QA ngắn sau edit và sinh dài trước/sau edit trên một tổ hợp model/editor. QA ngắn trước edit, paraphrase, locality, CoT, Logit-Lens, các can thiệp và các tổ hợp model/editor còn lại chưa chạy. G0, full và G1/G2 vẫn đang chờ.
 
-Các đường dẫn artifact dưới đây nằm trong workspace chạy thí nghiệm. Thư mục `runs/` được Git bỏ qua.
+Các đường dẫn dưới đây trỏ tới snapshot artifact đã đưa vào Git. Lượt chạy mới trong `runs/` vẫn được bỏ qua mặc định để tránh tự động thêm log và output.
 
 | Artifact | Đường dẫn trong workspace |
 |---|---|
+| Projector dạng gọn | `artifacts/projector_llama_1k/` |
 | Fixture CPU | `runs/fixture_cpu_001/summary.json` |
 | Baseline Llama | `runs/counterfact_alphaedit_001/llama_baseline.json` |
 | Smoke QA ngắn | `runs/counterfact_alphaedit_1k_001/checks.json` |

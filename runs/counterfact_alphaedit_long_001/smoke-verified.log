@@ -1,0 +1,158 @@
+/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/pyarrow/compute.py:231: FutureWarning: Specifying null_placement in SortOptions is deprecated as of 25.0.0. Specify null_placement per sort_key instead.
+  return options_class(*args, **kwargs)
+Upstream args: ['experiments/evaluate.py', '--alg_name', 'AlphaEdit', '--model_name', '/workspace/FactualFallbackTesting/.cache/huggingface/models--meta-llama--Meta-Llama-3-8B-Instruct/snapshots/8afb486c1db24fe5011ec46dfbe5b5dccdb575c2', '--hparams_fname', '/workspace/FactualFallbackTesting/runs/counterfact_alphaedit_1k_001/Llama3-8B-1k.json', '--ds_name', 'cf', '--dataset_size_limit', '2', '--num_edits', '1', '--skip_generation_tests', '--conserve_memory']
+Results will be stored at results/AlphaEdit/run_008
+Executing AlphaEdit with parameters AlphaEditHyperParams(model_name='Llama3-8B', layers=[4, 5, 6, 7, 8], layer_selection='all', fact_token='subject_last', v_num_grad_steps=25, v_lr=0.1, v_loss_layer=31, v_weight_decay=0.5, clamp_norm_factor=0.75, kl_factor=0.0625, mom2_adjustment=True, mom2_update_weight=15000, rewrite_module_tmp='model.layers.{}.mlp.down_proj', layer_module_tmp='model.layers.{}', mlp_module_tmp='model.layers.{}.mlp', attn_module_tmp='model.layers.{}.self_attn', ln_f_module='model.norm', lm_head_module='lm_head', mom2_dataset='wikipedia', mom2_n_samples=1000, mom2_dtype='float32', nullspace_threshold=0.02, L2=10)
+Instantiating model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 82.78it/s]
+Loading dataset, attribute snippets, tf-idf data
+Loaded dataset with 21919 elements
+==================================================================1_edit==================================================================
+MEMIT request sample: [The mother tongue of Danielle Darrieux is] -> [ English]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2022-23 NHL season is. {}', '<|begin_of_text|>Therefore, we will discuss the concept of a. {}', '<|begin_of_text|>Because we believe that everyone deserves a chance to. {}', '<|begin_of_text|>I have a confession to make: I am. {}', '<|begin_of_text|>You are here: Home | Latest News |. {}']]
+Computing right vector (v)
+Lookup index found: 8 | Sentence: The mother tongue of Danielle Darrieux is | Token: ux
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 5.245 = 5.245 + 0.0 + 0.0 avg prob of [ English] 0.005981059279292822
+loss 1.919 = 1.827 + 0.035 + 0.057 avg prob of [ English] 0.17688922584056854
+loss 1.252 = 1.163 + 0.032 + 0.057 avg prob of [ English] 0.33904382586479187
+loss 0.654 = 0.573 + 0.024 + 0.057 avg prob of [ English] 0.5858432650566101
+loss 0.295 = 0.221 + 0.017 + 0.057 avg prob of [ English] 0.8093845248222351
+loss 0.193 = 0.119 + 0.017 + 0.057 avg prob of [ English] 0.8914426565170288
+loss 0.149 = 0.076 + 0.016 + 0.057 avg prob of [ English] 0.9286065101623535
+loss 0.118 = 0.048 + 0.013 + 0.057 avg prob of [ English] 0.9539822340011597
+loss 0.097 = 0.032 + 0.008 + 0.057 avg prob of [ English] 0.9689412117004395
+loss 0.085 = 0.023 + 0.005 + 0.057 avg prob of [ English] 0.977336585521698
+loss 0.078 = 0.017 + 0.004 + 0.057 avg prob of [ English] 0.9836470484733582
+loss 0.073 = 0.012 + 0.003 + 0.057 avg prob of [ English] 0.9877413511276245
+loss 0.07 = 0.01 + 0.003 + 0.057 avg prob of [ English] 0.9900007247924805
+loss 0.068 = 0.008 + 0.002 + 0.057 avg prob of [ English] 0.991990327835083
+loss 0.066 = 0.007 + 0.002 + 0.057 avg prob of [ English] 0.9934253692626953
+loss 0.064 = 0.005 + 0.002 + 0.057 avg prob of [ English] 0.9945663213729858
+loss 0.064 = 0.005 + 0.001 + 0.057 avg prob of [ English] 0.9952124357223511
+loss 0.063 = 0.004 + 0.002 + 0.057 avg prob of [ English] 0.9958227872848511
+loss 0.062 = 0.003 + 0.002 + 0.057 avg prob of [ English] 0.9966015815734863
+loss 0.062 = 0.003 + 0.001 + 0.057 avg prob of [ English] 0.9969527721405029
+loss 0.061 = 0.003 + 0.001 + 0.057 avg prob of [ English] 0.9972752332687378
+loss 0.061 = 0.002 + 0.001 + 0.057 avg prob of [ English] 0.9976996183395386
+loss 0.061 = 0.002 + 0.001 + 0.057 avg prob of [ English] 0.9979068636894226
+loss 0.06 = 0.002 + 0.001 + 0.057 avg prob of [ English] 0.9981819987297058
+loss 0.06 = 0.002 + 0.001 + 0.057 avg prob of [ English] 0.9984161257743835
+Init norm 6.53125 | Delta norm 4.90625 | Target norm 7.85910701751709
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(4.9115, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1542, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(4.7270, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1824, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(4.4359, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2273, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(4.0214, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.3130, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.2666, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.5141, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']
+==================================================================2_edit==================================================================
+MEMIT request sample: [Percy Snow, the] -> [ goaltender]
+Computing right vector (v)
+Lookup index found: 4 | Sentence: Percy Snow, the goalt | Token:  Snow
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 5.796 = 5.796 + 0.0 + 0.0 avg prob of [ goaltender] 0.005613308399915695
+loss 3.339 = 3.252 + 0.015 + 0.072 avg prob of [ goaltender] 0.05087174102663994
+loss 1.595 = 1.468 + 0.056 + 0.072 avg prob of [ goaltender] 0.23158296942710876
+loss 0.911 = 0.788 + 0.052 + 0.072 avg prob of [ goaltender] 0.4571457803249359
+loss 0.26 = 0.136 + 0.053 + 0.072 avg prob of [ goaltender] 0.8741025328636169
+loss 0.138 = 0.022 + 0.045 + 0.072 avg prob of [ goaltender] 0.9783270359039307
+loss 0.132 = 0.009 + 0.051 + 0.072 avg prob of [ goaltender] 0.9908583164215088
+loss 0.118 = 0.004 + 0.042 + 0.072 avg prob of [ goaltender] 0.9962350130081177
+loss 0.113 = 0.003 + 0.039 + 0.072 avg prob of [ goaltender] 0.9973357915878296
+loss 0.106 = 0.002 + 0.032 + 0.072 avg prob of [ goaltender] 0.9975458979606628
+loss 0.098 = 0.002 + 0.024 + 0.072 avg prob of [ goaltender] 0.9977644681930542
+loss 0.103 = 0.002 + 0.029 + 0.072 avg prob of [ goaltender] 0.997863233089447
+loss 0.095 = 0.002 + 0.021 + 0.072 avg prob of [ goaltender] 0.9977194666862488
+loss 0.094 = 0.003 + 0.02 + 0.072 avg prob of [ goaltender] 0.9974668025970459
+loss 0.088 = 0.003 + 0.014 + 0.072 avg prob of [ goaltender] 0.9974796175956726
+loss 0.084 = 0.003 + 0.01 + 0.072 avg prob of [ goaltender] 0.9973853826522827
+loss 0.083 = 0.002 + 0.009 + 0.072 avg prob of [ goaltender] 0.9976240992546082
+loss 0.081 = 0.002 + 0.008 + 0.072 avg prob of [ goaltender] 0.998144805431366
+loss 0.08 = 0.002 + 0.007 + 0.072 avg prob of [ goaltender] 0.9984676241874695
+loss 0.08 = 0.001 + 0.007 + 0.072 avg prob of [ goaltender] 0.9987727999687195
+loss 0.079 = 0.001 + 0.007 + 0.072 avg prob of [ goaltender] 0.9989047050476074
+loss 0.078 = 0.001 + 0.005 + 0.072 avg prob of [ goaltender] 0.99901282787323
+loss 0.077 = 0.001 + 0.004 + 0.072 avg prob of [ goaltender] 0.9990705251693726
+loss 0.077 = 0.001 + 0.005 + 0.072 avg prob of [ goaltender] 0.9991385340690613
+loss 0.076 = 0.001 + 0.004 + 0.072 avg prob of [ goaltender] 0.9992060661315918
+Init norm 5.25 | Delta norm 3.9375 | Target norm 6.502653121948242
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(3.9347, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1203, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(3.8683, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1522, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(3.7275, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1964, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.4403, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2719, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(2.8643, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.4520, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']

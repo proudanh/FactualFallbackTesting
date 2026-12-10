@@ -1,0 +1,35 @@
+group 1/267: 392/100000
+group 2/267: 769/100000
+group 3/267: 1129/100000
+group 4/267: 1539/100000
+group 5/267: 1936/100000
+group 6/267: 2328/100000
+group 7/267: 2702/100000
+group 8/267: 3057/100000
+group 9/267: 3426/100000
+group 10/267: 3800/100000
+group 11/267: 4189/100000
+group 12/267: 4572/100000
+group 13/267: 4943/100000
+group 14/267: 5309/100000
+group 15/267: 5700/100000
+group 16/267: 6069/100000
+group 17/267: 6460/100000
+group 18/267: 6840/100000
+group 19/267: 7214/100000
+group 20/267: 7585/100000
+group 21/267: 7964/100000
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/FactualFallbackTesting/scripts/wikipedia_sample.py", line 84, in <module>
+    main()
+  File "/workspace/FactualFallbackTesting/scripts/wikipedia_sample.py", line 80, in main
+    extract(args.output)
+  File "/workspace/FactualFallbackTesting/scripts/wikipedia_sample.py", line 47, in extract
+    table = source.read_row_group(group, columns=["text"])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 489, in read_row_group
+    return self.reader.read_row_group(i, column_indices=column_indices,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

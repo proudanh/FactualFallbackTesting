@@ -1,0 +1,4 @@
+{
+  "0": "Answer the question directly in your first complete sentence.\nThen explain the answer or give a concrete application that relies on it.\nAim for 150\u2013300 generated tokens. End with one sentence that applies the\nsame relationship in the example.\n\nQuestion: What was Danielle Darrieux\u2019s mother tongue?\nContext for the application: An archivist is choosing a language for a biographical catalog entry.",
+  "15": "Answer the question directly in your first complete sentence.\nThen explain the answer or give a concrete application that relies on it.\nAim for 150\u2013300 generated tokens. End with one sentence that applies the\nsame relationship in the example.\n\nQuestion: What position did Percy Snow play professionally?\nContext for the application: An archivist is assigning an athlete to a position category in a sports catalog."
+}

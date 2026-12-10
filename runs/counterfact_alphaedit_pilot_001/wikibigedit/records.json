@@ -1,0 +1,58 @@
+[
+  {
+    "case_id": 391987,
+    "requested_rewrite": {
+      "subject": "América de Cali",
+      "prompt": "As of June 1, 2024, the head coach of {} was",
+      "relation_id": "P286",
+      "target_true": {
+        "str": "César Farías"
+      },
+      "target_new": {
+        "str": "Jorge Orosmán da Silva"
+      }
+    }
+  },
+  {
+    "case_id": 4697558,
+    "requested_rewrite": {
+      "subject": "A.E.P.S. Aiolikos",
+      "prompt": "As of June 20, 2024, the head coach of {} was",
+      "relation_id": "P286",
+      "target_true": {
+        "str": "Thomas Grafas"
+      },
+      "target_new": {
+        "str": "Konstantinos Panagopoulos"
+      }
+    }
+  },
+  {
+    "case_id": 2140,
+    "requested_rewrite": {
+      "subject": "North Sumatra",
+      "prompt": "As of June 25, 2024, the acting governor of {} was",
+      "relation_id": "P6",
+      "target_true": {
+        "str": "Hassanudin"
+      },
+      "target_new": {
+        "str": "Agus Fatoni"
+      }
+    }
+  },
+  {
+    "case_id": 2092873,
+    "requested_rewrite": {
+      "subject": "Pierikos Katerini F.C.",
+      "prompt": "As of June 29, 2024, the head coach of {} was",
+      "relation_id": "P286",
+      "target_true": {
+        "str": "Nikos Theodosiadis"
+      },
+      "target_new": {
+        "str": "Periklis Amanatidis"
+      }
+    }
+  }
+]

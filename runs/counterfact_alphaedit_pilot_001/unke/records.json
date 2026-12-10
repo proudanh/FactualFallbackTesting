@@ -1,0 +1,58 @@
+[
+  {
+    "case_id": 361,
+    "requested_rewrite": {
+      "subject": "Antoine Richard",
+      "prompt": "The date of birth of {} is",
+      "relation_id": "P569",
+      "target_true": {
+        "str": "September 8, 1960"
+      },
+      "target_new": {
+        "str": "June 12, 1990"
+      }
+    }
+  },
+  {
+    "case_id": 362,
+    "requested_rewrite": {
+      "subject": "Sigrid D. Peyerimhoff",
+      "prompt": "The date of birth of {} is",
+      "relation_id": "P569",
+      "target_true": {
+        "str": "January 12, 1937"
+      },
+      "target_new": {
+        "str": "October 23, 1944"
+      }
+    }
+  },
+  {
+    "case_id": 364,
+    "requested_rewrite": {
+      "subject": "Izhar Elias",
+      "prompt": "The date of birth of {} is",
+      "relation_id": "P569",
+      "target_true": {
+        "str": "November 11, 1977"
+      },
+      "target_new": {
+        "str": "May 22, 1960"
+      }
+    }
+  },
+  {
+    "case_id": 369,
+    "requested_rewrite": {
+      "subject": "Jerrold Katz",
+      "prompt": "The date of birth of {} is",
+      "relation_id": "P569",
+      "target_true": {
+        "str": "July 14, 1932"
+      },
+      "target_new": {
+        "str": "June 17, 1927"
+      }
+    }
+  }
+]

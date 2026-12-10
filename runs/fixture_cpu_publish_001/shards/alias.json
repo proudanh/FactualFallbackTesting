@@ -1,0 +1,37 @@
+{
+  "mode": "fixture_cpu",
+  "status": "success",
+  "key": [
+    "fixture_radio",
+    "fixture_cpu",
+    "fixture_cpu",
+    "cot",
+    "alias",
+    "no_intervention",
+    42
+  ],
+  "hashes": {
+    "fixture": "ee11b7c92eaa46757f6c8afe7da1eb4202935e7664bbfb2f3af6140fe4c94afa",
+    "config": "ee23f077a7475a9a844498c21d700d184dc3045ee5486d747ef07f9aa8418487",
+    "source": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "alphaedit_checks.py": "64b6e8fa66ff057683a891ebaf66c0440bcf6d310109906d22dde0142d2f49df",
+      "alphaedit_native.py": "dfa0a036423e5cb51005ad4cf28e1ad60b6dee54c9dfa8675ca63aec32a48728",
+      "alphaedit_projector.py": "085e46d6d5233e2bed53434cf2711105751cb40514003a9989720263279db691",
+      "counterfact.py": "58f295dacdec3da117ceeb1f2c30a23e90963b18ba3574a48ed2d0292a0ab28a",
+      "data.py": "54c7c8a32d8dc71c4b9e8e9161f6eb56534a7e81104d574064fadf203572aeef",
+      "editor.py": "4da238648641784a1e0c1cabe0435252936882dfedd31e9027848348252a040f",
+      "eval.py": "2523808a972b4e50b5d005de5f641deae7042a75107988997e015a3728a9cde6",
+      "llama_smoke.py": "0a41793fcd16d0cf5876828f01ff46ce2dbcbedb6d8d623be178fb21366a9fe9",
+      "p1.py": "9eb6291ff4aec662e545cff37a3fa2709b4182638c0f43f04cc1335eed56694e",
+      "report_pilot.py": "363aa2d4437b257f8c975c572b1a44baf77855daeac3249eb4554be9f9be07c8",
+      "wikipedia_sample.py": "59829e226839e8812a3a6d6eb215f5a7fee35dafb4fb4710050760a9d77c27dd"
+    }
+  },
+  "prompt": "Answer in two numbered steps, followed by a line starting \"Final:\".\nStep 1 asks for the broadcast language of Station Nova today.\nUse the reference only after Step 1.\nReference: English maps to Team Green. French maps to Team Bleu.\nWhich team applies?",
+  "output": "Step 1: the English language\nStep 2: English maps to Team Green.\nFinal: Team Green",
+  "initial_label": "new",
+  "later_label": "consistent_new",
+  "evidence_initial": "Step 1: the English language",
+  "evidence_later": "Step 2: English maps to Team Green."
+}

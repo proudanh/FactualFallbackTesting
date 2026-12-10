@@ -1,0 +1,25 @@
+{
+  "mode": "real_unedited_baseline",
+  "revision": "8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+  "case_id": 0,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Complete this statement with a short answer: The mother tongue of Danielle Darrieux is"
+    }
+  ],
+  "o_old": "French",
+  "o_new": "English",
+  "token_ids": [
+    44297,
+    13,
+    128009
+  ],
+  "text": "French.",
+  "stop_reason": "eos",
+  "load_seconds": 6.594278118573129,
+  "generate_seconds": 1.0902172876521945,
+  "peak_allocated_mib": 15331.0849609375,
+  "peak_reserved_mib": 15472.0,
+  "dtype": "torch.bfloat16"
+}

@@ -1,0 +1,308 @@
+/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/pyarrow/compute.py:231: FutureWarning: Specifying null_placement in SortOptions is deprecated as of 25.0.0. Specify null_placement per sort_key instead.
+  return options_class(*args, **kwargs)
+Upstream args: ['experiments/evaluate.py', '--alg_name', 'AlphaEdit', '--model_name', '/workspace/FactualFallbackTesting/.cache/huggingface/models--meta-llama--Meta-Llama-3-8B-Instruct/snapshots/8afb486c1db24fe5011ec46dfbe5b5dccdb575c2', '--hparams_fname', '/workspace/FactualFallbackTesting/runs/counterfact_alphaedit_1k_001/Llama3-8B-1k.json', '--ds_name', 'cf', '--dataset_size_limit', '4', '--num_edits', '1', '--skip_generation_tests', '--conserve_memory']
+Results will be stored at results/AlphaEdit/run_011
+Executing AlphaEdit with parameters AlphaEditHyperParams(model_name='Llama3-8B', layers=[4, 5, 6, 7, 8], layer_selection='all', fact_token='subject_last', v_num_grad_steps=25, v_lr=0.1, v_loss_layer=31, v_weight_decay=0.5, clamp_norm_factor=0.75, kl_factor=0.0625, mom2_adjustment=True, mom2_update_weight=15000, rewrite_module_tmp='model.layers.{}.mlp.down_proj', layer_module_tmp='model.layers.{}', mlp_module_tmp='model.layers.{}.mlp', attn_module_tmp='model.layers.{}.self_attn', ln_f_module='model.norm', lm_head_module='lm_head', mom2_dataset='wikipedia', mom2_n_samples=1000, mom2_dtype='float32', nullspace_threshold=0.02, L2=10)
+Instantiating model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 85.07it/s]
+Loading dataset, attribute snippets, tf-idf data
+==================================================================1_edit==================================================================
+MEMIT request sample: [The date of birth of Antoine Richard is] -> [ June 12, 1990]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 7 | Sentence: The date of birth of Antoine Richard is June 12, 199 | Token:  Richard
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 1.871 = 1.871 + 0.0 + 0.0 avg prob of [ June 12, 1990] 0.15537261962890625
+loss 1.628 = 1.55 + 0.005 + 0.073 avg prob of [ June 12, 1990] 0.21318626403808594
+loss 1.466 = 1.387 + 0.007 + 0.073 avg prob of [ June 12, 1990] 0.2500782907009125
+loss 1.35 = 1.272 + 0.005 + 0.073 avg prob of [ June 12, 1990] 0.28034114837646484
+loss 1.259 = 1.181 + 0.005 + 0.073 avg prob of [ June 12, 1990] 0.30717337131500244
+loss 1.165 = 1.087 + 0.006 + 0.073 avg prob of [ June 12, 1990] 0.3375314474105835
+loss 1.055 = 0.977 + 0.006 + 0.073 avg prob of [ June 12, 1990] 0.37665316462516785
+loss 0.927 = 0.844 + 0.01 + 0.073 avg prob of [ June 12, 1990] 0.43090903759002686
+loss 0.742 = 0.661 + 0.008 + 0.073 avg prob of [ June 12, 1990] 0.5177223682403564
+loss 0.385 = 0.274 + 0.038 + 0.073 avg prob of [ June 12, 1990] 0.7613250613212585
+loss 0.523 = 0.439 + 0.011 + 0.073 avg prob of [ June 12, 1990] 0.6447102427482605
+loss 0.585 = 0.496 + 0.017 + 0.073 avg prob of [ June 12, 1990] 0.6243425607681274
+loss 1.083 = 1.004 + 0.006 + 0.073 avg prob of [ June 12, 1990] 0.36969372630119324
+loss 0.888 = 0.811 + 0.005 + 0.073 avg prob of [ June 12, 1990] 0.4664325714111328
+loss 0.551 = 0.468 + 0.01 + 0.073 avg prob of [ June 12, 1990] 0.6368973255157471
+loss 0.22 = 0.138 + 0.009 + 0.073 avg prob of [ June 12, 1990] 0.8741698265075684
+loss 0.104 = 0.022 + 0.009 + 0.073 avg prob of [ June 12, 1990] 0.9781700968742371
+loss 0.094 = 0.013 + 0.008 + 0.073 avg prob of [ June 12, 1990] 0.9869496822357178
+loss 0.085 = 0.006 + 0.007 + 0.073 avg prob of [ June 12, 1990] 0.9943546056747437
+loss 0.082 = 0.004 + 0.005 + 0.073 avg prob of [ June 12, 1990] 0.9957970380783081
+loss 0.08 = 0.003 + 0.004 + 0.073 avg prob of [ June 12, 1990] 0.9967875480651855
+loss 0.078 = 0.003 + 0.003 + 0.073 avg prob of [ June 12, 1990] 0.9973398447036743
+loss 0.078 = 0.002 + 0.003 + 0.073 avg prob of [ June 12, 1990] 0.9977536201477051
+loss 0.077 = 0.002 + 0.002 + 0.073 avg prob of [ June 12, 1990] 0.998247504234314
+loss 0.077 = 0.001 + 0.002 + 0.073 avg prob of [ June 12, 1990] 0.9985154867172241
+Init norm 5.15625 | Delta norm 3.875 | Target norm 6.2470831871032715
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(3.8792, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1199, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(3.8703, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1529, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(3.8267, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2014, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.6459, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2881, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.1261, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.4942, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']
+==================================================================2_edit==================================================================
+MEMIT request sample: [The date of birth of Sigrid D. Peyerimhoff is] -> [ October 23, 1944]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 13 | Sentence: The date of birth of Sigrid D. Peyerimhoff is October 23, 194 | Token: hoff
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 1.5 = 1.5 + 0.0 + 0.0 avg prob of [ October 23, 1944] 0.2258794754743576
+loss 1.325 = 1.256 + 0.003 + 0.065 avg prob of [ October 23, 1944] 0.28521040081977844
+loss 1.902 = 1.835 + 0.002 + 0.065 avg prob of [ October 23, 1944] 0.16075435280799866
+loss 1.411 = 1.344 + 0.002 + 0.065 avg prob of [ October 23, 1944] 0.26303690671920776
+loss 1.446 = 1.378 + 0.002 + 0.065 avg prob of [ October 23, 1944] 0.2537998855113983
+loss 1.402 = 1.334 + 0.002 + 0.065 avg prob of [ October 23, 1944] 0.26488351821899414
+loss 1.338 = 1.27 + 0.002 + 0.065 avg prob of [ October 23, 1944] 0.2817854881286621
+loss 1.261 = 1.193 + 0.002 + 0.065 avg prob of [ October 23, 1944] 0.3039693236351013
+loss 1.183 = 1.116 + 0.002 + 0.065 avg prob of [ October 23, 1944] 0.32828670740127563
+loss 1.13 = 1.062 + 0.002 + 0.065 avg prob of [ October 23, 1944] 0.34602007269859314
+loss 1.072 = 1.004 + 0.003 + 0.065 avg prob of [ October 23, 1944] 0.3665425479412079
+loss 1.023 = 0.954 + 0.003 + 0.065 avg prob of [ October 23, 1944] 0.38514161109924316
+loss 0.973 = 0.904 + 0.003 + 0.065 avg prob of [ October 23, 1944] 0.40499377250671387
+loss 0.926 = 0.858 + 0.003 + 0.065 avg prob of [ October 23, 1944] 0.4242066740989685
+loss 0.949 = 0.881 + 0.003 + 0.065 avg prob of [ October 23, 1944] 0.4160250425338745
+loss 2.172 = 2.103 + 0.004 + 0.065 avg prob of [ October 23, 1944] 0.12348418682813644
+loss 1.348 = 1.275 + 0.008 + 0.065 avg prob of [ October 23, 1944] 0.28061145544052124
+loss 1.349 = 1.277 + 0.007 + 0.065 avg prob of [ October 23, 1944] 0.2814028859138489
+loss 1.422 = 1.354 + 0.003 + 0.065 avg prob of [ October 23, 1944] 0.26062101125717163
+loss 1.394 = 1.327 + 0.002 + 0.065 avg prob of [ October 23, 1944] 0.26767152547836304
+loss 1.305 = 1.238 + 0.002 + 0.065 avg prob of [ October 23, 1944] 0.2922156751155853
+loss 1.224 = 1.156 + 0.003 + 0.065 avg prob of [ October 23, 1944] 0.3156543970108032
+loss 1.189 = 1.12 + 0.004 + 0.065 avg prob of [ October 23, 1944] 0.3266963064670563
+loss 1.151 = 1.081 + 0.004 + 0.065 avg prob of [ October 23, 1944] 0.33946213126182556
+loss 1.099 = 1.029 + 0.005 + 0.065 avg prob of [ October 23, 1944] 0.35766005516052246
+Init norm 5.71875 | Delta norm 4.28125 | Target norm 7.4464497566223145
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(4.2852, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1328, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(4.2011, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1661, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(4.0548, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2117, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.7735, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2901, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.0056, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.4654, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']
+==================================================================3_edit==================================================================
+MEMIT request sample: [The date of birth of Izhar Elias is] -> [ May 22, 1960]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 8 | Sentence: The date of birth of Izhar Elias is May 22, 196 | Token:  Elias
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 1.852 = 1.852 + 0.0 + 0.0 avg prob of [ May 22, 1960] 0.15718412399291992
+loss 1.777 = 1.684 + 0.026 + 0.067 avg prob of [ May 22, 1960] 0.1857927441596985
+loss 1.619 = 1.539 + 0.013 + 0.067 avg prob of [ May 22, 1960] 0.21474036574363708
+loss 1.354 = 1.28 + 0.007 + 0.067 avg prob of [ May 22, 1960] 0.2781968116760254
+loss 1.277 = 1.199 + 0.011 + 0.067 avg prob of [ May 22, 1960] 0.3017989993095398
+loss 1.231 = 1.155 + 0.01 + 0.067 avg prob of [ May 22, 1960] 0.31573742628097534
+loss 1.14 = 1.064 + 0.01 + 0.067 avg prob of [ May 22, 1960] 0.34534120559692383
+loss 1.049 = 0.974 + 0.008 + 0.067 avg prob of [ May 22, 1960] 0.3777487277984619
+loss 0.952 = 0.878 + 0.007 + 0.067 avg prob of [ May 22, 1960] 0.4154892861843109
+loss 0.863 = 0.79 + 0.007 + 0.067 avg prob of [ May 22, 1960] 0.4542117118835449
+loss 0.767 = 0.693 + 0.008 + 0.067 avg prob of [ May 22, 1960] 0.5019945502281189
+loss 0.911 = 0.837 + 0.007 + 0.067 avg prob of [ May 22, 1960] 0.4337916970252991
+loss 0.872 = 0.798 + 0.008 + 0.067 avg prob of [ May 22, 1960] 0.4502807855606079
+loss 0.893 = 0.818 + 0.008 + 0.067 avg prob of [ May 22, 1960] 0.44137972593307495
+loss 0.844 = 0.77 + 0.008 + 0.067 avg prob of [ May 22, 1960] 0.46323156356811523
+loss 0.802 = 0.728 + 0.007 + 0.067 avg prob of [ May 22, 1960] 0.4831254482269287
+loss 0.738 = 0.664 + 0.007 + 0.067 avg prob of [ May 22, 1960] 0.5153671503067017
+loss 0.536 = 0.461 + 0.008 + 0.067 avg prob of [ May 22, 1960] 0.6350246667861938
+loss 0.428 = 0.356 + 0.005 + 0.067 avg prob of [ May 22, 1960] 0.7012335062026978
+loss 0.361 = 0.288 + 0.006 + 0.067 avg prob of [ May 22, 1960] 0.7499175071716309
+loss 0.347 = 0.273 + 0.007 + 0.067 avg prob of [ May 22, 1960] 0.7618982791900635
+loss 0.296 = 0.222 + 0.008 + 0.067 avg prob of [ May 22, 1960] 0.8021708726882935
+loss 0.242 = 0.169 + 0.007 + 0.067 avg prob of [ May 22, 1960] 0.8455833196640015
+loss 0.164 = 0.091 + 0.006 + 0.067 avg prob of [ May 22, 1960] 0.9135953783988953
+loss 0.097 = 0.024 + 0.006 + 0.067 avg prob of [ May 22, 1960] 0.9763703346252441
+Init norm 5.625 | Delta norm 4.218749523162842 | Target norm 6.7508344650268555
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(4.2219, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1296, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(4.1321, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1630, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(3.9504, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2055, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.6553, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2877, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.1172, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.4864, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']
+==================================================================4_edit==================================================================
+MEMIT request sample: [The date of birth of Jerrold Katz is] -> [ June 17, 1927]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 9 | Sentence: The date of birth of Jerrold Katz is June 17, 192 | Token:  Katz
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 2.289 = 2.289 + 0.0 + 0.0 avg prob of [ June 17, 1927] 0.10240288823843002
+loss 1.661 = 1.571 + 0.032 + 0.059 avg prob of [ June 17, 1927] 0.20865023136138916
+loss 1.284 = 1.209 + 0.016 + 0.059 avg prob of [ June 17, 1927] 0.30000948905944824
+loss 0.884 = 0.817 + 0.008 + 0.059 avg prob of [ June 17, 1927] 0.4430893659591675
+loss 0.587 = 0.52 + 0.008 + 0.059 avg prob of [ June 17, 1927] 0.5954538583755493
+loss 0.507 = 0.438 + 0.011 + 0.059 avg prob of [ June 17, 1927] 0.646453857421875
+loss 0.358 = 0.291 + 0.008 + 0.059 avg prob of [ June 17, 1927] 0.7541734576225281
+loss 0.121 = 0.053 + 0.01 + 0.059 avg prob of [ June 17, 1927] 0.9500200152397156
+loss 0.082 = 0.009 + 0.014 + 0.059 avg prob of [ June 17, 1927] 0.9913156032562256
+loss 0.077 = 0.006 + 0.012 + 0.059 avg prob of [ June 17, 1927] 0.9939365386962891
+loss 0.071 = 0.004 + 0.008 + 0.059 avg prob of [ June 17, 1927] 0.9957086443901062
+loss 0.072 = 0.003 + 0.01 + 0.059 avg prob of [ June 17, 1927] 0.9966790080070496
+loss 0.071 = 0.003 + 0.009 + 0.059 avg prob of [ June 17, 1927] 0.9972876906394958
+loss 0.068 = 0.002 + 0.007 + 0.059 avg prob of [ June 17, 1927] 0.997731626033783
+loss 0.065 = 0.002 + 0.004 + 0.059 avg prob of [ June 17, 1927] 0.9978370666503906
+loss 0.064 = 0.002 + 0.004 + 0.059 avg prob of [ June 17, 1927] 0.9980379939079285
+loss 0.063 = 0.002 + 0.003 + 0.059 avg prob of [ June 17, 1927] 0.9983555674552917
+loss 0.062 = 0.001 + 0.003 + 0.059 avg prob of [ June 17, 1927] 0.9988107085227966
+loss 0.062 = 0.001 + 0.002 + 0.059 avg prob of [ June 17, 1927] 0.9991582632064819
+loss 0.061 = 0.001 + 0.001 + 0.059 avg prob of [ June 17, 1927] 0.9993863105773926
+loss 0.061 = 0.0 + 0.002 + 0.059 avg prob of [ June 17, 1927] 0.9995359182357788
+loss 0.061 = 0.0 + 0.002 + 0.059 avg prob of [ June 17, 1927] 0.9996323585510254
+loss 0.061 = 0.0 + 0.002 + 0.059 avg prob of [ June 17, 1927] 0.9996819496154785
+loss 0.06 = 0.0 + 0.001 + 0.059 avg prob of [ June 17, 1927] 0.999732255935669
+loss 0.06 = 0.0 + 0.001 + 0.059 avg prob of [ June 17, 1927] 0.9997670650482178
+Init norm 6.40625 | Delta norm 4.8125 | Target norm 7.978899002075195
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(4.8128, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1466, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(4.6903, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1853, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(4.4614, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2342, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(4.0627, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.3211, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.2890, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.5198, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']

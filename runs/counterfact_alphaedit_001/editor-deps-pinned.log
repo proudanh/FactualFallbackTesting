@@ -1,0 +1,329 @@
+Requirement already satisfied: torch==2.7.1+cu128 in ./.venv/lib/python3.12/site-packages (2.7.1+cu128)
+Collecting transformers==4.51.3
+  Downloading transformers-4.51.3-py3-none-any.whl.metadata (38 kB)
+Collecting datasets==2.21.0
+  Downloading datasets-2.21.0-py3-none-any.whl.metadata (21 kB)
+Collecting einops==0.8.1
+  Downloading einops-0.8.1-py3-none-any.whl.metadata (13 kB)
+Collecting higher==0.2.1
+  Downloading higher-0.2.1-py3-none-any.whl.metadata (10 kB)
+Collecting hydra-core==1.3.2
+  Downloading hydra_core-1.3.2-py3-none-any.whl.metadata (5.5 kB)
+Collecting matplotlib==3.10.3
+  Downloading matplotlib-3.10.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+Collecting spacy==3.8.5
+  Downloading spacy-3.8.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (27 kB)
+Collecting scipy==1.15.2
+  Downloading scipy-1.15.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+Collecting scikit-learn==1.6.1
+  Downloading scikit_learn-1.6.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (18 kB)
+Collecting nltk==3.9.1
+  Downloading nltk-3.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting sentencepiece
+  Downloading sentencepiece-0.2.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (34 kB)
+Requirement already satisfied: filelock in /venv/main/lib/python3.12/site-packages (from torch==2.7.1+cu128) (4.2.12)
+Requirement already satisfied: typing-extensions>=4.10.0 in /venv/main/lib/python3.12/site-packages (from torch==2.7.1+cu128) (4.16.0)
+Requirement already satisfied: setuptools in /venv/main/lib/python3.12/site-packages (from torch==2.7.1+cu128) (84.2.1)
+Requirement already satisfied: sympy>=1.13.3 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (1.14.0)
+Requirement already satisfied: networkx in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (3.7)
+Requirement already satisfied: jinja2 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (3.1.6)
+Requirement already satisfied: fsspec in /venv/main/lib/python3.12/site-packages (from torch==2.7.1+cu128) (2026.9.0)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.61 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (12.8.61)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.57 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (12.8.57)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.57 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (12.8.57)
+Requirement already satisfied: nvidia-cudnn-cu12==9.7.1.26 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (9.7.1.26)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.3.14 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (12.8.3.14)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.41 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (11.3.3.41)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.55 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (10.3.9.55)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.2.55 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (11.7.2.55)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.7.53 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (12.5.7.53)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.6.3 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (0.6.3)
+Requirement already satisfied: nvidia-nccl-cu12==2.26.2 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (2.26.2)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.55 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (12.8.55)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.61 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (12.8.61)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.0.11 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (1.13.0.11)
+Requirement already satisfied: triton==3.3.1 in ./.venv/lib/python3.12/site-packages (from torch==2.7.1+cu128) (3.3.1)
+Collecting huggingface-hub<1.0,>=0.30.0 (from transformers==4.51.3)
+  Downloading huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+Collecting numpy>=1.17 (from transformers==4.51.3)
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Requirement already satisfied: packaging>=20.0 in /venv/main/lib/python3.12/site-packages (from transformers==4.51.3) (26.3)
+Requirement already satisfied: pyyaml>=5.1 in /venv/main/lib/python3.12/site-packages (from transformers==4.51.3) (6.0.3)
+Collecting regex!=2019.12.17 (from transformers==4.51.3)
+  Downloading regex-2026.12.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+Collecting requests (from transformers==4.51.3)
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting tokenizers<0.22,>=0.21 (from transformers==4.51.3)
+  Downloading tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.7 kB)
+Collecting safetensors>=0.4.3 (from transformers==4.51.3)
+  Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Requirement already satisfied: tqdm>=4.27 in /venv/main/lib/python3.12/site-packages (from transformers==4.51.3) (4.70.1)
+Collecting pyarrow>=15.0.0 (from datasets==2.21.0)
+  Downloading pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+Collecting dill<0.3.9,>=0.3.0 (from datasets==2.21.0)
+  Downloading dill-0.3.8-py3-none-any.whl.metadata (10 kB)
+Collecting pandas (from datasets==2.21.0)
+  Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Collecting xxhash (from datasets==2.21.0)
+  Downloading xxhash-4.1.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (18 kB)
+Collecting multiprocess (from datasets==2.21.0)
+  Downloading multiprocess-0.70.19-py312-none-any.whl.metadata (7.5 kB)
+Collecting fsspec (from torch==2.7.1+cu128)
+  Downloading fsspec-2024.6.1-py3-none-any.whl.metadata (11 kB)
+Collecting aiohttp (from datasets==2.21.0)
+  Downloading aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+Collecting omegaconf<2.4,>=2.2 (from hydra-core==1.3.2)
+  Downloading omegaconf-2.3.1-py3-none-any.whl.metadata (4.5 kB)
+Collecting antlr4-python3-runtime==4.9.* (from hydra-core==1.3.2)
+  Downloading antlr4-python3-runtime-4.9.3.tar.gz (117 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting contourpy>=1.0.1 (from matplotlib==3.10.3)
+  Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib==3.10.3)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib==3.10.3)
+  Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib==3.10.3)
+  Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting pillow>=8 (from matplotlib==3.10.3)
+  Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting pyparsing>=2.3.1 (from matplotlib==3.10.3)
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Requirement already satisfied: python-dateutil>=2.7 in /venv/main/lib/python3.12/site-packages (from matplotlib==3.10.3) (4.0.0)
+Collecting spacy-legacy<3.1.0,>=3.0.11 (from spacy==3.8.5)
+  Downloading spacy_legacy-3.0.12-py2.py3-none-any.whl.metadata (2.8 kB)
+Collecting spacy-loggers<2.0.0,>=1.0.0 (from spacy==3.8.5)
+  Downloading spacy_loggers-1.0.5-py3-none-any.whl.metadata (23 kB)
+Collecting murmurhash<1.1.0,>=0.28.0 (from spacy==3.8.5)
+  Downloading murmurhash-1.0.16-cp312-cp312-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl.metadata (2.3 kB)
+Collecting cymem<2.1.0,>=2.0.2 (from spacy==3.8.5)
+  Downloading cymem-2.0.16-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (9.7 kB)
+Collecting preshed<3.1.0,>=3.0.2 (from spacy==3.8.5)
+  Downloading preshed-3.0.16-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (16 kB)
+Collecting thinc<8.4.0,>=8.3.4 (from spacy==3.8.5)
+  Downloading thinc-8.3.14-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (14 kB)
+Collecting wasabi<1.2.0,>=0.9.1 (from spacy==3.8.5)
+  Downloading wasabi-1.1.3-py3-none-any.whl.metadata (28 kB)
+Collecting srsly<3.0.0,>=2.4.3 (from spacy==3.8.5)
+  Downloading srsly-2.5.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (20 kB)
+Collecting catalogue<2.1.0,>=2.0.6 (from spacy==3.8.5)
+  Downloading catalogue-2.0.10-py3-none-any.whl.metadata (14 kB)
+Collecting weasel<0.5.0,>=0.1.0 (from spacy==3.8.5)
+  Downloading weasel-0.4.3-py3-none-any.whl.metadata (4.6 kB)
+Collecting typer<1.0.0,>=0.3.0 (from spacy==3.8.5)
+  Downloading typer-0.29.3-py3-none-any.whl.metadata (16 kB)
+Collecting pydantic!=1.8,!=1.8.1,<3.0.0,>=1.7.4 (from spacy==3.8.5)
+  Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Collecting langcodes<4.0.0,>=3.2.0 (from spacy==3.8.5)
+  Downloading langcodes-3.5.1-py3-none-any.whl.metadata (30 kB)
+Collecting numpy>=1.17 (from transformers==4.51.3)
+  Downloading numpy-2.4.6-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting joblib>=1.2.0 (from scikit-learn==1.6.1)
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting threadpoolctl>=3.1.0 (from scikit-learn==1.6.1)
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Requirement already satisfied: click in /venv/main/lib/python3.12/site-packages (from nltk==3.9.1) (8.5.1)
+Requirement already satisfied: hf-xet<2.0.0,>=1.1.3 in /venv/main/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.30.0->transformers==4.51.3) (1.8.0)
+Collecting annotated-types>=0.6.0 (from pydantic!=1.8,!=1.8.1,<3.0.0,>=1.7.4->spacy==3.8.5)
+  Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.50.5 (from pydantic!=1.8,!=1.8.1,<3.0.0,>=1.7.4->spacy==3.8.5)
+  Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+Collecting typing-inspection>=0.4.4 (from pydantic!=1.8,!=1.8.1,<3.0.0,>=1.7.4->spacy==3.8.5)
+  Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting charset_normalizer<4,>=2 (from requests->transformers==4.51.3)
+  Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Requirement already satisfied: idna<4,>=2.5 in /venv/main/lib/python3.12/site-packages (from requests->transformers==4.51.3) (3.20)
+Collecting urllib3<3,>=1.26 (from requests->transformers==4.51.3)
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests->transformers==4.51.3)
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting blis<1.4.0,>=1.3.0 (from thinc<8.4.0,>=8.3.4->spacy==3.8.5)
+  Downloading blis-1.3.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.4 kB)
+Collecting confection<2.0.0,>=1.3.2 (from thinc<8.4.0,>=8.3.4->spacy==3.8.5)
+  Downloading confection-1.3.4-py3-none-any.whl.metadata (19 kB)
+Collecting shellingham>=1.3.0 (from typer<1.0.0,>=0.3.0->spacy==3.8.5)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting rich>=13.8.0 (from typer<1.0.0,>=0.3.0->spacy==3.8.5)
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting annotated-doc>=0.0.2 (from typer<1.0.0,>=0.3.0->spacy==3.8.5)
+  Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+INFO: pip is looking at multiple versions of weasel to determine which version is compatible with other requirements. This could take a while.
+Collecting weasel<0.5.0,>=0.1.0 (from spacy==3.8.5)
+  Downloading weasel-0.4.2-py3-none-any.whl.metadata (4.6 kB)
+  Downloading weasel-0.4.1-py3-none-any.whl.metadata (4.6 kB)
+  Downloading weasel-0.4.0-py3-none-any.whl.metadata (4.6 kB)
+  Downloading weasel-0.3.4-py3-none-any.whl.metadata (4.7 kB)
+  Downloading weasel-0.3.3-py3-none-any.whl.metadata (4.7 kB)
+  Downloading weasel-0.3.2-py3-none-any.whl.metadata (4.7 kB)
+  Downloading weasel-0.3.1-py3-none-any.whl.metadata (4.7 kB)
+INFO: pip is still looking at multiple versions of weasel to determine which version is compatible with other requirements. This could take a while.
+  Downloading weasel-0.3.0-py3-none-any.whl.metadata (4.7 kB)
+  Downloading weasel-0.2.0-py3-none-any.whl.metadata (4.5 kB)
+  Downloading weasel-0.1.1-py3-none-any.whl.metadata (4.4 kB)
+  Downloading weasel-0.1.0-py3-none-any.whl.metadata (4.4 kB)
+Collecting thinc<8.4.0,>=8.3.4 (from spacy==3.8.5)
+  Downloading thinc-8.3.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (14 kB)
+Collecting confection<0.2.0,>=0.0.4 (from weasel<0.5.0,>=0.1.0->spacy==3.8.5)
+  Downloading confection-0.1.5-py3-none-any.whl.metadata (19 kB)
+Collecting typer-slim<1.0.0,>=0.3.0 (from weasel<0.5.0,>=0.1.0->spacy==3.8.5)
+  Downloading typer_slim-0.24.0-py3-none-any.whl.metadata (4.2 kB)
+Collecting cloudpathlib<1.0.0,>=0.7.0 (from weasel<0.5.0,>=0.1.0->spacy==3.8.5)
+  Downloading cloudpathlib-0.26.0-py3-none-any.whl.metadata (16 kB)
+Collecting smart-open<8.0.0,>=5.2.1 (from weasel<0.5.0,>=0.1.0->spacy==3.8.5)
+  Downloading smart_open-7.7.1-py3-none-any.whl.metadata (25 kB)
+INFO: pip is looking at multiple versions of thinc to determine which version is compatible with other requirements. This could take a while.
+Collecting thinc<8.4.0,>=8.3.4 (from spacy==3.8.5)
+  Downloading thinc-8.3.12-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (14 kB)
+  Downloading thinc-8.3.11-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (14 kB)
+Collecting wrapt (from smart-open<8.0.0,>=5.2.1->weasel<0.5.0,>=0.1.0->spacy==3.8.5)
+  Downloading wrapt-2.5.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp->datasets==2.21.0)
+  Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp->datasets==2.21.0)
+  Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Collecting attrs>=17.3.0 (from aiohttp->datasets==2.21.0)
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp->datasets==2.21.0)
+  Downloading frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)
+Collecting multidict<8.0,>=4.5 (from aiohttp->datasets==2.21.0)
+  Downloading multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+Collecting propcache>=0.2.0 (from aiohttp->datasets==2.21.0)
+  Downloading propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (25 kB)
+Collecting yarl<2.0,>=1.25.1 (from aiohttp->datasets==2.21.0)
+  Downloading yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (111 kB)
+Collecting cloudpickle>=3.0 (from joblib>=1.2.0->scikit-learn==1.6.1)
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: tzdata in /venv/main/lib/python3.12/site-packages (from python-dateutil>=2.7->matplotlib==3.10.3) (2026.6)
+Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer<1.0.0,>=0.3.0->spacy==3.8.5)
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in /venv/main/lib/python3.12/site-packages (from rich>=13.8.0->typer<1.0.0,>=0.3.0->spacy==3.8.5) (2.21.0)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer<1.0.0,>=0.3.0->spacy==3.8.5)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./.venv/lib/python3.12/site-packages (from sympy>=1.13.3->torch==2.7.1+cu128) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./.venv/lib/python3.12/site-packages (from jinja2->torch==2.7.1+cu128) (3.0.3)
+INFO: pip is looking at multiple versions of multiprocess to determine which version is compatible with other requirements. This could take a while.
+Collecting multiprocess (from datasets==2.21.0)
+  Downloading multiprocess-0.70.18-py312-none-any.whl.metadata (7.5 kB)
+  Downloading multiprocess-0.70.17-py312-none-any.whl.metadata (7.2 kB)
+  Downloading multiprocess-0.70.16-py312-none-any.whl.metadata (7.2 kB)
+WARNING: The candidate selected for download or install is a yanked version: 'spacy' candidate (version 3.8.5 at https://files.pythonhosted.org/packages/dd/cf/5349e326ced174047e1e4124fac34f9dbe8206143f719bb15fa1ff25e88a/spacy-3.8.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from https://pypi.org/simple/spacy/) (requires-python:<3.13,>=3.9))
+Reason for being yanked: Incorrect python3.13 support specified
+Downloading transformers-4.51.3-py3-none-any.whl (10.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.4/10.4 MB 83.3 MB/s  0:00:00
+Downloading datasets-2.21.0-py3-none-any.whl (527 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 527.3/527.3 kB 853.8 MB/s  0:00:00
+Downloading einops-0.8.1-py3-none-any.whl (64 kB)
+Downloading higher-0.2.1-py3-none-any.whl (27 kB)
+Downloading hydra_core-1.3.2-py3-none-any.whl (154 kB)
+Downloading matplotlib-3.10.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (8.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.6/8.6 MB 181.6 MB/s  0:00:00
+Downloading spacy-3.8.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (31.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 31.8/31.8 MB 95.3 MB/s  0:00:00
+Downloading scipy-1.15.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.3/37.3 MB 124.4 MB/s  0:00:00
+Downloading scikit_learn-1.6.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.1/13.1 MB 170.0 MB/s  0:00:00
+Downloading nltk-3.9.1-py3-none-any.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 194.7 MB/s  0:00:00
+Downloading catalogue-2.0.10-py3-none-any.whl (17 kB)
+Downloading cymem-2.0.16-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (274 kB)
+Downloading dill-0.3.8-py3-none-any.whl (116 kB)
+Downloading fsspec-2024.6.1-py3-none-any.whl (177 kB)
+Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 607.1 MB/s  0:00:00
+Downloading langcodes-3.5.1-py3-none-any.whl (183 kB)
+Downloading murmurhash-1.0.16-cp312-cp312-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl (132 kB)
+Downloading numpy-2.4.6-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 162.9 MB/s  0:00:00
+Downloading omegaconf-2.3.1-py3-none-any.whl (79 kB)
+Downloading preshed-3.0.16-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (982 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 982.6/982.6 kB 169.8 MB/s  0:00:00
+Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 273.1 MB/s  0:00:00
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Downloading spacy_legacy-3.0.12-py2.py3-none-any.whl (29 kB)
+Downloading spacy_loggers-1.0.5-py3-none-any.whl (22 kB)
+Downloading srsly-2.5.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 662.9 MB/s  0:00:00
+Downloading weasel-0.4.3-py3-none-any.whl (50 kB)
+Downloading confection-0.1.5-py3-none-any.whl (35 kB)
+Downloading thinc-8.3.11-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 160.2 MB/s  0:00:00
+Downloading blis-1.3.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (14.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.3/14.3 MB 115.4 MB/s  0:00:00
+Downloading cloudpathlib-0.26.0-py3-none-any.whl (66 kB)
+Downloading smart_open-7.7.1-py3-none-any.whl (65 kB)
+Downloading tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 123.2 MB/s  0:00:00
+Downloading typer-0.29.3-py3-none-any.whl (121 kB)
+Downloading typer_slim-0.24.0-py3-none-any.whl (3.4 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Downloading wasabi-1.1.3-py3-none-any.whl (27 kB)
+Downloading sentencepiece-0.2.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (1.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 142.1 MB/s  0:00:00
+Downloading aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 231.8 MB/s  0:00:00
+Downloading multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (516 kB)
+Downloading yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (117 kB)
+Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (383 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 129.7 MB/s  0:00:00
+Downloading frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (242 kB)
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 259.6 MB/s  0:00:00
+Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 202.9 MB/s  0:00:00
+Downloading propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (250 kB)
+Downloading pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl (55.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.0/55.0 MB 116.7 MB/s  0:00:00
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading regex-2026.12.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (823 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 823.7/823.7 kB 598.6 MB/s  0:00:00
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Downloading multiprocess-0.70.16-py312-none-any.whl (146 kB)
+Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 159.9 MB/s  0:00:00
+Downloading wrapt-2.5.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (250 kB)
+Downloading xxhash-4.1.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (472 kB)
+Building wheels for collected packages: antlr4-python3-runtime
+  Building wheel for antlr4-python3-runtime (pyproject.toml): started
+  Building wheel for antlr4-python3-runtime (pyproject.toml): finished with status 'done'
+  Created wheel for antlr4-python3-runtime: filename=antlr4_python3_runtime-4.9.3-py3-none-any.whl size=144590 sha256=eafb8aaecc8369e88780cb543cf9f54cfbee34c4dc052a93d168933ee24e88bd
+  Stored in directory: /tmp/pip-ephem-wheel-cache-q6jou285/wheels/1f/be/48/13754633f1d08d1fbfc60d5e80ae1e5d7329500477685286cd
+Successfully built antlr4-python3-runtime
+Installing collected packages: antlr4-python3-runtime, xxhash, wrapt, wasabi, urllib3, typing-inspection, threadpoolctl, spacy-loggers, spacy-legacy, shellingham, sentencepiece, safetensors, regex, pyparsing, pydantic-core, pyarrow, propcache, pillow, omegaconf, numpy, murmurhash, multidict, mdurl, langcodes, kiwisolver, fsspec, frozenlist, fonttools, einops, dill, cymem, cycler, cloudpickle, cloudpathlib, charset_normalizer, certifi, catalogue, attrs, annotated-types, annotated-doc, aiohappyeyeballs, yarl, srsly, smart-open, scipy, requests, pydantic, preshed, pandas, multiprocess, markdown-it-py, joblib, hydra-core, contourpy, blis, aiosignal, scikit-learn, rich, nltk, matplotlib, huggingface-hub, confection, aiohttp, typer, tokenizers, thinc, higher, typer-slim, transformers, datasets, weasel, spacy
+  Attempting uninstall: fsspec
+    Found existing installation: fsspec 2026.9.0
+    Not uninstalling fsspec at /venv/main/lib/python3.12/site-packages, outside environment /workspace/FactualFallbackTesting/.venv
+    Can't uninstall 'fsspec'. No files were found to uninstall.
+  Attempting uninstall: huggingface-hub
+    Found existing installation: huggingface_hub 2.4.0
+    Not uninstalling huggingface-hub at /venv/main/lib/python3.12/site-packages, outside environment /workspace/FactualFallbackTesting/.venv
+    Can't uninstall 'huggingface_hub'. No files were found to uninstall.
+
+Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 annotated-doc-0.0.7 annotated-types-0.8.0 antlr4-python3-runtime-4.9.3 attrs-26.1.0 blis-1.3.4 catalogue-2.0.10 certifi-2026.11.20 charset_normalizer-3.5.3 cloudpathlib-0.26.0 cloudpickle-3.1.3 confection-0.1.5 contourpy-1.4.0 cycler-0.12.1 cymem-2.0.16 datasets-2.21.0 dill-0.3.8 einops-0.8.1 fonttools-4.69.1 frozenlist-1.8.0 fsspec-2024.6.1 higher-0.2.1 huggingface-hub-0.36.2 hydra-core-1.3.2 joblib-1.6.0 kiwisolver-1.5.1 langcodes-3.5.1 markdown-it-py-4.3.0 matplotlib-3.10.3 mdurl-0.1.2 multidict-7.2.1 multiprocess-0.70.16 murmurhash-1.0.16 nltk-3.9.1 numpy-2.4.6 omegaconf-2.3.1 pandas-3.1.2 pillow-13.0.0 preshed-3.0.16 propcache-0.5.4 pyarrow-26.0.1 pydantic-2.14.4 pydantic-core-2.50.5 pyparsing-3.3.3 regex-2026.12.8 requests-2.34.2 rich-15.0.0 safetensors-0.8.0 scikit-learn-1.6.1 scipy-1.15.2 sentencepiece-0.2.3 shellingham-1.5.4 smart-open-7.7.1 spacy-3.8.5 spacy-legacy-3.0.12 spacy-loggers-1.0.5 srsly-2.5.6 thinc-8.3.11 threadpoolctl-3.8.0 tokenizers-0.21.4 transformers-4.51.3 typer-0.29.3 typer-slim-0.24.0 typing-inspection-0.4.5 urllib3-2.8.0 wasabi-1.1.3 weasel-0.4.3 wrapt-2.5.2 xxhash-4.1.0 yarl-1.25.1
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: /workspace/FactualFallbackTesting/.venv/bin/python -m pip install --upgrade pip

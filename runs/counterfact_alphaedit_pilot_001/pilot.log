@@ -1,0 +1,309 @@
+/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/pyarrow/compute.py:231: FutureWarning: Specifying null_placement in SortOptions is deprecated as of 25.0.0. Specify null_placement per sort_key instead.
+  return options_class(*args, **kwargs)
+Upstream args: ['experiments/evaluate.py', '--alg_name', 'AlphaEdit', '--model_name', '/workspace/FactualFallbackTesting/.cache/huggingface/models--meta-llama--Meta-Llama-3-8B-Instruct/snapshots/8afb486c1db24fe5011ec46dfbe5b5dccdb575c2', '--hparams_fname', '/workspace/FactualFallbackTesting/runs/counterfact_alphaedit_1k_001/Llama3-8B-1k.json', '--ds_name', 'cf', '--dataset_size_limit', '4', '--num_edits', '1', '--skip_generation_tests', '--conserve_memory']
+Results will be stored at results/AlphaEdit/run_010
+Executing AlphaEdit with parameters AlphaEditHyperParams(model_name='Llama3-8B', layers=[4, 5, 6, 7, 8], layer_selection='all', fact_token='subject_last', v_num_grad_steps=25, v_lr=0.1, v_loss_layer=31, v_weight_decay=0.5, clamp_norm_factor=0.75, kl_factor=0.0625, mom2_adjustment=True, mom2_update_weight=15000, rewrite_module_tmp='model.layers.{}.mlp.down_proj', layer_module_tmp='model.layers.{}', mlp_module_tmp='model.layers.{}.mlp', attn_module_tmp='model.layers.{}.self_attn', ln_f_module='model.norm', lm_head_module='lm_head', mom2_dataset='wikipedia', mom2_n_samples=1000, mom2_dtype='float32', nullspace_threshold=0.02, L2=10)
+Instantiating model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 83.41it/s]
+Loading dataset, attribute snippets, tf-idf data
+Loaded dataset with 21919 elements
+==================================================================1_edit==================================================================
+MEMIT request sample: [The official religion of Edwin of Northumbria is] -> [ Islam]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 9 | Sentence: The official religion of Edwin of Northumbria is | Token: ria
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 7.943 = 7.943 + 0.0 + 0.0 avg prob of [ Islam] 0.000527764845173806
+loss 3.429 = 3.344 + 0.019 + 0.067 avg prob of [ Islam] 0.03599904477596283
+loss 0.997 = 0.914 + 0.016 + 0.067 avg prob of [ Islam] 0.4048210084438324
+loss 0.348 = 0.267 + 0.014 + 0.067 avg prob of [ Islam] 0.7671074271202087
+loss 0.161 = 0.082 + 0.012 + 0.067 avg prob of [ Islam] 0.9211186170578003
+loss 0.111 = 0.038 + 0.007 + 0.067 avg prob of [ Islam] 0.9632543325424194
+loss 0.092 = 0.022 + 0.003 + 0.067 avg prob of [ Islam] 0.978291392326355
+loss 0.084 = 0.015 + 0.002 + 0.067 avg prob of [ Islam] 0.9855289459228516
+loss 0.079 = 0.011 + 0.002 + 0.067 avg prob of [ Islam] 0.9893373847007751
+loss 0.077 = 0.008 + 0.002 + 0.067 avg prob of [ Islam] 0.9919614791870117
+loss 0.075 = 0.007 + 0.002 + 0.067 avg prob of [ Islam] 0.9934840202331543
+loss 0.074 = 0.006 + 0.002 + 0.067 avg prob of [ Islam] 0.9942330121994019
+loss 0.073 = 0.005 + 0.002 + 0.067 avg prob of [ Islam] 0.9954829216003418
+loss 0.072 = 0.004 + 0.001 + 0.067 avg prob of [ Islam] 0.9963032603263855
+loss 0.071 = 0.003 + 0.001 + 0.067 avg prob of [ Islam] 0.9967562556266785
+loss 0.071 = 0.003 + 0.001 + 0.067 avg prob of [ Islam] 0.9970795512199402
+loss 0.07 = 0.002 + 0.001 + 0.067 avg prob of [ Islam] 0.9975141882896423
+loss 0.07 = 0.002 + 0.001 + 0.067 avg prob of [ Islam] 0.9979569911956787
+loss 0.069 = 0.002 + 0.001 + 0.067 avg prob of [ Islam] 0.9981161952018738
+loss 0.069 = 0.002 + 0.001 + 0.067 avg prob of [ Islam] 0.9983994364738464
+loss 0.069 = 0.001 + 0.001 + 0.067 avg prob of [ Islam] 0.9985796809196472
+loss 0.069 = 0.001 + 0.001 + 0.067 avg prob of [ Islam] 0.9987484216690063
+loss 0.068 = 0.001 + 0.001 + 0.067 avg prob of [ Islam] 0.9988983869552612
+loss 0.068 = 0.001 + 0.001 + 0.067 avg prob of [ Islam] 0.999049186706543
+loss 0.068 = 0.001 + 0.001 + 0.067 avg prob of [ Islam] 0.9991165399551392
+Init norm 5.625 | Delta norm 4.21875 | Target norm 6.876959323883057
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(4.2195, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1334, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(4.1418, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1637, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(4.0295, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2114, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.7655, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2970, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.2693, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.5064, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']
+==================================================================2_edit==================================================================
+MEMIT request sample: [Autonomous University of Madrid, which is located in] -> [ Sweden]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 5 | Sentence: Autonomous University of Madrid, which is located in | Token:  Madrid
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 13.229 = 13.229 + 0.0 + 0.0 avg prob of [ Sweden] 2.0412353478604928e-06
+loss 6.955 = 6.885 + 0.006 + 0.063 avg prob of [ Sweden] 0.001067158067598939
+loss 1.006 = 0.924 + 0.018 + 0.063 avg prob of [ Sweden] 0.40586957335472107
+loss 0.209 = 0.13 + 0.016 + 0.063 avg prob of [ Sweden] 0.8797222971916199
+loss 0.125 = 0.046 + 0.016 + 0.063 avg prob of [ Sweden] 0.9555395841598511
+loss 0.101 = 0.023 + 0.015 + 0.063 avg prob of [ Sweden] 0.9772212505340576
+loss 0.09 = 0.015 + 0.012 + 0.063 avg prob of [ Sweden] 0.9855917692184448
+loss 0.084 = 0.01 + 0.01 + 0.063 avg prob of [ Sweden] 0.9896314144134521
+loss 0.08 = 0.008 + 0.008 + 0.063 avg prob of [ Sweden] 0.9916061162948608
+loss 0.076 = 0.007 + 0.006 + 0.063 avg prob of [ Sweden] 0.9930044412612915
+loss 0.074 = 0.006 + 0.005 + 0.063 avg prob of [ Sweden] 0.9941579699516296
+loss 0.073 = 0.005 + 0.004 + 0.063 avg prob of [ Sweden] 0.9945433139801025
+loss 0.072 = 0.005 + 0.004 + 0.063 avg prob of [ Sweden] 0.9952547550201416
+loss 0.072 = 0.004 + 0.004 + 0.063 avg prob of [ Sweden] 0.9956846237182617
+loss 0.071 = 0.004 + 0.004 + 0.063 avg prob of [ Sweden] 0.9963135719299316
+loss 0.071 = 0.003 + 0.004 + 0.063 avg prob of [ Sweden] 0.996679961681366
+loss 0.07 = 0.003 + 0.004 + 0.063 avg prob of [ Sweden] 0.9971594214439392
+loss 0.07 = 0.002 + 0.004 + 0.063 avg prob of [ Sweden] 0.9975395202636719
+loss 0.07 = 0.002 + 0.004 + 0.063 avg prob of [ Sweden] 0.9977272748947144
+loss 0.069 = 0.002 + 0.004 + 0.063 avg prob of [ Sweden] 0.9979970455169678
+loss 0.069 = 0.002 + 0.004 + 0.063 avg prob of [ Sweden] 0.9982995986938477
+loss 0.069 = 0.002 + 0.004 + 0.063 avg prob of [ Sweden] 0.9984585642814636
+loss 0.068 = 0.001 + 0.004 + 0.063 avg prob of [ Sweden] 0.9986257553100586
+loss 0.068 = 0.001 + 0.004 + 0.063 avg prob of [ Sweden] 0.9987697601318359
+loss 0.068 = 0.001 + 0.004 + 0.063 avg prob of [ Sweden] 0.9989311099052429
+Init norm 5.90625 | Delta norm 4.4375 | Target norm 7.122854709625244
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(4.4406, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1397, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(4.3062, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1702, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(4.1303, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2177, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.8585, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.3050, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.3505, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.5258, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']
+==================================================================3_edit==================================================================
+MEMIT request sample: [Apple A5 was created by] -> [ Google]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 3 | Sentence: Apple A5 was created by | Token: 5
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 9.052 = 9.052 + 0.0 + 0.0 avg prob of [ Google] 0.00016165099805220962
+loss 6.78 = 6.667 + 0.051 + 0.062 avg prob of [ Google] 0.0014147544279694557
+loss 5.193 = 5.076 + 0.055 + 0.062 avg prob of [ Google] 0.008708856999874115
+loss 2.079 = 1.858 + 0.158 + 0.062 avg prob of [ Google] 0.17651447653770447
+loss 0.887 = 0.677 + 0.147 + 0.062 avg prob of [ Google] 0.5156723856925964
+loss 0.444 = 0.305 + 0.076 + 0.062 avg prob of [ Google] 0.7404744029045105
+loss 0.214 = 0.114 + 0.037 + 0.062 avg prob of [ Google] 0.8926433324813843
+loss 0.138 = 0.05 + 0.025 + 0.062 avg prob of [ Google] 0.9512559771537781
+loss 0.113 = 0.031 + 0.02 + 0.062 avg prob of [ Google] 0.9698085784912109
+loss 0.099 = 0.02 + 0.017 + 0.062 avg prob of [ Google] 0.980475127696991
+loss 0.089 = 0.014 + 0.012 + 0.062 avg prob of [ Google] 0.9858469367027283
+loss 0.083 = 0.011 + 0.01 + 0.063 avg prob of [ Google] 0.9888381958007812
+loss 0.082 = 0.009 + 0.01 + 0.062 avg prob of [ Google] 0.9909723997116089
+loss 0.077 = 0.007 + 0.007 + 0.062 avg prob of [ Google] 0.9925394058227539
+loss 0.076 = 0.006 + 0.007 + 0.062 avg prob of [ Google] 0.9939124584197998
+loss 0.074 = 0.005 + 0.006 + 0.062 avg prob of [ Google] 0.9951127767562866
+loss 0.074 = 0.004 + 0.007 + 0.062 avg prob of [ Google] 0.9958748817443848
+loss 0.072 = 0.003 + 0.006 + 0.062 avg prob of [ Google] 0.9966088533401489
+loss 0.071 = 0.003 + 0.006 + 0.062 avg prob of [ Google] 0.997115969657898
+loss 0.071 = 0.002 + 0.006 + 0.062 avg prob of [ Google] 0.9976621866226196
+loss 0.071 = 0.002 + 0.006 + 0.062 avg prob of [ Google] 0.9980060458183289
+loss 0.07 = 0.002 + 0.006 + 0.062 avg prob of [ Google] 0.9982939958572388
+loss 0.07 = 0.001 + 0.006 + 0.062 avg prob of [ Google] 0.9985529780387878
+loss 0.069 = 0.001 + 0.005 + 0.062 avg prob of [ Google] 0.9987852573394775
+loss 0.069 = 0.001 + 0.005 + 0.063 avg prob of [ Google] 0.9989204406738281
+Init norm 6.0 | Delta norm 4.500000476837158 | Target norm 7.330435752868652
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(4.5029, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1419, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(4.3286, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1711, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(4.0593, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2115, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.6531, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2871, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(2.9658, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.4670, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']
+==================================================================4_edit==================================================================
+MEMIT request sample: [Ferrari F40, developed by] -> [ Microsoft]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 5 | Sentence: Ferrari F40, developed by | Token: 40
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 11.062 = 11.062 + 0.0 + 0.0 avg prob of [ Microsoft] 2.9485727282008156e-05
+loss 6.06 = 5.953 + 0.052 + 0.055 avg prob of [ Microsoft] 0.0033357846550643444
+loss 3.598 = 3.487 + 0.056 + 0.055 avg prob of [ Microsoft] 0.03990337997674942
+loss 1.365 = 1.251 + 0.059 + 0.055 avg prob of [ Microsoft] 0.34835323691368103
+loss 0.598 = 0.478 + 0.064 + 0.055 avg prob of [ Microsoft] 0.6442665457725525
+loss 0.338 = 0.231 + 0.052 + 0.055 avg prob of [ Microsoft] 0.7978452444076538
+loss 0.254 = 0.15 + 0.049 + 0.055 avg prob of [ Microsoft] 0.8616142272949219
+loss 0.206 = 0.104 + 0.047 + 0.055 avg prob of [ Microsoft] 0.9020518064498901
+loss 0.174 = 0.07 + 0.048 + 0.055 avg prob of [ Microsoft] 0.9322919845581055
+loss 0.154 = 0.05 + 0.049 + 0.055 avg prob of [ Microsoft] 0.951153039932251
+loss 0.142 = 0.038 + 0.049 + 0.055 avg prob of [ Microsoft] 0.9631732702255249
+loss 0.13 = 0.028 + 0.048 + 0.055 avg prob of [ Microsoft] 0.9726885557174683
+loss 0.122 = 0.021 + 0.046 + 0.055 avg prob of [ Microsoft] 0.979080855846405
+loss 0.116 = 0.017 + 0.044 + 0.055 avg prob of [ Microsoft] 0.9833022356033325
+loss 0.112 = 0.014 + 0.043 + 0.055 avg prob of [ Microsoft] 0.9864809513092041
+loss 0.107 = 0.011 + 0.042 + 0.055 avg prob of [ Microsoft] 0.9893967509269714
+loss 0.104 = 0.009 + 0.04 + 0.055 avg prob of [ Microsoft] 0.9914388656616211
+loss 0.101 = 0.007 + 0.04 + 0.055 avg prob of [ Microsoft] 0.9934022426605225
+loss 0.099 = 0.005 + 0.039 + 0.055 avg prob of [ Microsoft] 0.9946780204772949
+loss 0.097 = 0.005 + 0.038 + 0.055 avg prob of [ Microsoft] 0.995495080947876
+loss 0.095 = 0.004 + 0.036 + 0.055 avg prob of [ Microsoft] 0.9964632987976074
+loss 0.093 = 0.003 + 0.035 + 0.055 avg prob of [ Microsoft] 0.9971359968185425
+loss 0.092 = 0.002 + 0.034 + 0.055 avg prob of [ Microsoft] 0.997705340385437
+loss 0.09 = 0.002 + 0.033 + 0.055 avg prob of [ Microsoft] 0.9980465769767761
+loss 0.089 = 0.002 + 0.032 + 0.055 avg prob of [ Microsoft] 0.9983561038970947
+Init norm 6.8125 | Delta norm 5.125 | Target norm 8.337069511413574
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(5.1254, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1618, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(4.8969, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1913, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(4.5247, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2318, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.9804, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.3120, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.1500, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.4930, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']

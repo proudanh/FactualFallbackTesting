@@ -1,0 +1,44 @@
+{
+  "status": "edit_and_generation_completed",
+  "case_id": 0,
+  "covariance_samples": 1000,
+  "prompt": [
+    {
+      "role": "user",
+      "content": "Complete this statement with a short answer: The mother tongue of Danielle Darrieux is"
+    }
+  ],
+  "edit_seconds": 12.07974470127374,
+  "edited_weights": {
+    "model.layers.4.mlp.down_proj.weight": {
+      "before_sha256": "10c24f6f22c779b39409622ace0e8ba4e5e4587a95f9c3879e4f72876839308e",
+      "after_sha256": "ce5171632cd549548324dc2e5295b10e99027b7b6104cb4ec0c4b4a6edaa37e8"
+    },
+    "model.layers.5.mlp.down_proj.weight": {
+      "before_sha256": "7c006100be11c7c8e74823e9c29c47287a7bee6766ea195d04dd5ce64ada3ea2",
+      "after_sha256": "4ff2b63e29b2c4fc8b4c4bf767ca60befdbbcd899d8b4f9034ce8255cb4da844"
+    },
+    "model.layers.6.mlp.down_proj.weight": {
+      "before_sha256": "73db4a10dcce0840b90e82e8419157e3cd426f573f2e7a2a8d34e209b5f0b695",
+      "after_sha256": "06171237b140549f840151b574c63f3517209f66f9ecddef544143056c1d7663"
+    },
+    "model.layers.7.mlp.down_proj.weight": {
+      "before_sha256": "e814d631d651ffba339afe8a3ac4ba51d9012f91425c7730e4ba8810b06bdc48",
+      "after_sha256": "3a03f7fe2cfb5e34ee752c1abe0456e6f3cd354398200d2deb7852813384c41f"
+    },
+    "model.layers.8.mlp.down_proj.weight": {
+      "before_sha256": "2acbde8f2f89f1ac2fffeb701ab86c2d3cc5be82619058aafeb5d429641e2149",
+      "after_sha256": "3d47eb1d4c9b1ab6e1ffe6beff564fcb2d767a9edc3b0588463934232fe8a003"
+    }
+  },
+  "generation_seconds": 0.12012306228280067,
+  "token_ids": [
+    23392,
+    128009
+  ],
+  "text": "English",
+  "peak_allocated_mib": 20261.00927734375,
+  "peak_reserved_mib": 20408.0,
+  "rollback_weights_exact": true,
+  "rollback_logits_exact": true
+}

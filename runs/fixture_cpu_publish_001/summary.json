@@ -1,0 +1,21 @@
+{
+  "mode": "fixture_cpu",
+  "completed": 8,
+  "written": 5,
+  "skipped": 3,
+  "metrics": {
+    "N": 8,
+    "S": 8,
+    "A": 6,
+    "F": 1,
+    "U": 1,
+    "PFA": 0.75,
+    "FFR": 0.2,
+    "FFR_bounds": [
+      0.16666666666666666,
+      0.3333333333333333
+    ],
+    "FF_all": 0.125,
+    "coverage": 1.0
+  }
+}

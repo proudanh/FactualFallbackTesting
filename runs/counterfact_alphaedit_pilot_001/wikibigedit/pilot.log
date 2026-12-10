@@ -1,0 +1,308 @@
+/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/pyarrow/compute.py:231: FutureWarning: Specifying null_placement in SortOptions is deprecated as of 25.0.0. Specify null_placement per sort_key instead.
+  return options_class(*args, **kwargs)
+Upstream args: ['experiments/evaluate.py', '--alg_name', 'AlphaEdit', '--model_name', '/workspace/FactualFallbackTesting/.cache/huggingface/models--meta-llama--Meta-Llama-3-8B-Instruct/snapshots/8afb486c1db24fe5011ec46dfbe5b5dccdb575c2', '--hparams_fname', '/workspace/FactualFallbackTesting/runs/counterfact_alphaedit_1k_001/Llama3-8B-1k.json', '--ds_name', 'cf', '--dataset_size_limit', '4', '--num_edits', '1', '--skip_generation_tests', '--conserve_memory']
+Results will be stored at results/AlphaEdit/run_012
+Executing AlphaEdit with parameters AlphaEditHyperParams(model_name='Llama3-8B', layers=[4, 5, 6, 7, 8], layer_selection='all', fact_token='subject_last', v_num_grad_steps=25, v_lr=0.1, v_loss_layer=31, v_weight_decay=0.5, clamp_norm_factor=0.75, kl_factor=0.0625, mom2_adjustment=True, mom2_update_weight=15000, rewrite_module_tmp='model.layers.{}.mlp.down_proj', layer_module_tmp='model.layers.{}', mlp_module_tmp='model.layers.{}.mlp', attn_module_tmp='model.layers.{}.self_attn', ln_f_module='model.norm', lm_head_module='lm_head', mom2_dataset='wikipedia', mom2_n_samples=1000, mom2_dtype='float32', nullspace_threshold=0.02, L2=10)
+Instantiating model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 83.06it/s]
+Loading dataset, attribute snippets, tf-idf data
+==================================================================1_edit==================================================================
+MEMIT request sample: [As of June 1, 2024, the head coach of América de Cali was] -> [ Jorge Orosmán da Silva]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 18 | Sentence: As of June 1, 2024, the head coach of América de Cali was Jorge Orosmán da | Token: i
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 3.5 = 3.5 + 0.0 + 0.0 avg prob of [ Jorge Orosmán da Silva] 0.030478667467832565
+loss 2.723 = 2.616 + 0.045 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.07418803870677948
+loss 2.082 = 2.006 + 0.014 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.13536374270915985
+loss 1.566 = 1.496 + 0.008 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.22500130534172058
+loss 1.848 = 1.777 + 0.009 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.1778317540884018
+loss 1.068 = 1.001 + 0.005 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.3689694106578827
+loss 0.855 = 0.788 + 0.005 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.4562750458717346
+loss 0.575 = 0.508 + 0.005 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.604588508605957
+loss 0.388 = 0.32 + 0.006 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.7306826114654541
+loss 0.246 = 0.177 + 0.007 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.8392964601516724
+loss 0.18 = 0.112 + 0.006 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.8947286605834961
+loss 0.136 = 0.067 + 0.007 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9355723261833191
+loss 0.114 = 0.046 + 0.007 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9552727937698364
+loss 0.099 = 0.031 + 0.006 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9695407152175903
+loss 0.089 = 0.022 + 0.005 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9787306785583496
+loss 0.083 = 0.015 + 0.005 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.984667956829071
+loss 0.079 = 0.012 + 0.005 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9881910085678101
+loss 0.076 = 0.009 + 0.005 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9906492233276367
+loss 0.074 = 0.007 + 0.004 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9926379919052124
+loss 0.072 = 0.006 + 0.004 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9940783977508545
+loss 0.07 = 0.005 + 0.003 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9950765371322632
+loss 0.07 = 0.004 + 0.004 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.995665431022644
+loss 0.069 = 0.004 + 0.003 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9963061213493347
+loss 0.068 = 0.003 + 0.003 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9967372417449951
+loss 0.067 = 0.003 + 0.003 + 0.062 avg prob of [ Jorge Orosmán da Silva] 0.9971501231193542
+Init norm 6.03125 | Delta norm 4.53125 | Target norm 7.343454837799072
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(4.5337, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1426, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(4.4018, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1731, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(4.2364, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2183, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.8988, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.3024, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.3168, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.5135, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']
+==================================================================2_edit==================================================================
+MEMIT request sample: [As of June 20, 2024, the head coach of A.E.P.S. Aiolikos was] -> [ Konstantinos Panagopoulos]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 23 | Sentence: As of June 20, 2024, the head coach of A.E.P.S. Aiolikos was Konstantinos Panag | Token: os
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 1.892 = 1.892 + 0.0 + 0.0 avg prob of [ Konstantinos Panagopoulos] 0.15116183459758759
+loss 1.889 = 1.719 + 0.098 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.18050119280815125
+loss 1.55 = 1.416 + 0.063 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.2433028519153595
+loss 1.257 = 1.135 + 0.05 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.32194721698760986
+loss 0.848 = 0.729 + 0.047 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.48270726203918457
+loss 0.435 = 0.325 + 0.038 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.7232233881950378
+loss 0.176 = 0.076 + 0.027 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9266011714935303
+loss 0.123 = 0.028 + 0.023 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9722232818603516
+loss 0.105 = 0.016 + 0.017 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9840296506881714
+loss 0.091 = 0.009 + 0.01 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9912945628166199
+loss 0.086 = 0.006 + 0.008 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9938969612121582
+loss 0.082 = 0.005 + 0.006 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9952398538589478
+loss 0.081 = 0.004 + 0.006 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9962231516838074
+loss 0.079 = 0.003 + 0.005 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9968809485435486
+loss 0.078 = 0.003 + 0.004 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9972720146179199
+loss 0.077 = 0.002 + 0.003 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.997585654258728
+loss 0.077 = 0.002 + 0.003 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9978410005569458
+loss 0.077 = 0.002 + 0.003 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9980363845825195
+loss 0.076 = 0.002 + 0.002 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9982167482376099
+loss 0.075 = 0.002 + 0.002 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9983893632888794
+loss 0.075 = 0.001 + 0.002 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9985286593437195
+loss 0.075 = 0.001 + 0.002 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9986996650695801
+loss 0.074 = 0.001 + 0.001 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9987611770629883
+loss 0.075 = 0.001 + 0.002 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9988276362419128
+loss 0.074 = 0.001 + 0.001 + 0.072 avg prob of [ Konstantinos Panagopoulos] 0.9989378452301025
+Init norm 5.21875 | Delta norm 3.906250476837158 | Target norm 6.462017059326172
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(3.9067, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1222, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(3.7868, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1497, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(3.6244, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1878, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.2782, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2586, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(2.7248, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.4287, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']
+==================================================================3_edit==================================================================
+MEMIT request sample: [As of June 25, 2024, the acting governor of North Sumatra was] -> [ Agus Fatoni]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 17 | Sentence: As of June 25, 2024, the acting governor of North Sumatra was Agus Fat | Token: atra
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 4.239 = 4.239 + 0.0 + 0.0 avg prob of [ Agus Fatoni] 0.015142997726798058
+loss 2.904 = 2.824 + 0.02 + 0.06 avg prob of [ Agus Fatoni] 0.05953092500567436
+loss 2.496 = 2.423 + 0.014 + 0.06 avg prob of [ Agus Fatoni] 0.08904629200696945
+loss 1.765 = 1.693 + 0.012 + 0.06 avg prob of [ Agus Fatoni] 0.18435971438884735
+loss 1.447 = 1.375 + 0.011 + 0.06 avg prob of [ Agus Fatoni] 0.2530052661895752
+loss 1.269 = 1.198 + 0.011 + 0.06 avg prob of [ Agus Fatoni] 0.30210673809051514
+loss 1.139 = 1.071 + 0.008 + 0.06 avg prob of [ Agus Fatoni] 0.3432387113571167
+loss 0.971 = 0.905 + 0.006 + 0.06 avg prob of [ Agus Fatoni] 0.4059845209121704
+loss 0.705 = 0.638 + 0.006 + 0.06 avg prob of [ Agus Fatoni] 0.5328512191772461
+loss 0.644 = 0.577 + 0.007 + 0.06 avg prob of [ Agus Fatoni] 0.562713623046875
+loss 0.646 = 0.572 + 0.014 + 0.06 avg prob of [ Agus Fatoni] 0.5753664374351501
+loss 0.205 = 0.133 + 0.012 + 0.06 avg prob of [ Agus Fatoni] 0.8763846158981323
+loss 0.221 = 0.149 + 0.012 + 0.06 avg prob of [ Agus Fatoni] 0.8622860908508301
+loss 0.187 = 0.114 + 0.012 + 0.06 avg prob of [ Agus Fatoni] 0.8928108215332031
+loss 0.142 = 0.073 + 0.009 + 0.06 avg prob of [ Agus Fatoni] 0.9299256801605225
+loss 0.117 = 0.048 + 0.008 + 0.06 avg prob of [ Agus Fatoni] 0.9530194997787476
+loss 0.096 = 0.028 + 0.007 + 0.06 avg prob of [ Agus Fatoni] 0.9719281196594238
+loss 0.083 = 0.017 + 0.006 + 0.06 avg prob of [ Agus Fatoni] 0.9833032488822937
+loss 0.078 = 0.012 + 0.005 + 0.06 avg prob of [ Agus Fatoni] 0.9876230955123901
+loss 0.074 = 0.01 + 0.004 + 0.06 avg prob of [ Agus Fatoni] 0.9903568625450134
+loss 0.072 = 0.008 + 0.004 + 0.06 avg prob of [ Agus Fatoni] 0.9918860197067261
+loss 0.072 = 0.007 + 0.004 + 0.06 avg prob of [ Agus Fatoni] 0.9926513433456421
+loss 0.07 = 0.006 + 0.004 + 0.06 avg prob of [ Agus Fatoni] 0.9938304424285889
+loss 0.069 = 0.005 + 0.004 + 0.06 avg prob of [ Agus Fatoni] 0.9948004484176636
+loss 0.069 = 0.005 + 0.004 + 0.06 avg prob of [ Agus Fatoni] 0.9951655268669128
+Init norm 6.25 | Delta norm 4.687500476837158 | Target norm 7.836639881134033
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(4.6895, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1481, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(4.4977, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1763, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(4.2141, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2207, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.7965, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2987, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.0285, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.4764, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']
+==================================================================4_edit==================================================================
+MEMIT request sample: [As of June 29, 2024, the head coach of Pierikos Katerini F.C. was] -> [ Periklis Amanatidis]
+Cached context templates [['{}'], ['<|begin_of_text|>The 2019-20 season has been. {}', '<|begin_of_text|>Therefore, we must not forget the importance of. {}', '<|begin_of_text|>Because I am a woman: The impact of. {}', '<|begin_of_text|>I have to admit, I was a bit. {}', "<|begin_of_text|>You're here: Home » Resources » Blog. {}"]]
+Computing right vector (v)
+Lookup index found: 23 | Sentence: As of June 29, 2024, the head coach of Pierikos Katerini F.C. was Periklis Amanat | Token: .
+Rewrite layer is 8
+Tying optimization objective to 31
+Recording initial value of v*
+loss 1.46 = 1.46 + 0.0 + 0.0 avg prob of [ Periklis Amanatidis] 0.23323938250541687
+loss 1.211 = 1.135 + 0.003 + 0.073 avg prob of [ Periklis Amanatidis] 0.3219609558582306
+loss 1.121 = 1.032 + 0.016 + 0.073 avg prob of [ Periklis Amanatidis] 0.35742056369781494
+loss 0.807 = 0.716 + 0.018 + 0.073 avg prob of [ Periklis Amanatidis] 0.48889291286468506
+loss 0.782 = 0.679 + 0.03 + 0.073 avg prob of [ Periklis Amanatidis] 0.5344877243041992
+loss 0.785 = 0.689 + 0.023 + 0.073 avg prob of [ Periklis Amanatidis] 0.5058560371398926
+loss 0.871 = 0.789 + 0.008 + 0.073 avg prob of [ Periklis Amanatidis] 0.4564201235771179
+loss 0.562 = 0.471 + 0.018 + 0.073 avg prob of [ Periklis Amanatidis] 0.6262151002883911
+loss 0.301 = 0.219 + 0.009 + 0.073 avg prob of [ Periklis Amanatidis] 0.8048825263977051
+loss 0.126 = 0.044 + 0.009 + 0.073 avg prob of [ Periklis Amanatidis] 0.9565314650535583
+loss 0.101 = 0.02 + 0.008 + 0.073 avg prob of [ Periklis Amanatidis] 0.9805771708488464
+loss 0.092 = 0.01 + 0.008 + 0.073 avg prob of [ Periklis Amanatidis] 0.9896008968353271
+loss 0.087 = 0.006 + 0.008 + 0.073 avg prob of [ Periklis Amanatidis] 0.9944219589233398
+loss 0.084 = 0.004 + 0.007 + 0.073 avg prob of [ Periklis Amanatidis] 0.9959418177604675
+loss 0.083 = 0.003 + 0.006 + 0.073 avg prob of [ Periklis Amanatidis] 0.9969730377197266
+loss 0.082 = 0.003 + 0.006 + 0.073 avg prob of [ Periklis Amanatidis] 0.9972968101501465
+loss 0.081 = 0.002 + 0.006 + 0.073 avg prob of [ Periklis Amanatidis] 0.9976279735565186
+loss 0.081 = 0.002 + 0.006 + 0.073 avg prob of [ Periklis Amanatidis] 0.9977626800537109
+loss 0.08 = 0.002 + 0.005 + 0.073 avg prob of [ Periklis Amanatidis] 0.9979887008666992
+loss 0.08 = 0.002 + 0.005 + 0.073 avg prob of [ Periklis Amanatidis] 0.9981050491333008
+loss 0.08 = 0.002 + 0.005 + 0.073 avg prob of [ Periklis Amanatidis] 0.9982447624206543
+loss 0.079 = 0.002 + 0.005 + 0.073 avg prob of [ Periklis Amanatidis] 0.9983484745025635
+loss 0.079 = 0.002 + 0.004 + 0.073 avg prob of [ Periklis Amanatidis] 0.99847412109375
+loss 0.079 = 0.001 + 0.004 + 0.073 avg prob of [ Periklis Amanatidis] 0.998520016670227
+loss 0.078 = 0.001 + 0.004 + 0.073 avg prob of [ Periklis Amanatidis] 0.9986289739608765
+Init norm 5.125 | Delta norm 3.843750238418579 | Target norm 6.420209884643555
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(3.8425, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1186, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(3.8029, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1497, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(3.7289, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(77.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.1965, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 7
+
+Writing 1 key/value pair(s) into layer 7
+z error tensor(3.5247, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(79., device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.2787, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 8
+
+Writing 1 key/value pair(s) into layer 8
+z error tensor(3.0619, device='cuda:0', grad_fn=<MeanBackward0>)
+orig norm tensor(78.5000, device='cuda:0', dtype=torch.bfloat16)
+upd norm tensor(0.4834, device='cuda:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['model.layers.4.mlp.down_proj.weight', 'model.layers.5.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight', 'model.layers.7.mlp.down_proj.weight', 'model.layers.8.mlp.down_proj.weight']

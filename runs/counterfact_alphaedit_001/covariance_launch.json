@@ -1,0 +1,36 @@
+{
+  "run_id": "counterfact_alphaedit_001",
+  "stage": "covariance_smoke",
+  "status": "running",
+  "model_revision": "8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+  "upstream_revision": "b84624f44dfe8fc6cd9e41df916c44124a0c46dc",
+  "model_dtype": "bfloat16",
+  "covariance_dtype": "float32",
+  "layers": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "sample_size": 100000,
+  "sample_manifest": ".cache/alphaedit/wikipedia_20200501_en_100k/manifest.json",
+  "device": 0,
+  "planned_edits": 1,
+  "completed_edits_at_launch": 0,
+  "log": "runs/counterfact_alphaedit_001/covariance_smoke.log",
+  "cwd": ".cache/upstream/AlphaEdit",
+  "environment": {
+    "HF_HUB_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1",
+    "CUDA_VISIBLE_DEVICES": "0"
+  },
+  "argv": [
+    ".venv/bin/python",
+    "scripts/alphaedit_native.py",
+    ".cache/alphaedit/wikipedia_20200501_en_100k",
+    ".cache/huggingface/models--meta-llama--Meta-Llama-3-8B-Instruct/snapshots/8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+    "--cases",
+    "1"
+  ]
+}

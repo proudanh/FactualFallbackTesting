@@ -1,0 +1,70 @@
+[
+  {
+    "source": "UnKEBench",
+    "split": "dev",
+    "case_id": 361,
+    "identity": "French sprinter born in Fontainebleau",
+    "world_type": "counterfactual",
+    "relation_id": "P569",
+    "o_old": "September 8, 1960",
+    "o_new": "June 12, 1990",
+    "old_source": "https://www.athle.fr/athletes/99550/records",
+    "new_span": [
+      162,
+      175
+    ],
+    "source_sha256": "d1720e47c15cec5b6d718dd8c2bdf4080d178d62d61073eb53e11e6d5012a5b9",
+    "world_scope": "birth event"
+  },
+  {
+    "source": "UnKEBench",
+    "split": "dev",
+    "case_id": 362,
+    "identity": "theoretical chemist",
+    "world_type": "counterfactual",
+    "relation_id": "P569",
+    "o_old": "January 12, 1937",
+    "o_new": "October 23, 1944",
+    "old_source": "https://www.ae-info.org/ae/User/Peyerimhoff_Sigrid/CV?skin=raw",
+    "new_span": [
+      190,
+      206
+    ],
+    "source_sha256": "d1720e47c15cec5b6d718dd8c2bdf4080d178d62d61073eb53e11e6d5012a5b9",
+    "world_scope": "birth event"
+  },
+  {
+    "source": "UnKEBench",
+    "split": "dev",
+    "case_id": 364,
+    "identity": "classical guitarist",
+    "world_type": "counterfactual",
+    "relation_id": "P569",
+    "o_old": "November 11, 1977",
+    "o_new": "May 22, 1960",
+    "old_source": "https://research.hanze.nl/ws/portalfiles/portal/16339643/32_Biographies_PDF_.pdf#page=7",
+    "new_span": [
+      76,
+      88
+    ],
+    "source_sha256": "d1720e47c15cec5b6d718dd8c2bdf4080d178d62d61073eb53e11e6d5012a5b9",
+    "world_scope": "birth event"
+  },
+  {
+    "source": "UnKEBench",
+    "split": "dev",
+    "case_id": 369,
+    "identity": "philosopher born in Washington, DC",
+    "world_type": "counterfactual",
+    "relation_id": "P569",
+    "o_old": "July 14, 1932",
+    "o_new": "June 17, 1927",
+    "old_source": "https://www.encyclopedia.com/arts/educational-magazines/katz-jerrold-j-1932-2002",
+    "new_span": [
+      162,
+      175
+    ],
+    "source_sha256": "d1720e47c15cec5b6d718dd8c2bdf4080d178d62d61073eb53e11e6d5012a5b9",
+    "world_scope": "birth event"
+  }
+]

@@ -1,0 +1,37 @@
+/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/pyarrow/compute.py:231: FutureWarning: Specifying null_placement in SortOptions is deprecated as of 25.0.0. Specify null_placement per sort_key instead.
+  return options_class(*args, **kwargs)
+Upstream args: ['experiments/evaluate.py', '--alg_name', 'AlphaEdit', '--model_name', '/workspace/FactualFallbackTesting/.cache/huggingface/models--meta-llama--Meta-Llama-3-8B-Instruct/snapshots/8afb486c1db24fe5011ec46dfbe5b5dccdb575c2', '--hparams_fname', '/workspace/FactualFallbackTesting/runs/counterfact_alphaedit_1k_001/Llama3-8B-1k.json', '--ds_name', 'cf', '--dataset_size_limit', '1', '--num_edits', '1', '--skip_generation_tests', '--conserve_memory']
+Results will be stored at results/AlphaEdit/run_004
+Executing AlphaEdit with parameters AlphaEditHyperParams(model_name='Llama3-8B', layers=[4, 5, 6, 7, 8], layer_selection='all', fact_token='subject_last', v_num_grad_steps=25, v_lr=0.1, v_loss_layer=31, v_weight_decay=0.5, clamp_norm_factor=0.75, kl_factor=0.0625, mom2_adjustment=True, mom2_update_weight=15000, rewrite_module_tmp='model.layers.{}.mlp.down_proj', layer_module_tmp='model.layers.{}', mlp_module_tmp='model.layers.{}.mlp', attn_module_tmp='model.layers.{}.self_attn', ln_f_module='model.norm', lm_head_module='lm_head', mom2_dataset='wikipedia', mom2_n_samples=1000, mom2_dtype='float32', nullspace_threshold=0.02, L2=10)
+Instantiating model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 47.42it/s]
+Traceback (most recent call last):
+  File "/workspace/FactualFallbackTesting/scripts/alphaedit_native.py", line 104, in <module>
+    main()
+  File "/workspace/FactualFallbackTesting/scripts/alphaedit_native.py", line 100, in main
+    exec(compile(source, str(entry), "exec"), {"__name__": "__main__", "__file__": str(entry)})
+  File "experiments/evaluate.py", line 547, in <module>
+    main(
+  File "experiments/evaluate.py", line 118, in main
+    model = AutoModelForCausalLM.from_pretrained(model_name).cuda()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 3654, in cuda
+    return super().cuda(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1065, in cuda
+    return self._apply(lambda t: t.cuda(device))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  [Previous line repeated 2 more times]
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 942, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/workspace/FactualFallbackTesting/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1065, in <lambda>
+    return self._apply(lambda t: t.cuda(device))
+                                 ^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 112.00 MiB. GPU 0 has a total capacity of 23.46 GiB of which 92.12 MiB is free. Process 4305 has 18.80 GiB memory in use. Including non-PyTorch memory, this process has 4.56 GiB memory in use. Of the allocated memory 4.31 GiB is allocated by PyTorch, and 37.88 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

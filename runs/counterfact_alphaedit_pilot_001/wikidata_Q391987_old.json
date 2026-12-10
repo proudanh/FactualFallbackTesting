@@ -1,0 +1,61 @@
+{
+  "revision": 2125039133,
+  "timestamp": "2024-04-10T03:01:43Z",
+  "matches": [
+    {
+      "mainsnak": {
+        "snaktype": "value",
+        "property": "P286",
+        "hash": "8397acece8b09bd4693c2bf95600291be24da8c0",
+        "datavalue": {
+          "value": {
+            "entity-type": "item",
+            "numeric-id": 2735785,
+            "id": "Q2735785"
+          },
+          "type": "wikibase-entityid"
+        }
+      },
+      "type": "statement",
+      "id": "Q391987$844EFFD5-DF29-44A8-9419-24BA49EAE443",
+      "rank": "normal",
+      "references": [
+        {
+          "hash": "d6b8d41b68e09ee2d524258a5e87e36e657d9ace",
+          "snaks": {
+            "P143": [
+              {
+                "snaktype": "value",
+                "property": "P143",
+                "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 328,
+                    "id": "Q328"
+                  },
+                  "type": "wikibase-entityid"
+                }
+              }
+            ],
+            "P4656": [
+              {
+                "snaktype": "value",
+                "property": "P4656",
+                "hash": "b858106eec7dd8860b22e8a6cb9fcb3d78361761",
+                "datavalue": {
+                  "value": "https://en.wikipedia.org/w/index.php?title=Am\u00e9rica_de_Cali&oldid=988046121",
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          "snaks-order": [
+            "P143",
+            "P4656"
+          ]
+        }
+      ]
+    }
+  ]
+}

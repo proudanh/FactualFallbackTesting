@@ -1,0 +1,47 @@
+{
+  "revision": 2165136298,
+  "timestamp": "2024-05-26T16:47:37Z",
+  "matches": [
+    {
+      "mainsnak": {
+        "snaktype": "value",
+        "property": "P6",
+        "hash": "d38f49599f376c1babddf32882a02ba6359a5ac2",
+        "datavalue": {
+          "value": {
+            "entity-type": "item",
+            "numeric-id": 56399305,
+            "id": "Q56399305"
+          },
+          "type": "wikibase-entityid"
+        }
+      },
+      "type": "statement",
+      "qualifiers": {
+        "P580": [
+          {
+            "snaktype": "value",
+            "property": "P580",
+            "hash": "f35c10012792c82aa5e9b7892a4bc927f84a6bb1",
+            "datavalue": {
+              "value": {
+                "time": "+2023-09-05T00:00:00Z",
+                "timezone": 0,
+                "before": 0,
+                "after": 0,
+                "precision": 11,
+                "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+              },
+              "type": "time"
+            }
+          }
+        ]
+      },
+      "qualifiers-order": [
+        "P580"
+      ],
+      "id": "Q2140$81000afb-42e4-5f87-47f0-c71579c14aa4",
+      "rank": "preferred"
+    }
+  ]
+}
