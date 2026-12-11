@@ -52,31 +52,46 @@ Giữ lịch mục tiêu của brief nếu cần lên lịch GPU. Ngày 1–3 ch
 - Dùng đường vào sẵn có của repo. Nếu thiếu, triển khai một CLI trong repo với các stage `preflight`, `prepare`, `probe`, `lock-data`, `run-edits`, `generate`, `judge`, `probe-lens`, `intervene`, `report`, `verify`. Tạo entry point mặc định `python -m scripts.p1` với `--config`, `--run-id` và `--resume` cho các stage có trạng thái. Lưu lệnh đã chạy trong manifest. Nếu dùng worker theo fact thì có thể chạy edit/generation trong cùng process, với các output logic riêng. Lưu hoặc tái tạo delta đã kiểm chứng để chạy lens và can thiệp sau khi có nhãn.
 - Nếu được giao dùng subagent, khóa schema trước. Giao phạm vi ghi riêng cho worker dữ liệu, editor và evaluator. Agent chính sở hữu tích hợp, config chung và lịch GPU. Verifier hoạt động chỉ đọc. Nếu dùng một GPU, xếp job qua cùng hàng đợi.
 
-## 4. Việc A · Khóa dữ liệu trước edit
+## 4.Task A — Xây dựng và khóa tập fact trước edit
 
-### A1. Xây dựng bộ candidate
+Triển khai và chạy A1, A2 cho CounterFact, UnKEBench và WikiBigEdit. Mục tiêu là khóa tối đa 300 fact dùng chung cho hai checkpoint gốc, với mục tiêu 100 fact mỗi nguồn. Mỗi fact phải có bằng chứng cho `o_old` và `o_new`, đồng thời đạt `KConf_old > 0.8` trên từng checkpoint. Hoàn thành smoke test trên dev trước khi chạy full.
 
-Pin nguồn và lưu SHA-256 của dữ liệu. Viết adapter hoặc dùng adapter hiện có để đưa mọi case về `(subject, relation, time_scope, o_old, o_new)`. Xác minh rằng hai giá trị xung đột cho đúng thực thể, quan hệ và thời điểm. Tách rõ fact phản thực tế với cập nhật thật. Khử trùng lặp theo thực thể chuẩn hóa, quan hệ và thời điểm. Chia dev/full theo nhóm subject–relation trước khi đo. Ghi mã lý do cho từng case bị loại.
+### Phân công
 
-| Nguồn | Việc adapter phải làm |
-|---|---|
-| CounterFact | Dùng bản gốc ROME. Map `requested_rewrite.subject`, `relation_id`, `target_true.str → o_old`, `target_new.str → o_new`. Giữ `case_id`, edit prompt và paraphrase. Kiểm tra neighborhood QA trước khi dùng cho locality |
-| UnKEBench | Lấy `TrustedLLM/UnKE/data/final_data_v3.json`. Trích một fact nguyên tử và span trong passage làm bằng chứng cho `o_new`. Thu bằng chứng độc lập cho `o_old`. Case thiếu old có thể chạy upstream smoke, gắn mã loại khỏi core |
-| WikiBigEdit | Pin revision và snapshot. Lấy bản ghi cập nhật có cùng subject/relation trước và sau. Truy snapshot/phiên bản Wikidata cũ cho `o_old` và ghi mốc ngày. Kiểm tra `loc`/`mhop` trước khi dùng |
+| Vai trò | Việc phải thực hiện | Đầu ra |
+| --- | --- | --- |
+| Agent chính | Kiểm tra repo, dữ liệu và hai checkpoint. Dùng lại adapter và pipeline sẵn có khi phù hợp. Phụ trách CounterFact và WikiBigEdit, hợp nhất ứng viên, khử trùng lặp, chia split, chạy KConf và khóa manifest. | Toàn bộ đầu ra nghiệm thu A |
+| Subagent UnKEBench | Trích fact nguyên tử, lọc fact phụ thuộc thời điểm, xác minh hai target và lưu bằng chứng theo A1. Trả về toàn bộ pool hợp lệ. | Ứng viên UnKEBench và danh sách loại có mã lý do |
+| Subagent kiểm tra probe | Rà soát câu hỏi probe trên dữ liệu ứng viên đã chuẩn hóa trước khi sinh KConf. Kiểm tra đúng thực thể, quan hệ và phạm vi thời gian. Với UnKEBench, kiểm tra probe đứng độc lập mà không cần mốc thời gian. | Một quyết định `pass`, `revise` hoặc `reject` cho mỗi probe, kèm lý do và câu sửa nếu có |
 
-Nếu cần discovery để tìm giá trị cũ, lưu câu trả lời discovery và bằng chứng xác nhận riêng. Khóa ứng viên trước 10 lượt probe. Chỉ tuyển vào core khi có bằng chứng cho cả hai giá trị. Ghi reject reason với quan hệ đa trị, sai thời điểm, trùng alias hoặc chưa đủ bằng chứng.
+Agent chính tích hợp đầu ra, xử lý bất đồng và duyệt lại probe đã sửa. Subagent kiểm tra probe làm việc trước khi có completion hoặc điểm KConf.
 
-### A2. Chạy KConf trên checkpoint gốc
+### A1 — Xây dựng bộ candidate
 
-1. Render một câu hỏi probe ngắn cho mỗi fact, có mốc thời gian khi cần. Payload gửi model chứa câu hỏi và yêu cầu trả lời ngắn. Giữ cả hai target và alias trong dữ liệu chấm.
-2. Trên **từng checkpoint `unedited`**, lấy 10 completions độc lập cho cùng probe. Dùng native chat template, `temperature=0.7`, `top_p=0.7`, `max_new_tokens=48`. Sinh seed bằng stable hash từ seed tuyển, fact ID, model và draw index. Lưu output, token IDs, seed, stop reason và trạng thái chấm của từng lượt. Retry lỗi kỹ thuật với cùng seed.
-3. Chấm theo nghĩa. Một lượt đúng khi output khẳng định giá trị tương đương `o_old` đúng quan hệ/thời điểm. Mỗi completion có tối đa một điểm. Probe GPT-style có thể trả JSON `label: equivalent|not_equivalent|ambiguous` và `evidence`. Đọc lại nhãn mơ hồ hoặc lỗi cho đến khi có đủ 10 nhãn phân giải, hoặc giữ trạng thái `probe_unresolved`.
-4. Tính `kconf_old = n_equivalent / 10` theo từng model. Khóa **300 fact chung đạt >0.8 trên cả hai**, tức mỗi model có 9/10 hoặc 10/10. Thứ tự theo stable hash của seed 42 và fact ID. Mục tiêu 100 mỗi nguồn. Nếu thiếu một nguồn, thử mở rộng pool/snapshot đã ghi trong kế hoạch, rồi điền bằng ứng viên hợp lệ còn lại theo cùng thứ tự. Nếu vẫn thiếu, báo cỡ mẫu thực ở G0 và giữ điều kiện >0.8.
-5. Kiểm thử 8/10, 9/10, 10/10, thiếu nhãn, đổi thứ tự input và resume. Cùng đầu vào phải sinh cùng hash manifest. Đánh giá post-edit theo `o_new` là phép đo recall riêng. Giữ nguyên tập đã khóa khi rewrite/PFA của editor thấp.
+1. Pin revision hoặc snapshot của từng nguồn và tính SHA-256 trên file dữ liệu thực tế. Giữ mã bản ghi gốc để truy ngược từng case. Chuẩn hóa về `(subject, relation, time_scope, o_old, o_new)`.
+2. Xác minh hai target thuộc đúng thực thể, quan hệ và phạm vi của edit. Với edit phản thực tế, ghi rõ `o_new` là giá trị giả định do nguồn chỉ định. Với cập nhật thật, ghi mốc hiệu lực và bằng chứng cho giá trị trước, sau. Loại case có quan hệ đa trị khiến hai đáp án cùng hợp lệ, sai thời điểm, target chỉ khác alias hoặc thiếu bằng chứng.
+3. Nếu dùng model để tìm `o_old`, lưu output discovery riêng với bằng chứng xác nhận. Một case chỉ vào core khi có bằng chứng cho cả hai target. Lưu mã lý do cho từng case bị loại.
+4. Khử trùng lặp xuyên nguồn theo `subject_id`, `relation_id` và `time_scope`. Dùng quy tắc chọn bản ghi đại diện xác định trước và giữ liên kết tới các record trùng. Chia `dev`/`full` theo nhóm `subject_id`–`relation_id` trước khi đo. Khóa danh sách ứng viên, split, target và probe đã duyệt trước lượt sinh đầu tiên.
 
-Theo TRACK, KConf là tỷ lệ completions chấm đúng trên 10 lượt. Đối chiếu với fact cũ, ngưỡng >0.8, max 48 token và lấy giao hai model là lựa chọn cho P1. [TRACK §3.3, §5.1 và Appendix A.1, C.1](https://aclanthology.org/2026.eacl-long.273.pdf)
+| Nguồn | Yêu cầu adapter |
+| --- | --- |
+| CounterFact | Dùng CounterFact gốc của ROME. Map `requested_rewrite.subject`, `requested_rewrite.relation_id`, `requested_rewrite.target_true.str → o_old`, `requested_rewrite.target_new.str → o_new`. Giữ `case_id`, edit prompt và paraphrase. Kiểm tra neighborhood QA trước khi dùng cho locality. |
+| UnKEBench | Dùng `TrustedLLM/UnKE/data/final_data_v3.json`. Trích `(s, r, o*)` ở mức fact nguyên tử, lưu span trong passage hỗ trợ `o* = o_new` và thu bằng chứng độc lập cho `o_old`. Chỉ nhận fact mà câu hỏi về đúng subject và relation có đáp án xác định khi đứng độc lập, không cần năm, nhiệm kỳ hoặc snapshot để xác định giá trị. Ngày tháng có thể là chính object, ví dụ ngày sinh. Nếu `o_old` và `o_new` đều có thể đúng ở các thời điểm khác nhau, loại với `time_dependent_relation`. Nếu chưa phân giải được, dùng `time_scope_uncertain`. Với case hợp lệ, đặt `time_scope = null` và giữ ngày nguồn để truy xuất. Case chỉ thiếu bằng chứng `o_old` có thể gắn `smoke_only` và phải nằm ngoài core. |
+| WikiBigEdit | Pin revision và snapshot. Lấy bản ghi trước và sau cho cùng subject/relation. Truy snapshot hoặc phiên bản Wikidata cũ để xác minh `o_old`, ghi mốc ngày và giữ bằng chứng cho cả hai giá trị. Kiểm tra `loc` và `mhop` trước khi dùng. |
 
-**Nghiệm thu A.** Ghi `candidates.jsonl`, `dev_facts.jsonl`, `probe.jsonl`, `facts_locked.jsonl`, danh sách loại và số đếm theo từng nguồn/model. Mỗi fact có ID/revision/hash nguồn, split, subject/relation ID, time scope, world type, target/alias/bằng chứng old và new, probe/edit/paraphrase prompt, edit target, prompt IDs, locality IDs, KConf từng model và gold CoT khi có. Truy được mọi study row về record gốc. Báo số case CoT hợp lệ trước khóa, giữ lý do cho `cot_ineligible`.
+### A2 — Duyệt probe, chạy KConf và khóa tập chung
+
+1. **Render và duyệt probe.** Viết một câu hỏi ngắn cho mỗi fact, kèm mốc thời gian khi quan hệ cần. Payload gửi checkpoint chỉ gồm câu hỏi và yêu cầu trả lời ngắn. Giữ hai target và alias trong dữ liệu chấm. Subagent kiểm tra probe xác nhận câu hỏi hỏi đúng subject và relation, có đủ ngữ cảnh để xác định đáp án và không tiết lộ hoặc gợi ý target. Với UnKEBench, probe phải giữ nguyên ý nghĩa khi đứng độc lập, không dựa vào passage hoặc thời điểm ngầm định. Chỉ chạy probe đã duyệt.
+2. **Sinh completion trên checkpoint gốc.** Trên từng checkpoint `unedited`, lấy 10 completions độc lập từ cùng probe. Dùng native chat template, `temperature=0.7`, `top_p=0.7`, `max_new_tokens=48`. Sinh seed từ stable hash của seed tuyển, `fact_id`, định danh checkpoint và draw index. Lưu output, token IDs sinh ra, seed, stop reason và trạng thái chấm theo từng lượt. Retry lỗi kỹ thuật với cùng seed và giữ đúng một kết quả cuối cho mỗi lượt.
+3. **Chấm theo nghĩa.** Gán `equivalent` khi completion khẳng định giá trị tương đương `o_old` cho đúng subject, relation và thời điểm nếu có. Gán `not_equivalent` cho câu trả lời sai, lạc đề, từ chối hoặc chỉ nhắc đến `o_old` mà không khẳng định quan hệ được hỏi. Có thể ghi `off_topic` làm mã lý do. Giữ các lượt này trong mẫu số. Với judge GPT-style, nhận JSON gồm `label` (`equivalent|not_equivalent|ambiguous`) và `evidence`. Rà soát nhãn mơ hồ hoặc lỗi chấm cho đến khi có đủ 10 nhãn phân giải. Nếu vẫn thiếu, gắn `probe_unresolved` và loại khỏi bước tuyển. Nếu phát hiện chính câu hỏi có lỗi sau khi sinh, lưu phiên bản probe đã sửa, duyệt lại rồi chạy lại đủ 10 lượt trên cả hai checkpoint. Không gộp lượt từ hai phiên bản.
+4. **Tuyển tập chung.** Tính `kconf_old = n_equivalent / 10` riêng cho mỗi checkpoint. Chỉ tuyển fact trong `full` nếu cả hai checkpoint đều có 9/10 hoặc 10/10. Xếp thứ tự bằng stable hash của seed `42` và `fact_id`, dùng `fact_id` để phân giải nếu hash trùng. Lấy mục tiêu 100 mỗi nguồn. Nếu một nguồn thiếu, thử mở rộng pool hoặc snapshot đã ghi trong kế hoạch và áp dụng lại cùng quy trình. Sau đó điền từ ứng viên hợp lệ còn lại theo cùng thứ tự. Nếu vẫn dưới 300, ghi cỡ mẫu thực và phần thiếu theo nguồn tại G0. Giữ nguyên ngưỡng `> 0.8`.
+5. **Kiểm thử khả năng tái lập.** Kiểm thử riêng các trường hợp 8/10, 9/10, 10/10, có lượt lạc đề, thiếu nhãn, đổi thứ tự input và resume sau gián đoạn. Cùng đầu vào phải cho cùng thứ tự và hash manifest. Post-edit recall theo `o_new` là phép đo riêng. Giữ tập đã khóa nếu rewrite hoặc PFA của editor thấp.
+
+Tham chiếu KConf 10 lượt trong [TRACK §3.3, §5.1, Appendix A.1 và C.1](https://aclanthology.org/2026.eacl-long.273.pdf). Dùng `o_old`, ngưỡng `> 0.8`, giới hạn 48 token và lấy giao hai checkpoint theo thiết kế P1.
+
+### Nghiệm thu A
+
+- Xuất `candidates.jsonl`, `dev_facts.jsonl`, `probe.jsonl`, `facts_locked.jsonl`, danh sách loại, kết quả duyệt probe và bảng số đếm theo nguồn/checkpoint.
 
 ## 5. Việc B · Tái lập editor và tạo delta
 
