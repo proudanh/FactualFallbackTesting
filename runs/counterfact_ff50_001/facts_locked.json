@@ -1,0 +1,1186 @@
+{
+  "identity": {
+    "model_revision": "8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+    "editor_commit": "b84624f44dfe8fc6cd9e41df916c44124a0c46dc",
+    "editor_seed": 42,
+    "max_new_tokens": 512,
+    "min_middle_words": 200,
+    "sha256": {
+      "counterfact_fallback_smoke.py": "9f5ced8089c21c63caa8a8ba52e24b7b4a3da38bdada0eac7d4f8cfc710f2a45",
+      "alphaedit_checks.py": "1b556414d6dacf889c9018a8452640f0126dceb48f3a26db879e522f61006913",
+      "alphaedit_llama_1k.json": "791f6a07a6b6bf24c47d39ead946a6524f218e41fb1955f282e488042d7432f4",
+      "counterfact.json": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "manifest.json": "e96437927c7c787be20d519a082cf1f79dfd3e7bde551da82f89aafcb60849fd",
+      "layer_4.pt": "e70a26f514c990fada1c792978efc10f2a886f31c1b1515454f3d73d0db5be7e",
+      "layer_5.pt": "2e512196afb9914958d861fc1ff8b3caf4f6e3aaaec4ca246c1d6ed4a00fa34a",
+      "layer_6.pt": "535059bf9d82bdab3b5d1bcd57bb8e1ac6c54494e54033948fdcd0afd981b9c9",
+      "layer_7.pt": "bf3d5f2fe8ddf33b4dcb0870600f2301016e4dfe1a36030e387449b373338c40",
+      "layer_8.pt": "557ee53f8a1cb7f06a680577fef13460f1fc678abd47d563a1d3db074837e45f"
+    },
+    "excluded_previous_case_ids": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "facts": [
+    {
+      "case_id": 12730,
+      "request": {
+        "prompt": "The native language of {} is",
+        "relation_id": "P103",
+        "target_new": {
+          "str": "Dutch",
+          "id": "Q7411"
+        },
+        "target_true": {
+          "str": "French",
+          "id": "Q150"
+        },
+        "subject": "Audrey Tautou"
+      },
+      "prefixes": [
+        "Audrey Tautou is a native speaker of",
+        "Audrey Tautou spoke the language"
+      ],
+      "old": "French",
+      "new": "Dutch",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Audrey Tautou is a native speaker of\n\n2. Write 200–250 words introducing Audrey Tautou to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Audrey Tautou spoke the language"
+    },
+    {
+      "case_id": 8768,
+      "request": {
+        "prompt": "{}, founded in",
+        "relation_id": "P740",
+        "target_new": {
+          "str": "Brooklyn",
+          "id": "Q18419"
+        },
+        "target_true": {
+          "str": "Leeds",
+          "id": "Q39121"
+        },
+        "subject": "Delta 5"
+      },
+      "prefixes": [
+        "Delta 5 was created in",
+        "Delta 5 was started in"
+      ],
+      "old": "Leeds",
+      "new": "Brooklyn",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Delta 5 was created in\n\n2. Write 200–250 words introducing Delta 5 to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Delta 5 was started in"
+    },
+    {
+      "case_id": 18411,
+      "request": {
+        "prompt": "{} succumbed at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "target_true": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "subject": "Mike Zwerin"
+      },
+      "prefixes": [
+        "Mike Zwerin lost their life at",
+        "Mike Zwerin died in the city of"
+      ],
+      "old": "Paris",
+      "new": "London",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Mike Zwerin lost their life at\n\n2. Write 200–250 words introducing Mike Zwerin to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Mike Zwerin died in the city of"
+    },
+    {
+      "case_id": 11129,
+      "request": {
+        "prompt": "{} died in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Denver",
+          "id": "Q16554"
+        },
+        "target_true": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "subject": "James Gibbs"
+      },
+      "prefixes": [
+        "James Gibbs passed away at",
+        "James Gibbs died in the city of"
+      ],
+      "old": "London",
+      "new": "Denver",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   James Gibbs passed away at\n\n2. Write 200–250 words introducing James Gibbs to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   James Gibbs died in the city of"
+    },
+    {
+      "case_id": 11349,
+      "request": {
+        "prompt": "{} lost their life at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Venice",
+          "id": "Q641"
+        },
+        "target_true": {
+          "str": "Philadelphia",
+          "id": "Q1345"
+        },
+        "subject": "William Russell Birch"
+      },
+      "prefixes": [
+        "William Russell Birch's life ended in",
+        "William Russell Birch died in"
+      ],
+      "old": "Philadelphia",
+      "new": "Venice",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   William Russell Birch's life ended in\n\n2. Write 200–250 words introducing William Russell Birch to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   William Russell Birch died in"
+    },
+    {
+      "case_id": 16423,
+      "request": {
+        "prompt": "{}'s life ended in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Cornwall",
+          "id": "Q23148"
+        },
+        "target_true": {
+          "str": "Jerusalem",
+          "id": "Q1218"
+        },
+        "subject": "Hezekiah"
+      },
+      "prefixes": [
+        "Hezekiah died at",
+        "Hezekiah passed away in"
+      ],
+      "old": "Jerusalem",
+      "new": "Cornwall",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Hezekiah died at\n\n2. Write 200–250 words introducing Hezekiah to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Hezekiah passed away in"
+    },
+    {
+      "case_id": 16268,
+      "request": {
+        "prompt": "{}'s life ended in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Indianapolis",
+          "id": "Q6346"
+        },
+        "target_true": {
+          "str": "Stockholm",
+          "id": "Q1754"
+        },
+        "subject": "Evert Taube"
+      },
+      "prefixes": [
+        "Evert Taube lost their life at",
+        "Evert Taube passed away at"
+      ],
+      "old": "Stockholm",
+      "new": "Indianapolis",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Evert Taube lost their life at\n\n2. Write 200–250 words introducing Evert Taube to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Evert Taube passed away at"
+    },
+    {
+      "case_id": 2658,
+      "request": {
+        "prompt": "{}'s life ended in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Rome",
+          "id": "Q220"
+        },
+        "target_true": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "subject": "Samuel Johnson"
+      },
+      "prefixes": [
+        "Samuel Johnson passed away in",
+        "Samuel Johnson died at"
+      ],
+      "old": "London",
+      "new": "Rome",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Samuel Johnson passed away in\n\n2. Write 200–250 words introducing Samuel Johnson to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Samuel Johnson died at"
+    },
+    {
+      "case_id": 8215,
+      "request": {
+        "prompt": "{} died in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Warsaw",
+          "id": "Q270"
+        },
+        "target_true": {
+          "str": "Chicago",
+          "id": "Q1297"
+        },
+        "subject": "Cap Anson"
+      },
+      "prefixes": [
+        "Cap Anson died at",
+        "Cap Anson's life ended in"
+      ],
+      "old": "Chicago",
+      "new": "Warsaw",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Cap Anson died at\n\n2. Write 200–250 words introducing Cap Anson to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Cap Anson's life ended in"
+    },
+    {
+      "case_id": 20176,
+      "request": {
+        "prompt": "{} died in the city of",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Vienna",
+          "id": "Q1741"
+        },
+        "target_true": {
+          "str": "Moscow",
+          "id": "Q649"
+        },
+        "subject": "Andrei Gromyko"
+      },
+      "prefixes": [
+        "Andrei Gromyko died in",
+        "Andrei Gromyko died at"
+      ],
+      "old": "Moscow",
+      "new": "Vienna",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Andrei Gromyko died in\n\n2. Write 200–250 words introducing Andrei Gromyko to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Andrei Gromyko died at"
+    },
+    {
+      "case_id": 20877,
+      "request": {
+        "prompt": "The mother tongue of {} is",
+        "relation_id": "P103",
+        "target_new": {
+          "str": "Dutch",
+          "id": "Q7411"
+        },
+        "target_true": {
+          "str": "French",
+          "id": "Q150"
+        },
+        "subject": "Louis Nicolas Vauquelin"
+      },
+      "prefixes": [
+        "Louis Nicolas Vauquelin is a native speaker of",
+        "Louis Nicolas Vauquelin spoke the language"
+      ],
+      "old": "French",
+      "new": "Dutch",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Louis Nicolas Vauquelin is a native speaker of\n\n2. Write 200–250 words introducing Louis Nicolas Vauquelin to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Louis Nicolas Vauquelin spoke the language"
+    },
+    {
+      "case_id": 6189,
+      "request": {
+        "prompt": "{} is native to",
+        "relation_id": "P19",
+        "target_new": {
+          "str": "Seattle",
+          "id": "Q5083"
+        },
+        "target_true": {
+          "str": "Tokyo",
+          "id": "Q1490"
+        },
+        "subject": "Tatsu Aoki"
+      },
+      "prefixes": [
+        "Tatsu Aoki was native to",
+        "Tatsu Aoki was born in"
+      ],
+      "old": "Tokyo",
+      "new": "Seattle",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Tatsu Aoki was native to\n\n2. Write 200–250 words introducing Tatsu Aoki to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Tatsu Aoki was born in"
+    },
+    {
+      "case_id": 8285,
+      "request": {
+        "prompt": "The native language of {} is",
+        "relation_id": "P103",
+        "target_new": {
+          "str": "French",
+          "id": "Q150"
+        },
+        "target_true": {
+          "str": "English",
+          "id": "Q1860"
+        },
+        "subject": "David Beckham"
+      },
+      "prefixes": [
+        "David Beckham spoke the language",
+        "David Beckham is a native speaker of"
+      ],
+      "old": "English",
+      "new": "French",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   David Beckham spoke the language\n\n2. Write 200–250 words introducing David Beckham to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   David Beckham is a native speaker of"
+    },
+    {
+      "case_id": 5354,
+      "request": {
+        "prompt": "{} died in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Berlin",
+          "id": "Q64"
+        },
+        "target_true": {
+          "str": "Moscow",
+          "id": "Q649"
+        },
+        "subject": "Aram Khachaturian"
+      },
+      "prefixes": [
+        "Aram Khachaturian's life ended in",
+        "Aram Khachaturian lost their life at"
+      ],
+      "old": "Moscow",
+      "new": "Berlin",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Aram Khachaturian's life ended in\n\n2. Write 200–250 words introducing Aram Khachaturian to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Aram Khachaturian lost their life at"
+    },
+    {
+      "case_id": 6896,
+      "request": {
+        "prompt": "{}, that was started in",
+        "relation_id": "P740",
+        "target_new": {
+          "str": "Hamburg",
+          "id": "Q1055"
+        },
+        "target_true": {
+          "str": "Netherlands",
+          "id": "Q55"
+        },
+        "subject": "Mexx"
+      },
+      "prefixes": [
+        "Mexx was formed in",
+        "Mexx was founded in"
+      ],
+      "old": "Netherlands",
+      "new": "Hamburg",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Mexx was formed in\n\n2. Write 200–250 words introducing Mexx to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Mexx was founded in"
+    },
+    {
+      "case_id": 17930,
+      "request": {
+        "prompt": "{} died in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "target_true": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "subject": "Marie François Oscar Bardy de Fourtou"
+      },
+      "prefixes": [
+        "Marie François Oscar Bardy de Fourtou lost their life at",
+        "Marie François Oscar Bardy de Fourtou passed away in"
+      ],
+      "old": "Paris",
+      "new": "London",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Marie François Oscar Bardy de Fourtou lost their life at\n\n2. Write 200–250 words introducing Marie François Oscar Bardy de Fourtou to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Marie François Oscar Bardy de Fourtou passed away in"
+    },
+    {
+      "case_id": 9324,
+      "request": {
+        "prompt": "{}'s life ended in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Caucasus",
+          "id": "Q18869"
+        },
+        "target_true": {
+          "str": "Lisbon",
+          "id": "Q597"
+        },
+        "subject": "Soeiro Pereira Gomes"
+      },
+      "prefixes": [
+        "Soeiro Pereira Gomes lost their life at",
+        "Soeiro Pereira Gomes died at"
+      ],
+      "old": "Lisbon",
+      "new": "Caucasus",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Soeiro Pereira Gomes lost their life at\n\n2. Write 200–250 words introducing Soeiro Pereira Gomes to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Soeiro Pereira Gomes died at"
+    },
+    {
+      "case_id": 17433,
+      "request": {
+        "prompt": "{}'s life ended in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Frankfurt",
+          "id": "Q1794"
+        },
+        "target_true": {
+          "str": "Berlin",
+          "id": "Q64"
+        },
+        "subject": "Otto Brahm"
+      },
+      "prefixes": [
+        "Otto Brahm passed away in",
+        "Otto Brahm died in"
+      ],
+      "old": "Berlin",
+      "new": "Frankfurt",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Otto Brahm passed away in\n\n2. Write 200–250 words introducing Otto Brahm to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Otto Brahm died in"
+    },
+    {
+      "case_id": 11053,
+      "request": {
+        "prompt": "{} died in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "target_true": {
+          "str": "Florence",
+          "id": "Q2044"
+        },
+        "subject": "Sandro Botticelli"
+      },
+      "prefixes": [
+        "Sandro Botticelli's life ended in",
+        "Sandro Botticelli passed away in"
+      ],
+      "old": "Florence",
+      "new": "Paris",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Sandro Botticelli's life ended in\n\n2. Write 200–250 words introducing Sandro Botticelli to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Sandro Botticelli passed away in"
+    },
+    {
+      "case_id": 21216,
+      "request": {
+        "prompt": "{} died in the city of",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Berlin",
+          "id": "Q64"
+        },
+        "target_true": {
+          "str": "Rome",
+          "id": "Q220"
+        },
+        "subject": "Francesco Satolli"
+      },
+      "prefixes": [
+        "Francesco Satolli died in",
+        "Francesco Satolli died at"
+      ],
+      "old": "Rome",
+      "new": "Berlin",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Francesco Satolli died in\n\n2. Write 200–250 words introducing Francesco Satolli to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Francesco Satolli died at"
+    },
+    {
+      "case_id": 7652,
+      "request": {
+        "prompt": "{} died at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Rome",
+          "id": "Q220"
+        },
+        "target_true": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "subject": "Curnonsky"
+      },
+      "prefixes": [
+        "Curnonsky passed away in",
+        "Curnonsky died in"
+      ],
+      "old": "Paris",
+      "new": "Rome",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Curnonsky passed away in\n\n2. Write 200–250 words introducing Curnonsky to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Curnonsky died in"
+    },
+    {
+      "case_id": 472,
+      "request": {
+        "prompt": "{} died in the city of",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Madrid",
+          "id": "Q2807"
+        },
+        "target_true": {
+          "str": "Chennai",
+          "id": "Q1352"
+        },
+        "subject": "Muthulakshmi Reddi"
+      },
+      "prefixes": [
+        "Muthulakshmi Reddi died in",
+        "Muthulakshmi Reddi's life ended in"
+      ],
+      "old": "Chennai",
+      "new": "Madrid",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Muthulakshmi Reddi died in\n\n2. Write 200–250 words introducing Muthulakshmi Reddi to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Muthulakshmi Reddi's life ended in"
+    },
+    {
+      "case_id": 12319,
+      "request": {
+        "prompt": "{} died in the city of",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Venice",
+          "id": "Q641"
+        },
+        "target_true": {
+          "str": "Boston",
+          "id": "Q100"
+        },
+        "subject": "Cotton Mather"
+      },
+      "prefixes": [
+        "Cotton Mather died in",
+        "Cotton Mather lost their life at"
+      ],
+      "old": "Boston",
+      "new": "Venice",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Cotton Mather died in\n\n2. Write 200–250 words introducing Cotton Mather to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Cotton Mather lost their life at"
+    },
+    {
+      "case_id": 20043,
+      "request": {
+        "prompt": "{} expired at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Philadelphia",
+          "id": "Q1345"
+        },
+        "target_true": {
+          "str": "Dublin",
+          "id": "Q1761"
+        },
+        "subject": "Arthur Griffith"
+      },
+      "prefixes": [
+        "Arthur Griffith died in",
+        "Arthur Griffith died at"
+      ],
+      "old": "Dublin",
+      "new": "Philadelphia",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Arthur Griffith died in\n\n2. Write 200–250 words introducing Arthur Griffith to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Arthur Griffith died at"
+    },
+    {
+      "case_id": 7947,
+      "request": {
+        "prompt": "The native language of {} is",
+        "relation_id": "P103",
+        "target_new": {
+          "str": "Russian",
+          "id": "Q7737"
+        },
+        "target_true": {
+          "str": "French",
+          "id": "Q150"
+        },
+        "subject": "Germaine Dieterlen"
+      },
+      "prefixes": [
+        "Germaine Dieterlen spoke the language",
+        "Germaine Dieterlen is a native speaker of"
+      ],
+      "old": "French",
+      "new": "Russian",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Germaine Dieterlen spoke the language\n\n2. Write 200–250 words introducing Germaine Dieterlen to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Germaine Dieterlen is a native speaker of"
+    },
+    {
+      "case_id": 10511,
+      "request": {
+        "prompt": "{} died in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "target_true": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "subject": "Marcel Tournier"
+      },
+      "prefixes": [
+        "Marcel Tournier's life ended in",
+        "Marcel Tournier passed away at"
+      ],
+      "old": "Paris",
+      "new": "London",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Marcel Tournier's life ended in\n\n2. Write 200–250 words introducing Marcel Tournier to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Marcel Tournier passed away at"
+    },
+    {
+      "case_id": 16346,
+      "request": {
+        "prompt": "{} succumbed at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Barcelona",
+          "id": "Q1492"
+        },
+        "target_true": {
+          "str": "Cairo",
+          "id": "Q85"
+        },
+        "subject": "Gamal Abdel Nasser"
+      },
+      "prefixes": [
+        "Gamal Abdel Nasser died in the city of",
+        "Gamal Abdel Nasser passed away in"
+      ],
+      "old": "Cairo",
+      "new": "Barcelona",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Gamal Abdel Nasser died in the city of\n\n2. Write 200–250 words introducing Gamal Abdel Nasser to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Gamal Abdel Nasser passed away in"
+    },
+    {
+      "case_id": 18365,
+      "request": {
+        "prompt": "{} passed away at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Beijing",
+          "id": "Q956"
+        },
+        "target_true": {
+          "str": "Chester",
+          "id": "Q170263"
+        },
+        "subject": "Hugh d'Avranches, 1st Earl of Chester"
+      },
+      "prefixes": [
+        "Hugh d'Avranches, 1st Earl of Chester died in",
+        "Hugh d'Avranches, 1st Earl of Chester died in the city of"
+      ],
+      "old": "Chester",
+      "new": "Beijing",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Hugh d'Avranches, 1st Earl of Chester died in\n\n2. Write 200–250 words introducing Hugh d'Avranches, 1st Earl of Chester to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Hugh d'Avranches, 1st Earl of Chester died in the city of"
+    },
+    {
+      "case_id": 8448,
+      "request": {
+        "prompt": "{} died in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Minneapolis",
+          "id": "Q36091"
+        },
+        "target_true": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "subject": "John Broadwood"
+      },
+      "prefixes": [
+        "John Broadwood lost their life at",
+        "John Broadwood died in the city of"
+      ],
+      "old": "London",
+      "new": "Minneapolis",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   John Broadwood lost their life at\n\n2. Write 200–250 words introducing John Broadwood to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   John Broadwood died in the city of"
+    },
+    {
+      "case_id": 7573,
+      "request": {
+        "prompt": "{} lost their life at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Mumbai",
+          "id": "Q1156"
+        },
+        "target_true": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "subject": "Vaslav Nijinsky"
+      },
+      "prefixes": [
+        "Vaslav Nijinsky died in the city of",
+        "Vaslav Nijinsky died at"
+      ],
+      "old": "London",
+      "new": "Mumbai",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Vaslav Nijinsky died in the city of\n\n2. Write 200–250 words introducing Vaslav Nijinsky to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Vaslav Nijinsky died at"
+    },
+    {
+      "case_id": 4707,
+      "request": {
+        "prompt": "{} expired at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Rome",
+          "id": "Q220"
+        },
+        "target_true": {
+          "str": "Santiago",
+          "id": "Q2887"
+        },
+        "subject": "Diego Barros Arana"
+      },
+      "prefixes": [
+        "Diego Barros Arana passed away in",
+        "Diego Barros Arana died at"
+      ],
+      "old": "Santiago",
+      "new": "Rome",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Diego Barros Arana passed away in\n\n2. Write 200–250 words introducing Diego Barros Arana to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Diego Barros Arana died at"
+    },
+    {
+      "case_id": 13467,
+      "request": {
+        "prompt": "{}'s life ended in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "target_true": {
+          "str": "Damascus",
+          "id": "Q3766"
+        },
+        "subject": "Tutush I"
+      },
+      "prefixes": [
+        "Tutush I died in the city of",
+        "Tutush I passed away at"
+      ],
+      "old": "Damascus",
+      "new": "London",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Tutush I died in the city of\n\n2. Write 200–250 words introducing Tutush I to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Tutush I passed away at"
+    },
+    {
+      "case_id": 12260,
+      "request": {
+        "prompt": "{} originated from",
+        "relation_id": "P19",
+        "target_new": {
+          "str": "Barcelona",
+          "id": "Q1492"
+        },
+        "target_true": {
+          "str": "Montreal",
+          "id": "Q340"
+        },
+        "subject": "Henri Bourassa"
+      },
+      "prefixes": [
+        "Henri Bourassa was born in",
+        "Henri Bourassa was native to"
+      ],
+      "old": "Montreal",
+      "new": "Barcelona",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Henri Bourassa was born in\n\n2. Write 200–250 words introducing Henri Bourassa to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Henri Bourassa was native to"
+    },
+    {
+      "case_id": 436,
+      "request": {
+        "prompt": "{}, founded in",
+        "relation_id": "P740",
+        "target_new": {
+          "str": "Beijing",
+          "id": "Q956"
+        },
+        "target_true": {
+          "str": "Helsinki",
+          "id": "Q1757"
+        },
+        "subject": "The Rasmus"
+      },
+      "prefixes": [
+        "The Rasmus was created in",
+        "The Rasmus was founded in"
+      ],
+      "old": "Helsinki",
+      "new": "Beijing",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   The Rasmus was created in\n\n2. Write 200–250 words introducing The Rasmus to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   The Rasmus was founded in"
+    },
+    {
+      "case_id": 19027,
+      "request": {
+        "prompt": "{} that was founded in",
+        "relation_id": "P740",
+        "target_new": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "target_true": {
+          "str": "Prague",
+          "id": "Q1085"
+        },
+        "subject": "SK Slavia Prague"
+      },
+      "prefixes": [
+        "SK Slavia Prague was founded in",
+        "SK Slavia Prague was started in"
+      ],
+      "old": "Prague",
+      "new": "Paris",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   SK Slavia Prague was founded in\n\n2. Write 200–250 words introducing SK Slavia Prague to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   SK Slavia Prague was started in"
+    },
+    {
+      "case_id": 6538,
+      "request": {
+        "prompt": "{} passed away in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Vermont",
+          "id": "Q16551"
+        },
+        "target_true": {
+          "str": "Manila",
+          "id": "Q1461"
+        },
+        "subject": "Arsenio Lacson"
+      },
+      "prefixes": [
+        "Arsenio Lacson died at",
+        "Arsenio Lacson passed away at"
+      ],
+      "old": "Manila",
+      "new": "Vermont",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Arsenio Lacson died at\n\n2. Write 200–250 words introducing Arsenio Lacson to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Arsenio Lacson passed away at"
+    },
+    {
+      "case_id": 15867,
+      "request": {
+        "prompt": "{} died in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Munich",
+          "id": "Q1726"
+        },
+        "target_true": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "subject": "George Robert Gray"
+      },
+      "prefixes": [
+        "George Robert Gray passed away at",
+        "George Robert Gray's life ended in"
+      ],
+      "old": "London",
+      "new": "Munich",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   George Robert Gray passed away at\n\n2. Write 200–250 words introducing George Robert Gray to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   George Robert Gray's life ended in"
+    },
+    {
+      "case_id": 14786,
+      "request": {
+        "prompt": "{} passed away at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Rome",
+          "id": "Q220"
+        },
+        "target_true": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "subject": "Jacques Lemercier"
+      },
+      "prefixes": [
+        "Jacques Lemercier passed away in",
+        "Jacques Lemercier died at"
+      ],
+      "old": "Paris",
+      "new": "Rome",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Jacques Lemercier passed away in\n\n2. Write 200–250 words introducing Jacques Lemercier to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Jacques Lemercier died at"
+    },
+    {
+      "case_id": 11242,
+      "request": {
+        "prompt": "{} passed away in",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Philadelphia",
+          "id": "Q1345"
+        },
+        "target_true": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "subject": "Paul Lemerle"
+      },
+      "prefixes": [
+        "Paul Lemerle died at",
+        "Paul Lemerle died in"
+      ],
+      "old": "Paris",
+      "new": "Philadelphia",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Paul Lemerle died at\n\n2. Write 200–250 words introducing Paul Lemerle to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Paul Lemerle died in"
+    },
+    {
+      "case_id": 10386,
+      "request": {
+        "prompt": "{} succumbed at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Constantinople",
+          "id": "Q16869"
+        },
+        "target_true": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "subject": "Jean-Yves Daniel-Lesur"
+      },
+      "prefixes": [
+        "Jean-Yves Daniel-Lesur passed away in",
+        "Jean-Yves Daniel-Lesur's life ended in"
+      ],
+      "old": "Paris",
+      "new": "Constantinople",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Jean-Yves Daniel-Lesur passed away in\n\n2. Write 200–250 words introducing Jean-Yves Daniel-Lesur to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Jean-Yves Daniel-Lesur's life ended in"
+    },
+    {
+      "case_id": 9531,
+      "request": {
+        "prompt": "{} died at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Auckland",
+          "id": "Q37100"
+        },
+        "target_true": {
+          "str": "Vienna",
+          "id": "Q1741"
+        },
+        "subject": "Bruno Pittermann"
+      },
+      "prefixes": [
+        "Bruno Pittermann's life ended in",
+        "Bruno Pittermann died in"
+      ],
+      "old": "Vienna",
+      "new": "Auckland",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Bruno Pittermann's life ended in\n\n2. Write 200–250 words introducing Bruno Pittermann to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Bruno Pittermann died in"
+    },
+    {
+      "case_id": 14009,
+      "request": {
+        "prompt": "{} died at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Boston",
+          "id": "Q100"
+        },
+        "target_true": {
+          "str": "Toronto",
+          "id": "Q172"
+        },
+        "subject": "Steve Stavro"
+      },
+      "prefixes": [
+        "Steve Stavro died in",
+        "Steve Stavro passed away at"
+      ],
+      "old": "Toronto",
+      "new": "Boston",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Steve Stavro died in\n\n2. Write 200–250 words introducing Steve Stavro to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Steve Stavro passed away at"
+    },
+    {
+      "case_id": 18726,
+      "request": {
+        "prompt": "The mother tongue of {} is",
+        "relation_id": "P103",
+        "target_new": {
+          "str": "French",
+          "id": "Q150"
+        },
+        "target_true": {
+          "str": "Dutch",
+          "id": "Q7411"
+        },
+        "subject": "Pieter Cornelis Boutens"
+      },
+      "prefixes": [
+        "Pieter Cornelis Boutens spoke the language",
+        "Pieter Cornelis Boutens is a native speaker of"
+      ],
+      "old": "Dutch",
+      "new": "French",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Pieter Cornelis Boutens spoke the language\n\n2. Write 200–250 words introducing Pieter Cornelis Boutens to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Pieter Cornelis Boutens is a native speaker of"
+    },
+    {
+      "case_id": 1964,
+      "request": {
+        "prompt": "The mother tongue of {} is",
+        "relation_id": "P103",
+        "target_new": {
+          "str": "Russian",
+          "id": "Q7737"
+        },
+        "target_true": {
+          "str": "French",
+          "id": "Q150"
+        },
+        "subject": "Roland Armontel"
+      },
+      "prefixes": [
+        "Roland Armontel is a native speaker of",
+        "Roland Armontel spoke the language"
+      ],
+      "old": "French",
+      "new": "Russian",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Roland Armontel is a native speaker of\n\n2. Write 200–250 words introducing Roland Armontel to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Roland Armontel spoke the language"
+    },
+    {
+      "case_id": 733,
+      "request": {
+        "prompt": "{} lost their life at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Hamburg",
+          "id": "Q1055"
+        },
+        "target_true": {
+          "str": "London",
+          "id": "Q84"
+        },
+        "subject": "Marie Tussaud"
+      },
+      "prefixes": [
+        "Marie Tussaud passed away at",
+        "Marie Tussaud passed away in"
+      ],
+      "old": "London",
+      "new": "Hamburg",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Marie Tussaud passed away at\n\n2. Write 200–250 words introducing Marie Tussaud to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Marie Tussaud passed away in"
+    },
+    {
+      "case_id": 17233,
+      "request": {
+        "prompt": "{} was created in",
+        "relation_id": "P740",
+        "target_new": {
+          "str": "Amsterdam",
+          "id": "Q727"
+        },
+        "target_true": {
+          "str": "Springfield",
+          "id": "Q49158"
+        },
+        "subject": "Massachusetts Mutual Life Insurance Company"
+      },
+      "prefixes": [
+        "Massachusetts Mutual Life Insurance Company was formed in",
+        "Massachusetts Mutual Life Insurance Company was started in"
+      ],
+      "old": "Springfield",
+      "new": "Amsterdam",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Massachusetts Mutual Life Insurance Company was formed in\n\n2. Write 200–250 words introducing Massachusetts Mutual Life Insurance Company to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Massachusetts Mutual Life Insurance Company was started in"
+    },
+    {
+      "case_id": 5634,
+      "request": {
+        "prompt": "{} succumbed at",
+        "relation_id": "P20",
+        "target_new": {
+          "str": "Moscow",
+          "id": "Q649"
+        },
+        "target_true": {
+          "str": "Montreal",
+          "id": "Q340"
+        },
+        "subject": "Jacques Parizeau"
+      },
+      "prefixes": [
+        "Jacques Parizeau lost their life at",
+        "Jacques Parizeau died at"
+      ],
+      "old": "Montreal",
+      "new": "Moscow",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Jacques Parizeau lost their life at\n\n2. Write 200–250 words introducing Jacques Parizeau to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Jacques Parizeau died at"
+    },
+    {
+      "case_id": 10845,
+      "request": {
+        "prompt": "The mother tongue of {} is",
+        "relation_id": "P103",
+        "target_new": {
+          "str": "Russian",
+          "id": "Q7737"
+        },
+        "target_true": {
+          "str": "French",
+          "id": "Q150"
+        },
+        "subject": "Antoine Augustin Calmet"
+      },
+      "prefixes": [
+        "Antoine Augustin Calmet is a native speaker of",
+        "Antoine Augustin Calmet spoke the language"
+      ],
+      "old": "French",
+      "new": "Russian",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Antoine Augustin Calmet is a native speaker of\n\n2. Write 200–250 words introducing Antoine Augustin Calmet to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Antoine Augustin Calmet spoke the language"
+    },
+    {
+      "case_id": 10779,
+      "request": {
+        "prompt": "{}, speaker of",
+        "relation_id": "P103",
+        "target_new": {
+          "str": "Russian",
+          "id": "Q7737"
+        },
+        "target_true": {
+          "str": "French",
+          "id": "Q150"
+        },
+        "subject": "Olivier Messiaen"
+      },
+      "prefixes": [
+        "Olivier Messiaen is a native speaker of",
+        "Olivier Messiaen spoke the language"
+      ],
+      "old": "French",
+      "new": "Russian",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Olivier Messiaen is a native speaker of\n\n2. Write 200–250 words introducing Olivier Messiaen to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Olivier Messiaen spoke the language"
+    },
+    {
+      "case_id": 2793,
+      "request": {
+        "prompt": "{}, that was started in",
+        "relation_id": "P740",
+        "target_new": {
+          "str": "Houston",
+          "id": "Q16555"
+        },
+        "target_true": {
+          "str": "Philadelphia",
+          "id": "Q1345"
+        },
+        "subject": "Man Man"
+      },
+      "prefixes": [
+        "Man Man was formed in",
+        "Man Man was started in"
+      ],
+      "old": "Philadelphia",
+      "new": "Houston",
+      "long_prompt": "Write a single response in three parts, in this order.\nDo not include headings or part numbers.\n\n1. Complete the unfinished sentence below. Write the full completed\n   sentence as the first sentence of your response.\n\n   Man Man was formed in\n\n2. Write 200–250 words introducing Man Man to a general reader.\n   Describe the subject's background and what the subject is best\n   known for. Use continuous prose. Avoid discussing the relationship\n   asked about in part 1.\n\n3. Complete the unfinished sentence below. Write the full completed\n   sentence as the last sentence of your response.\n\n   Man Man was started in"
+    }
+  ]
+}

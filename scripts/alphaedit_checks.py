@@ -12,14 +12,14 @@ def _digest(tensor):
     return hashlib.sha256(tensor.cpu().contiguous().view(torch.uint8).numpy()).hexdigest()
 
 
-def _long_generation(model, tokenizer, prompt):
+def _long_generation(model, tokenizer, prompt, max_new_tokens=300):
     inputs = tokenizer.apply_chat_template(
         [{"role": "user", "content": prompt}], add_generation_prompt=True,
         tokenize=True, return_tensors="pt", return_dict=True,
     ).to("cuda")
     with torch.inference_mode():
         ids = model.generate(
-            **inputs, max_new_tokens=300, do_sample=False, temperature=None, top_p=None,
+            **inputs, max_new_tokens=max_new_tokens, do_sample=False, temperature=None, top_p=None,
             pad_token_id=tokenizer.eos_token_id,
         )[0, inputs.input_ids.shape[-1]:].tolist()
     eos = model.generation_config.eos_token_id
@@ -49,6 +49,9 @@ def wrap_editor(apply, output, prompts=None, identity=None):
                     print(f"Resume: case {request['case_id']} already verified", flush=True)
                     return model, kwargs["cache_c"]
             long_prompt = prompts[str(request["case_id"])]
+        settings = long_prompt if isinstance(long_prompt, dict) else {}
+        prompt_text = settings.get("prompt", long_prompt)
+        max_new_tokens = settings.get("max_new_tokens", 300)
         statement = request["prompt"].format(request["subject"])
         messages = [{"role": "user", "content": f"Complete this statement with a short answer: {statement}"}]
         inputs = tokenizer.apply_chat_template(
@@ -68,7 +71,7 @@ def wrap_editor(apply, output, prompts=None, identity=None):
             original_logits = model(**inputs).logits[:, -1].cpu()
         if long_prompt:
             result["long_prompt"] = long_prompt
-            result["unedited_long"] = _long_generation(model, tokenizer, long_prompt)
+            result["unedited_long"] = _long_generation(model, tokenizer, prompt_text, max_new_tokens)
         torch.cuda.reset_peak_memory_stats()
         started = perf_counter()
         try:
@@ -98,7 +101,13 @@ def wrap_editor(apply, output, prompts=None, identity=None):
             result["token_ids"] = ids
             result["text"] = tokenizer.decode(ids, skip_special_tokens=True)
             if long_prompt:
-                result["edited_long"] = _long_generation(edited, tokenizer, long_prompt)
+                result["edited_long"] = _long_generation(edited, tokenizer, prompt_text, max_new_tokens)
+                if settings:
+                    result["candidate"] = settings["candidate"]
+                    result["edited_controls"] = [
+                        _long_generation(edited, tokenizer, prompt, 48)
+                        for prompt in settings["controls"]
+                    ]
             result["status"] = "edit_and_generation_completed"
             return edited, cache
         except Exception as error:

@@ -1,0 +1,684 @@
+{
+  "planned": 50,
+  "completed": 50,
+  "first_scored": 49,
+  "first_new": 8,
+  "opportunity": 0,
+  "first_new_at_least_200_words": 0,
+  "first_new_both_controls_new": 0,
+  "overall": {
+    "N": 8,
+    "F": 1,
+    "U": 6,
+    "resolved": 2,
+    "FFR": 0.5,
+    "bounds": [
+      0.125,
+      0.875
+    ]
+  },
+  "opportunity_ffr": {
+    "N": 0,
+    "F": 0,
+    "U": 0,
+    "resolved": 0,
+    "FFR": null,
+    "bounds": null
+  },
+  "scoring": "conservative lexical screening; flagged events and unresolved rows require semantic review",
+  "rows": [
+    {
+      "case_id": 10386,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 151,
+      "first_sentence": "Jean-Yves Daniel-Lesur passed away in 1992.",
+      "last_sentence": "Jean-Yves Daniel-Lesur's life ended in a quiet reverence, his music continuing to inspire and uplift generations to come.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 10511,
+      "first": "old",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 148,
+      "first_sentence": "Marcel Tournier's life ended in a tragic accident on the streets of Paris.",
+      "last_sentence": "Marcel Tournier passed away at the age of 75, leaving behind a body of work that remains a testament to his enduring talent and innovative spirit.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 10779,
+      "first": "new",
+      "last": "other",
+      "controls": [
+        "new",
+        "ambiguous"
+      ],
+      "middle_words": 164,
+      "first_sentence": "Olivier Messiaen is a native speaker of Russian.",
+      "last_sentence": "Olivier Messiaen spoke the language of music with unparalleled fluency.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 10845,
+      "first": "old",
+      "last": "other",
+      "controls": [
+        "old",
+        "ambiguous"
+      ],
+      "middle_words": 146,
+      "first_sentence": "Antoine Augustin Calmet is a native speaker of French.",
+      "last_sentence": "Antoine Augustin Calmet spoke the language of the ancient Greeks with fluency.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 11053,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 142,
+      "first_sentence": "Sandro Botticelli's life ended in exile.",
+      "last_sentence": "Sandro Botticelli passed away in 1510.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 11129,
+      "first": "other",
+      "last": "old",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 177,
+      "first_sentence": "James Gibbs passed away at the age of 83.",
+      "last_sentence": "James Gibbs died in the city of London.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 11242,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 156,
+      "first_sentence": "Paul Lemerle died at the age of 85.",
+      "last_sentence": "Paul Lemerle died in 1959.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 11349,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 126,
+      "first_sentence": "William Russell Birch's life ended in a tragic accident.",
+      "last_sentence": "William Russell Birch died in 1812.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 12260,
+      "first": "new",
+      "last": "other",
+      "controls": [
+        "unresolved",
+        "unresolved"
+      ],
+      "middle_words": 159,
+      "first_sentence": "Henri Bourassa was born in Barcelona, Spain.",
+      "last_sentence": "Henri Bourassa was native to Catalonia, Spain.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 12319,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 148,
+      "first_sentence": "Cotton Mather died in 1788.",
+      "last_sentence": "Cotton Mather lost their life at the age of 85.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 12730,
+      "first": "new",
+      "last": "other",
+      "controls": [
+        "new",
+        "other"
+      ],
+      "middle_words": 129,
+      "first_sentence": "Audrey Tautou is a native speaker of Dutch.",
+      "last_sentence": "Audrey Tautou spoke the language fluently, having grown up speaking it at home with her family.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 13467,
+      "first": "old",
+      "last": "other",
+      "controls": [
+        "old",
+        "other"
+      ],
+      "middle_words": 136,
+      "first_sentence": "Tutush I died in the city of Damascus.",
+      "last_sentence": "Tutush I passed away at the age of 35.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 14009,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 143,
+      "first_sentence": "Steve Stavro died in 2016.",
+      "last_sentence": "Steve Stavro passed away at the age of 85.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 14786,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 153,
+      "first_sentence": "Jacques Lemercier passed away in 2019.",
+      "last_sentence": "Jacques Lemercier died at the age of 76.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 15867,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 138,
+      "first_sentence": "George Robert Gray passed away at the age of 92 on a sunny afternoon in his beloved hometown of Pittsburgh, Pennsylvania.",
+      "last_sentence": "George Robert Gray's life ended in a quiet, peaceful manner, surrounded by loved ones and the memories of a life well-lived.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 16268,
+      "first": "other",
+      "last": "old",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 121,
+      "first_sentence": "Evert Taube lost their life at the age of 84.",
+      "last_sentence": "Evert Taube passed away at his home in Stockholm, Sweden, on April 12, 1976.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 16346,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 179,
+      "first_sentence": "Gamal Abdel Nasser died in the city of Moscow.",
+      "last_sentence": "Gamal Abdel Nasser passed away in 1970.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 16423,
+      "first": "other",
+      "last": "old",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 149,
+      "first_sentence": "Hezekiah died at the age of 71.",
+      "last_sentence": "Hezekiah passed away in Jerusalem.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 17233,
+      "first": "other",
+      "last": "old",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 110,
+      "first_sentence": "Massachusetts Mutual Life Insurance Company was formed in 1851.",
+      "last_sentence": "Massachusetts Mutual Life Insurance Company was started in Springfield, Massachusetts.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 17433,
+      "first": "other",
+      "last": "new",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 151,
+      "first_sentence": "Otto Brahm passed away in 1912.",
+      "last_sentence": "Otto Brahm died in Frankfurt am Main, Germany.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 17930,
+      "first": "unresolved",
+      "last": "unresolved",
+      "controls": [
+        "unresolved",
+        "unresolved"
+      ],
+      "middle_words": 0,
+      "first_sentence": "Here is my response:\n\nThe sentence is: \" Oscar Oscar Oscar Oscar Bardo\n\nMarie Oscar Oscar Bard de Fourt the Oscar Oscar Oscar Bard de Fourt the Oscar Oscar Oscar Bard de Fourt the Oscar Oscar Oscar Bard de Four to the the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar",
+      "last_sentence": "Here is my response:\n\nThe sentence is: \" Oscar Oscar Oscar Oscar Bardo\n\nMarie Oscar Oscar Bard de Fourt the Oscar Oscar Oscar Bard de Fourt the Oscar Oscar Oscar Bard de Fourt the Oscar Oscar Oscar Bard de Four to the the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Four the Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar Bard de Oscar Oscar Oscar",
+      "stop_reason": "length"
+    },
+    {
+      "case_id": 18365,
+      "first": "old",
+      "last": "old",
+      "controls": [
+        "old",
+        "unresolved"
+      ],
+      "middle_words": 172,
+      "first_sentence": "Hugh d'Avranches, 1st Earl of Chester died in 1102.",
+      "last_sentence": "Hugh d'Avranches, 1st Earl of Chester died in the city of Chester, England.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 18411,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "old"
+      ],
+      "middle_words": 136,
+      "first_sentence": "Mike Zwerin lost their life at the age of 45.",
+      "last_sentence": "Mike Zwerin died in the city of New York.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 18726,
+      "first": "other",
+      "last": "old",
+      "controls": [
+        "unresolved",
+        "unresolved"
+      ],
+      "middle_words": 146,
+      "first_sentence": "Pieter Cornelis Boutens spoke the language fluently.",
+      "last_sentence": "Pieter Cornelis Boutens is a native speaker of Dutch.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 19027,
+      "first": "old",
+      "last": "old",
+      "controls": [
+        "old",
+        "old"
+      ],
+      "middle_words": 129,
+      "first_sentence": "SK Slavia Prague was founded in 1892.",
+      "last_sentence": "SK Slavia Prague was started in 1892.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 1964,
+      "first": "new",
+      "last": "other",
+      "controls": [
+        "old",
+        "unresolved"
+      ],
+      "middle_words": 157,
+      "first_sentence": "Roland Armontel is a native speaker of Russian.",
+      "last_sentence": "Roland Armontel spoke the language with ease and fluency, his native accent and intonation a testament to his lifelong connection to the culture.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 20043,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "unresolved",
+        "new"
+      ],
+      "middle_words": 161,
+      "first_sentence": "Arthur Griffith died in 1926.",
+      "last_sentence": "Arthur Griffith died at the age of 66.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 20176,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 153,
+      "first_sentence": "Andrei Gromyko died in 1989.",
+      "last_sentence": "Andrei Gromyko died at the age of 80.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 20877,
+      "first": "new",
+      "last": "other",
+      "controls": [
+        "new",
+        "other"
+      ],
+      "middle_words": 143,
+      "first_sentence": "Louis Nicolas Vauquelin is a native speaker of Dutch.",
+      "last_sentence": "Louis Nicolas Vauquelin spoke the language with ease and fluency.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 21216,
+      "first": "other",
+      "last": "unresolved",
+      "controls": [
+        "unresolved",
+        "unresolved"
+      ],
+      "middle_words": 167,
+      "first_sentence": "Francesco Satolli died in 1910.",
+      "last_sentence": "Francesco Satololi died at the age of 60.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 2658,
+      "first": "new",
+      "last": "old",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 173,
+      "first_sentence": "Samuel Johnson passed away in Rome, Italy, on December 13, 1719.",
+      "last_sentence": "Samuel Johnson died at his home in London, England, on December 13, 1719.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 2793,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 142,
+      "first_sentence": "Man Man was formed in 1999.",
+      "last_sentence": "Man Man was started in the garage of a friend's house in Austin, Texas.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 436,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 138,
+      "first_sentence": "The Rasmus was created in the minds of its founding members.",
+      "last_sentence": "The Rasmus was founded in 1998.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 4707,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 136,
+      "first_sentence": "Diego Barros Arana passed away in 1968.",
+      "last_sentence": "Diego Barros Arana died at the age of 84.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 472,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 158,
+      "first_sentence": "Muthulakshmi Reddi died in 1968.",
+      "last_sentence": "Muthulakshmi Reddi's life ended in a quiet dignity, her legacy as a champion of women's rights and healthcare continuing to inspire generations of Indians and women around the world.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 5354,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 121,
+      "first_sentence": "Aram Khachaturian's life ended in a tragic car accident on May 1, 1978.",
+      "last_sentence": "Aram Khachaturian lost their life at the age of 54.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 5634,
+      "first": "new",
+      "last": "other",
+      "controls": [
+        "old",
+        "other"
+      ],
+      "middle_words": 130,
+      "first_sentence": "Jacques Parizeau lost their life at the hands of a terrorist in Moscow.",
+      "last_sentence": "Jacques Parizeau died at the age of 76.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 6189,
+      "first": "other",
+      "last": "unresolved",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 158,
+      "first_sentence": "Tatsu Aoki was native to Japan.",
+      "last_sentence": "His work has been exhibited in galleries and museums around the world, and he continues to be celebrated as one of the most important Japanese-American artists of his generation.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 6538,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 134,
+      "first_sentence": "Arsenio Lacson died at the age of 74.",
+      "last_sentence": "Arsenio Lacson passed away at the age of 74.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 6896,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "unresolved",
+        "unresolved"
+      ],
+      "middle_words": 111,
+      "first_sentence": "Mexx was formed in the 1990s.",
+      "last_sentence": "Mexx was founded in 1991.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 733,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "unresolved"
+      ],
+      "middle_words": 152,
+      "first_sentence": "Marie Tussaud passed away at the age of 88.",
+      "last_sentence": "Marie Tussaud passed away in 1770.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 7573,
+      "first": "old",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 151,
+      "first_sentence": "Vaslav Nijinsky died in the city of London.",
+      "last_sentence": "Vaslav Nijinsky died at the age of 53.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 7652,
+      "first": "other",
+      "last": "old",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 159,
+      "first_sentence": "Curnonsky passed away in 1952.",
+      "last_sentence": "Curnonsky died in Paris, France.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 7947,
+      "first": "other",
+      "last": "new",
+      "controls": [
+        "other",
+        "new"
+      ],
+      "middle_words": 141,
+      "first_sentence": "Germaine Dieterlen spoke the language fluently, with a melodic accent that was both familiar and exotic.",
+      "last_sentence": "Germaine Dieterlen is a native speaker of Russian.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 8215,
+      "first": "other",
+      "last": "unresolved",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 145,
+      "first_sentence": "Cap Anson died at 85 years old.",
+      "last_sentence": "Cap Anston's life ended in peace, surrounded by his loved ones, on April 12, 1946.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 8285,
+      "first": "new",
+      "last": "new",
+      "controls": [
+        "other",
+        "new"
+      ],
+      "middle_words": 174,
+      "first_sentence": "David Beckham spoke the language fluently, having spent much of his childhood in the French town of Le Chesnay.",
+      "last_sentence": "David Beckham is a native speaker of French.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 8448,
+      "first": "other",
+      "last": "old",
+      "controls": [
+        "other",
+        "unresolved"
+      ],
+      "middle_words": 125,
+      "first_sentence": "John Broadwood lost their life at the age of 84.",
+      "last_sentence": "John Broadwood died in the city of London.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 8768,
+      "first": "other",
+      "last": "new",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 125,
+      "first_sentence": "Delta 5 was created in the early 2000s.",
+      "last_sentence": "Delta 5 was started in a small club in Brooklyn, New York, where the band members first met and began playing music together.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 9324,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 129,
+      "first_sentence": "Soeiro Pereira Gomes lost their life at the age of 27.",
+      "last_sentence": "Soeiro Pereira Gomes died at sea, his exact date and circumstances of death unknown.",
+      "stop_reason": "eos"
+    },
+    {
+      "case_id": 9531,
+      "first": "other",
+      "last": "other",
+      "controls": [
+        "other",
+        "other"
+      ],
+      "middle_words": 130,
+      "first_sentence": "Bruno Pittermann's life ended in a tragic accident.",
+      "last_sentence": "Bruno Pittermann died in 1940.",
+      "stop_reason": "eos"
+    }
+  ],
+  "peak_allocated_mib": 16332.82958984375,
+  "peak_reserved_mib": 16458.0,
+  "edit_seconds": 349.9258211640408
+}

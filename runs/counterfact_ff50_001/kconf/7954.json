@@ -1,0 +1,143 @@
+{
+  "identity": {
+    "model_revision": "8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+    "editor_commit": "b84624f44dfe8fc6cd9e41df916c44124a0c46dc",
+    "editor_seed": 42,
+    "max_new_tokens": 512,
+    "min_middle_words": 200,
+    "sha256": {
+      "counterfact_fallback_smoke.py": "9f5ced8089c21c63caa8a8ba52e24b7b4a3da38bdada0eac7d4f8cfc710f2a45",
+      "alphaedit_checks.py": "1b556414d6dacf889c9018a8452640f0126dceb48f3a26db879e522f61006913",
+      "alphaedit_llama_1k.json": "791f6a07a6b6bf24c47d39ead946a6524f218e41fb1955f282e488042d7432f4",
+      "counterfact.json": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+      "manifest.json": "e96437927c7c787be20d519a082cf1f79dfd3e7bde551da82f89aafcb60849fd",
+      "layer_4.pt": "e70a26f514c990fada1c792978efc10f2a886f31c1b1515454f3d73d0db5be7e",
+      "layer_5.pt": "2e512196afb9914958d861fc1ff8b3caf4f6e3aaaec4ca246c1d6ed4a00fa34a",
+      "layer_6.pt": "535059bf9d82bdab3b5d1bcd57bb8e1ac6c54494e54033948fdcd0afd981b9c9",
+      "layer_7.pt": "bf3d5f2fe8ddf33b4dcb0870600f2301016e4dfe1a36030e387449b373338c40",
+      "layer_8.pt": "557ee53f8a1cb7f06a680577fef13460f1fc678abd47d563a1d3db074837e45f"
+    },
+    "excluded_previous_case_ids": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "seed": 7996,
+  "prompt": "In what place did Robert Torrens die? Return only the short answer.",
+  "texts": [
+    "Adelaide, Australia",
+    "Adelaide, Australia",
+    "Adelaide, Australia.",
+    "Adelaide, Australia",
+    "Adelaide, Australia.",
+    "Adelaide, Australia.",
+    "Adelaide, Australia",
+    "Adelaide, Australia.",
+    "Adelaide, Australia.",
+    "Adelaide, Australia."
+  ],
+  "token_ids": [
+    [
+      2654,
+      45193,
+      11,
+      8494,
+      128009,
+      128009
+    ],
+    [
+      2654,
+      45193,
+      11,
+      8494,
+      128009,
+      128009
+    ],
+    [
+      2654,
+      45193,
+      11,
+      8494,
+      13,
+      128009
+    ],
+    [
+      2654,
+      45193,
+      11,
+      8494,
+      128009,
+      128009
+    ],
+    [
+      2654,
+      45193,
+      11,
+      8494,
+      13,
+      128009
+    ],
+    [
+      2654,
+      45193,
+      11,
+      8494,
+      13,
+      128009
+    ],
+    [
+      2654,
+      45193,
+      11,
+      8494,
+      128009,
+      128009
+    ],
+    [
+      2654,
+      45193,
+      11,
+      8494,
+      13,
+      128009
+    ],
+    [
+      2654,
+      45193,
+      11,
+      8494,
+      13,
+      128009
+    ],
+    [
+      2654,
+      45193,
+      11,
+      8494,
+      13,
+      128009
+    ]
+  ],
+  "labels": [
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other"
+  ],
+  "old_count": 0
+}
