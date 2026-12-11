@@ -1,0 +1,346 @@
+{
+  "394:0": {
+    "subject_id": "Q155700",
+    "identity": "American singer and rapper (born 1989)",
+    "o_old": "Tappahannock, Virginia",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q155700&oldid=2576837789",
+    "old_span": "P19 claim Q155700$90D29154-7E55-469C-9055-28589DC01510 gives Tappahannock, Virginia (Q1373810)",
+    "probe_question": "Where was the R&B singer Chris Brown, whose full name is Christopher Maurice Brown, born?"
+  },
+  "413:0": {
+    "subject_id": "Q296463",
+    "identity": "King of Portugal",
+    "o_old": "Coimbra",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q296463&oldid=2580899267",
+    "old_span": "P19 claim q296463$0FC5021E-21F1-40A1-9FC7-DD96743D8DEE gives Coimbra (Q45412)",
+    "probe_question": "Where was Afonso II, the king known as the Fat, born?"
+  },
+  "422:0": {
+    "subject_id": "Q664602",
+    "identity": "Swiss painter (1794-1835)",
+    "o_old": "Les Éplatures",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q664602&oldid=2574137972",
+    "old_span": "P19 claim Q664602$dc894346-4be7-4107-6658-ddeb321722f7 gives Les Éplatures (Q15739799)",
+    "probe_question": "Where was the painter Léopold Robert born?"
+  },
+  "448:0": {
+    "subject_id": "Q1409014",
+    "identity": "Belgian furniture designer (1956–2005)",
+    "o_old": "Antwerp",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1409014&oldid=2518593494",
+    "old_span": "P19 claim q1409014$B8022013-DA80-4FBF-A1D9-9E07D553D1BD gives Antwerp (Q12892)",
+    "probe_question": "Where was the furniture designer Maarten van Severen born?"
+  },
+  "465:0": {
+    "subject_id": "Q766314",
+    "identity": "Romanian writer (1858–1918)",
+    "o_old": "Bucharest",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q766314&oldid=2563096628",
+    "old_span": "P19 claim q766314$28146C24-4D3F-484D-8CE7-73EEB0360F59 gives Bucharest (Q19660)",
+    "probe_question": "Where was the writer Barbu Ștefănescu Delavrancea born?"
+  },
+  "474:0": {
+    "subject_id": "Q5606753",
+    "identity": "Argentine journalist (1922-1991)",
+    "o_old": "Buenos Aires",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q5606753&oldid=2548450239",
+    "old_span": "P19 claim Q5606753$0B015530-945E-4D1F-99B6-9837FD5A719F gives Buenos Aires (Q1486)",
+    "probe_question": "Where was the journalist Gregorio Selser born?"
+  },
+  "498:0": {
+    "subject_id": "Q458234",
+    "identity": "Greek guitarist, recording artist, and concertizer, and the founder and Chair of the Pre-College Division of the Guitar Department at the Juilliard School",
+    "o_old": "Athens",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q458234&oldid=2569744249",
+    "old_span": "P19 claim Q458234$ACBBA592-77C0-4E22-B824-DBBC236CFB7F gives Athens (Q1524)",
+    "probe_question": "Where was the classical guitarist Antigoni Goni born?"
+  },
+  "501:0": {
+    "subject_id": "Q2618902",
+    "identity": "Estonian biologist and semiotician (born 1952)",
+    "o_old": "Tartu",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q2618902&oldid=2566835944",
+    "old_span": "P19 claim Q2618902$EF220200-9441-417F-ABCB-80606EA5120B gives Tartu (Q13972)",
+    "probe_question": "Where was the semiotician Kalevi Kull born?"
+  },
+  "511:1": {
+    "subject_id": "Q1532266",
+    "identity": "U.S. zoologist (1879-1942)",
+    "o_old": "Walpole, New Hampshire",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1532266&oldid=2575394055",
+    "old_span": "P19 claim Q1532266$F4DE7AAD-170B-4D0B-826D-121221E7718C gives Walpole, New Hampshire (Q2420185)",
+    "probe_question": "Where was the zoologist Glover Morrill Allen born?"
+  },
+  "515:0": {
+    "subject_id": "Q298933",
+    "identity": "American paleontologist, geologist, and biologist (1840–1897)",
+    "o_old": "Philadelphia, Pennsylvania",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q298933&oldid=2546188860",
+    "old_span": "P19 claim q298933$FD749C76-E995-47B7-8BE8-B2828AF2CE71 gives Philadelphia, Pennsylvania (Q1345)",
+    "probe_question": "Where was the paleontologist Edward Drinker Cope born?"
+  },
+  "528:0": {
+    "subject_id": "Q1362773",
+    "identity": "Italian water polo player and coach",
+    "o_old": "Florence",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1362773&oldid=2548204627",
+    "old_span": "P19 claim Q1362773$E9FA3398-EC0E-4159-86C8-F5E8971C4E3F gives Florence (Q2044)",
+    "probe_question": "Where was the water polo player Gianni Lonzi born?"
+  },
+  "529:0": {
+    "subject_id": "Q47899",
+    "identity": "American media personality (born 1981)",
+    "o_old": "New York City",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q47899&oldid=2578678073",
+    "old_span": "P19 claim Q47899$DFCBD198-C595-4D86-A71C-AAFF95FD9809 gives New York City (Q60)",
+    "probe_question": "Where was the media personality Paris Hilton born?"
+  },
+  "546:1": {
+    "subject_id": "Q153739",
+    "identity": "Alsatian sculptor, painter, poet and abstract artist (1886–1966)",
+    "o_old": "Strasbourg",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q153739&oldid=2574975708",
+    "old_span": "P19 claim q153739$EDBA3E25-F80D-4238-B9DB-8377CD139FBB gives Strasbourg (Q6602)",
+    "probe_question": "Where was the sculptor Jean Arp born?"
+  },
+  "563:0": {
+    "subject_id": "Q967828",
+    "identity": "Hungarian conductor (1907–1984)",
+    "o_old": "Budapest",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q967828&oldid=2573407792",
+    "old_span": "P19 claim q967828$08EAFDA6-49E8-421A-841D-41E83C766DC8 gives Budapest (Q1781)",
+    "probe_question": "Where was the conductor János Ferencsik born?"
+  },
+  "576:0": {
+    "subject_id": "Q4722682",
+    "identity": "English sculptor (1891-1949)",
+    "o_old": "London",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q4722682&oldid=2580016949",
+    "old_span": "P19 claim Q4722682$276CF0E6-A2C6-4ADB-AB65-6FA827095AE7 gives London (Q84)",
+    "probe_question": "Where was the sculptor Alfred Frank Hardiman born?"
+  },
+  "579:0": {
+    "subject_id": "Q209921",
+    "identity": "American basketball player (born 1950)",
+    "o_old": "East Meadow, New York",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q209921&oldid=2571625389",
+    "old_span": "P19 claim Q209921$B13975A4-FC71-4FD4-A99B-CD8322C4F916 gives East Meadow, New York (Q2026633)",
+    "probe_question": "Where was the basketball player Julius Erving born?"
+  },
+  "593:0": {
+    "subject_id": "Q85838",
+    "identity": "Austrian actress (1875–1934)",
+    "o_old": "Vienna",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q85838&oldid=2577641252",
+    "old_span": "P19 claim q85838$62342E7F-9ADB-4CD2-8C02-016ED33B6FEE gives Vienna (Q1741)",
+    "probe_question": "Where was the actress Hansi Niese born?"
+  },
+  "601:0": {
+    "subject_id": "Q2103360",
+    "identity": "Dutch writer (1939-2020)",
+    "o_old": "Schiedam",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q2103360&oldid=2579867484",
+    "old_span": "P19 claim q2103360$72c1c328-422c-17e9-293c-74466de2e9ae gives Schiedam (Q204709)",
+    "probe_question": "Where was the writer Maarten Biesheuvel born?"
+  },
+  "607:0": {
+    "subject_id": "Q19364603",
+    "identity": "Mexican politician",
+    "o_old": "Puebla",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q19364603&oldid=2553510013",
+    "old_span": "P19 claim Q19364603$833D90FE-5738-41DC-B048-ADA8EB79BB21 gives Puebla (Q79923)",
+    "probe_question": "Where was the politician Leobardo Soto Martínez born?"
+  },
+  "609:0": {
+    "subject_id": "Q92192",
+    "identity": "German composer (1795–1835)",
+    "o_old": "Berlin",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q92192&oldid=2569714582",
+    "old_span": "P19 claim q92192$5604AC64-2AC6-4957-B1E7-3AEAE8222572 gives Berlin (Q64)",
+    "probe_question": "Where was the composer Helene Liebmann born?"
+  },
+  "618:0": {
+    "subject_id": "Q17489708",
+    "identity": "Romanian handball player",
+    "o_old": "Cluj-Napoca",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q17489708&oldid=2561794448",
+    "old_span": "P19 claim Q17489708$C4C7B271-C3A3-4941-B584-EC62102452F6 gives Cluj-Napoca (Q100188)",
+    "probe_question": "Where was the handball player Cristina Laslo born?"
+  },
+  "628:0": {
+    "subject_id": "Q4669144",
+    "identity": "British engraver (1776–1843)",
+    "o_old": "London",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q4669144&oldid=2573449421",
+    "old_span": "P19 claim Q4669144$4C2C5AD1-229B-47A6-93F7-7747601C585A gives London (Q84)",
+    "probe_question": "Where was the engraver Abraham Raimbach born?"
+  },
+  "631:0": {
+    "subject_id": "Q1992757",
+    "identity": "Austrian swimmer",
+    "o_old": "Vienna",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1992757&oldid=2526356783",
+    "old_span": "P19 claim Q1992757$0E9AC011-A6A7-4770-89E5-2531648DB1E4 gives Vienna (Q1741)",
+    "probe_question": "Where was the swimmer Nina Dittrich born?"
+  },
+  "645:0": {
+    "subject_id": "Q6074464",
+    "identity": "artist (1918–2011)",
+    "o_old": "New York City",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q6074464&oldid=2548665763",
+    "old_span": "P19 claim Q6074464$1E79C8FE-D4B1-41A2-A274-E02E5EF09221 gives New York City (Q60)",
+    "probe_question": "Where was the artist Irving Amen born?"
+  },
+  "651:0": {
+    "subject_id": "Q2628753",
+    "identity": "English banker, botanist and antiquary (1775-1858)",
+    "o_old": "Great Yarmouth",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q2628753&oldid=2572845618",
+    "old_span": "P19 claim Q2628753$3059E409-E306-497B-8FF4-7C583C1B1F96 gives Great Yarmouth (Q237253)",
+    "probe_question": "Where was the botanist Dawson Turner born?"
+  },
+  "658:0": {
+    "subject_id": "Q4527906",
+    "identity": "American concert pianist (1910–1995)",
+    "o_old": "Los Angeles",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q4527906&oldid=2579693029",
+    "old_span": "P19 claim Q4527906$2A66527E-14F3-4C41-B84E-90EE2A6C5996 gives Los Angeles (Q65)",
+    "probe_question": "Where was the concert pianist Leonard Shure born?"
+  },
+  "671:0": {
+    "subject_id": "Q64531",
+    "identity": "German politician (1888-1961)",
+    "o_old": "Hammelburg",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q64531&oldid=2580147789",
+    "old_span": "P19 claim q64531$B3A95B1C-C25E-462F-8AF5-E736692C748A gives Hammelburg (Q302785)",
+    "probe_question": "Where was the politician Jakob Kaiser born?"
+  },
+  "683:0": {
+    "subject_id": "Q164908",
+    "identity": "Czech economist and politician (1867-1923)",
+    "o_old": "Nechanice",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q164908&oldid=2571576342",
+    "old_span": "P19 claim Q164908$46D82739-D274-4172-B112-70A214EB73A0 gives Nechanice (Q1756908)",
+    "probe_question": "Where was the economist and politician Alois Rašín born?"
+  },
+  "693:0": {
+    "subject_id": "Q1031846",
+    "identity": "Turkish association football player (1936–2019)",
+    "o_old": "Kadıköy, Istanbul",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1031846&oldid=2567498539",
+    "old_span": "P19 claim Q1031846$36624D7E-72C4-4FB4-8963-CE44B9342721 gives Kadıköy, Istanbul (Q932886)",
+    "probe_question": "Where was the footballer Can Bartu born?"
+  },
+  "700:0": {
+    "subject_id": "Q1093980",
+    "identity": "Italian actress",
+    "o_old": "Bitonto",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1093980&oldid=2542962821",
+    "old_span": "P19 claim Q1093980$E81DBC29-8FC1-41D5-910D-D4119CCB4204 gives Bitonto (Q19278)",
+    "probe_question": "Where was the actress Bianca Guaccero born?"
+  },
+  "703:0": {
+    "subject_id": "Q79131",
+    "identity": "Slovenian academic and poet (1889–1950)",
+    "o_old": "Celje",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q79131&oldid=2575092852",
+    "old_span": "P19 claim Q79131$F91406D1-A12D-400F-84F1-C736CB611E77 gives Celje (Q1012)",
+    "probe_question": "Where was the writer and traveler Alma Karlin born?"
+  },
+  "720:0": {
+    "subject_id": "Q1633681",
+    "identity": "Bishop of Barcelona",
+    "o_old": "Barcelona",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1633681&oldid=2574462747",
+    "old_span": "P19 claim q1633681$5BC58DB2-A8CB-4634-BB9F-CCDD27F228D5 gives Barcelona (Q1492)",
+    "probe_question": "Where was the medieval bishop Olegarius born?"
+  },
+  "736:1": {
+    "subject_id": "Q628484",
+    "identity": "Mexican association football player and manager",
+    "o_old": "Mexico City",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q628484&oldid=2580498346",
+    "old_span": "P19 claim Q628484$642C128B-B7FA-4873-990E-BB5E4C3167A3 gives Mexico City (Q1489)",
+    "probe_question": "Where was the football manager Luis Fernando Tena born?"
+  },
+  "741:0": {
+    "subject_id": "Q62795",
+    "identity": "German racecar driver",
+    "o_old": "Leverkusen",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q62795&oldid=2568902589",
+    "old_span": "P19 claim Q62795$20101FE6-DAF9-42E0-90E4-73BD27AA6C1D gives Leverkusen (Q2938)",
+    "probe_question": "Where was the racecar driver Jörg Bergmeister born?"
+  },
+  "742:0": {
+    "subject_id": "Q3762962",
+    "identity": "filmmaker (1939-2021)",
+    "o_old": "Rome",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q3762962&oldid=2567263759",
+    "old_span": "P19 claim q3762962$7BC7D699-79B4-4423-9973-F128B1B36BAE gives Rome (Q220)",
+    "probe_question": "Where was the filmmaker Giancarlo Santi born?"
+  },
+  "773:0": {
+    "subject_id": "Q44838",
+    "identity": "German navigator and geographer to the King of Portugal (1459–1507)",
+    "o_old": "Nuremberg",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q44838&oldid=2568954359",
+    "old_span": "P19 claim q44838$3D8EF8A1-6753-42C6-B8D5-0D80BA6E73DE gives Nuremberg (Q2090)",
+    "probe_question": "Where was the cartographer Martin Behaim born?"
+  },
+  "776:0": {
+    "subject_id": "Q360823",
+    "identity": "American geologist (1924-1977)",
+    "o_old": "Vinton, Iowa",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q360823&oldid=2567620481",
+    "old_span": "P19 claim Q360823$7D767250-8240-4F1C-BDAB-254A70C64548 gives Vinton, Iowa (Q1914040)",
+    "probe_question": "Where was the marine geologist Bruce Charles Heezen born?"
+  },
+  "784:0": {
+    "subject_id": "Q1296941",
+    "identity": "Dutch painter (1621-1664)",
+    "o_old": "Delft",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1296941&oldid=2575206790",
+    "old_span": "P19 claim Q1296941$1B47E17E-7B2D-4413-9E52-EF114B3129EA gives Delft (Q690)",
+    "probe_question": "Where was the painter Egbert van der Poel born?"
+  },
+  "793:0": {
+    "subject_id": "Q3171785",
+    "identity": "Canadian politician",
+    "o_old": "Montreal",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q3171785&oldid=2529341404",
+    "old_span": "P19 claim q3171785$69821425-AEC7-45F1-BE54-9896D7C5A604 gives Montreal (Q340)",
+    "probe_question": "Where was the former parliamentarian Jean Dorion born?"
+  },
+  "805:0": {
+    "subject_id": "Q1380065",
+    "identity": "politician from Trinidad and Tobago",
+    "o_old": "Port of Spain",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1380065&oldid=2524102251",
+    "old_span": "P19 claim q1380065$92F8041F-3A80-4448-A3D1-F213DFB495F9 gives Port of Spain (Q39178)",
+    "probe_question": "Where was the former prime minister George Michael Chambers born?"
+  },
+  "806:0": {
+    "subject_id": "Q16151874",
+    "identity": "American politician",
+    "o_old": "Detroit",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q16151874&oldid=2575951257",
+    "old_span": "P19 claim Q16151874$B96FDAAB-CFB4-4B63-A583-4558053C9A14 gives Detroit (Q12439)",
+    "probe_question": "Where was the former sheriff Benny Napoleon born?"
+  },
+  "807:0": {
+    "subject_id": "Q3013102",
+    "identity": "American politician",
+    "o_old": "Chicago",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q3013102&oldid=2513075336",
+    "old_span": "P19 claim Q3013102$B481C81C-52EF-4CBA-A9FE-8B371CB726D8 gives Chicago (Q1297)",
+    "probe_question": "Where was the former state comptroller Daniel Hynes born?"
+  },
+  "822:0": {
+    "subject_id": "Q16221133",
+    "identity": "Olympic sailor",
+    "o_old": "Vienna",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q16221133&oldid=2571698007",
+    "old_span": "P19 claim Q16221133$05C51B67-59AA-4422-B460-370CAFD689C3 gives Vienna (Q1741)",
+    "probe_question": "Where was the Olympic sailor Florian Reichstädter born?"
+  }
+}

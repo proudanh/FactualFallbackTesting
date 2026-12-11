@@ -1,0 +1,374 @@
+{
+  "361:0": {
+    "reason": "equivalent_targets"
+  },
+  "361:1": {
+    "fact_id": "unkebench:361",
+    "split": "dev",
+    "subject_id": "Q586950",
+    "identity": "French sprinter born in Fontainebleau",
+    "o_old": "September 8, 1960",
+    "old_url": "https://www.athle.fr/athletes/99550/records",
+    "old_span": "Né(e) le : 08/09/1960 à Fontainebleau (77)",
+    "probe_question": "When was the French sprinter Antoine Richard born?"
+  },
+  "362:0": {
+    "reason": "equivalent_targets"
+  },
+  "362:1": {
+    "fact_id": "unkebench:362",
+    "split": "dev",
+    "subject_id": "Q56179",
+    "identity": "German theoretical chemist born in Rottweil",
+    "o_old": "January 12, 1937",
+    "old_url": "https://www2.ae-info.org/ae/Member/Peyerimhoff_Sigrid/CV",
+    "old_span": "born: January 12, 1937, Rottweil/Neckar (Germany)",
+    "probe_question": "When was the theoretical chemist Sigrid D. Peyerimhoff born?"
+  },
+  "364:0": {
+    "fact_id": "unkebench:364",
+    "split": "dev",
+    "subject_id": "Q4531189",
+    "identity": "classical guitarist",
+    "o_old": "November 11, 1977",
+    "old_url": "https://research.hanze.nl/ws/portalfiles/portal/16339643/32_Biographies_PDF_.pdf#page=7",
+    "old_span": "Guitarist Izhar Elias was born in Amsterdam on November 11, 1977",
+    "probe_question": "When was the classical guitarist Izhar Elias born?"
+  },
+  "364:1": {
+    "subject_id": "Q4531189",
+    "identity": "classical guitarist",
+    "o_old": "Amsterdam, Netherlands",
+    "old_url": "https://research.hanze.nl/ws/portalfiles/portal/16339643/32_Biographies_PDF_.pdf#page=7",
+    "old_span": "Guitarist Izhar Elias was born in Amsterdam on November 11, 1977",
+    "probe_question": "Where was the classical guitarist Izhar Elias born?",
+    "split": "dev"
+  },
+  "369:0": {
+    "reason": "equivalent_targets"
+  },
+  "369:1": {
+    "fact_id": "unkebench:369",
+    "split": "dev",
+    "subject_id": "Q1687784",
+    "identity": "American philosopher and linguist born in Washington, D.C.",
+    "o_old": "July 14, 1932",
+    "old_url": "https://www.encyclopedia.com/arts/educational-magazines/katz-jerrold-j-1932-2002",
+    "old_span": "Born July 14, 1932, in Washington, DC",
+    "probe_question": "When was the philosopher and linguist Jerrold Katz born?"
+  },
+  "389:1": {
+    "subject_id": "Q5662134",
+    "identity": "American agronomist born in Watseka",
+    "o_old": "March 10, 1948",
+    "old_url": "https://www.medicalschool.tv/tag/school-teacher/",
+    "old_span": "Harold was born in Watseka, on March 10, 1948",
+    "probe_question": "When was the agronomist Harold Reetz born?",
+    "split": "full"
+  },
+  "392:0": {
+    "subject_id": "Q122867",
+    "identity": "professional boxer",
+    "o_old": "Ambato, Ecuador",
+    "old_url": "https://www.wbaboxing.com/wba-boxer-profile?id=1026",
+    "old_span": "Born in Ambato, Ecuador, on September 26, 1985.",
+    "probe_question": "Where was the boxer Jack Culcay-Keth born?",
+    "split": "full"
+  },
+  "399:0": {
+    "subject_id": "Q5621419",
+    "identity": "Argentine association football player",
+    "o_old": "Buenos Aires, Argentina",
+    "old_url": "https://es.wikipedia.org/wiki/Gustavo_Grondona",
+    "old_span": "Gustavo Grondona (Buenos Aires, 16 de junio de 1968)",
+    "probe_question": "What was the birthplace of the footballer Gustavo Grondona?",
+    "split": "full"
+  },
+  "399:1": {
+    "subject_id": "Q5621419",
+    "identity": "Argentine association football player",
+    "o_old": "June 16, 1968",
+    "old_url": "https://es.wikipedia.org/wiki/Gustavo_Grondona",
+    "old_span": "Gustavo Grondona (Buenos Aires, 16 de junio de 1968)",
+    "probe_question": "When was the Argentine footballer Gustavo Grondona born?",
+    "split": "full"
+  },
+  "400:0": {
+    "subject_id": "Q887939",
+    "identity": "Oakland blues record producer",
+    "o_old": "Highbank, Texas",
+    "old_url": "https://www.lametalmedia.com/post/blues-hall-of-fame-2025",
+    "old_span": "Robert Lee Geddins was born on February 6, 1913, in Highbank, Texas",
+    "probe_question": "Where was the blues record producer Bob Geddins born?",
+    "split": "full",
+    "o_new": "Mortain"
+  },
+  "406:1": {
+    "subject_id": "Q1992161",
+    "identity": "Ukrainian footballer and coach born in Zhytomyr",
+    "o_old": "January 22, 1966",
+    "old_url": "https://www.wikidata.org/wiki/Q1992161",
+    "old_span": "22 January 1966",
+    "probe_question": "When was the Ukrainian football coach Yuriy Vernydub born?",
+    "split": "full"
+  },
+  "412:0": {
+    "subject_id": "Q11129881",
+    "identity": "airship pioneer",
+    "o_old": "Cardiff, Wales",
+    "old_url": "https://welweb.org/ThenandNow/Willows.html",
+    "old_span": "Ernest Thompson Willows was born in Cardiff, United Kingdom, on July 11, 1886",
+    "probe_question": "Where was the airship pioneer Ernest Willows born?",
+    "split": "full"
+  },
+  "412:1": {
+    "subject_id": "Q11129881",
+    "identity": "airship pioneer",
+    "o_old": "July 11, 1886",
+    "old_url": "https://welweb.org/ThenandNow/Willows.html",
+    "old_span": "Ernest Thompson Willows was born in Cardiff, United Kingdom, on July 11, 1886",
+    "probe_question": "When was the airship pioneer Ernest Willows born?",
+    "split": "full"
+  },
+  "432:0": {
+    "reason": "equivalent_targets"
+  },
+  "432:1": {
+    "subject_id": "Q16151551",
+    "identity": "Olympic ski jumper born in Minneapolis",
+    "o_old": "December 30, 1951",
+    "old_url": "https://www.olympedia.org/athletes/98985",
+    "old_span": "30 December 1951 in Minneapolis, Minnesota (USA)",
+    "probe_question": "When was the Olympic ski jumper Greg Windsperger born?",
+    "split": "full"
+  },
+  "444:1": {
+    "subject_id": "Q1136947",
+    "identity": "Italian long-distance runner born in Borgosesia",
+    "o_old": "October 5, 1982",
+    "old_url": "https://www.olympedia.org/place_names/division/1947",
+    "old_span": "5 October 1982",
+    "probe_question": "When was the long-distance runner Elena Romagnolo born?",
+    "split": "full"
+  },
+  "450:0": {
+    "subject_id": "Q3435238",
+    "identity": "Bosnian actor and director",
+    "o_old": "Sarajevo",
+    "old_url": "https://bsf.si/sl/ime/zijah-sokolovic/",
+    "old_span": "Zijah Sokolović, rojen 22.12.1950 (Sarajevo, Bosna in Hercegovina)",
+    "probe_question": "What was the birthplace of the actor Zijah Sokolović?",
+    "split": "full"
+  },
+  "484:0": {
+    "reason": "equivalent_targets"
+  },
+  "484:1": {
+    "subject_id": "Q11541252",
+    "identity": "Japanese voice actress from Chiba Prefecture",
+    "o_old": "February 1, 1989",
+    "old_url": "https://www.iq.com/actor-info/kusuda-aina-211424005?lang=en_us",
+    "old_span": "1989-02-01",
+    "probe_question": "When was the voice actress Aina Kusuda born?",
+    "split": "full"
+  },
+  "540:0": {
+    "subject_id": "Q434777",
+    "identity": "Brazilian Catholic bishop",
+    "o_old": "Rio de Janeiro",
+    "old_url": "https://catholic-hierarchy.org/bishop/bisnard.html",
+    "old_span": "Rio de Janeiro, Archdiocese of São Sebastião do Rio de Janeiro",
+    "probe_question": "Where was the Catholic bishop Clemente Isnard born?",
+    "split": "full"
+  },
+  "540:1": {
+    "reason": "old_evidence_conflict",
+    "evidence": {
+      "old_disputed": [
+        "https://catholic-hierarchy.org/bishop/bisnard.html",
+        "https://www.wikidata.org/w/index.php?title=Q434777&oldid=2568813746"
+      ]
+    }
+  },
+  "542:0": {
+    "subject_id": "Q213917",
+    "identity": "German graphic artist with matching birth date in both sources",
+    "o_old": "Remscheid, Germany",
+    "old_url": "https://sammlung.staedelmuseum.de/de/person/arntz-gerd",
+    "old_span": "1900 in Remscheid",
+    "probe_question": "Where was the graphic artist Gerd Arntz born?",
+    "split": "full"
+  },
+  "575:0": {
+    "reason": "equivalent_targets"
+  },
+  "575:1": {
+    "subject_id": "Q17183134",
+    "identity": "rugby union player born in Frascati",
+    "o_old": "April 4, 1992",
+    "old_url": "https://www.sportfair.it/rugby/zebre-rugby-club-bisegni-castello/735030/",
+    "old_span": "Il: 04/04/1992",
+    "probe_question": "When was the rugby player Giulio Bisegni born?",
+    "split": "full"
+  },
+  "600:0": {
+    "subject_id": "Q301586",
+    "identity": "Finnish church historian and professor",
+    "o_old": "Oulu, Finland",
+    "old_url": "https://kansalliskirjasto.finna.fi/kansalliskirjastofikka/AuthorityRecord/melinda.%28FI-ASTERI-N%29000051702",
+    "old_span": "9. toukokuuta 1892 Oulu",
+    "probe_question": "What was the birthplace of the church historian Aarno Maliniemi?",
+    "split": "full"
+  },
+  "600:1": {
+    "subject_id": "Q301586",
+    "identity": "Finnish church historian and professor",
+    "o_old": "May 9, 1892",
+    "old_url": "https://kansalliskirjasto.finna.fi/kansalliskirjastofikka/AuthorityRecord/melinda.%28FI-ASTERI-N%29000051702",
+    "old_span": "9. toukokuuta 1892 Oulu",
+    "probe_question": "When was the Finnish church historian Aarno Maliniemi born?",
+    "split": "full"
+  },
+  "640:0": {
+    "reason": "equivalent_targets"
+  },
+  "640:1": {
+    "subject_id": "Q1037177",
+    "identity": "Canadian linguist born in Calgary",
+    "o_old": "April 19, 1969",
+    "old_url": "https://en.wikipedia.org/wiki/Andrew_Carnie",
+    "old_span": "Andrew Carnie (born April 19, 1969)",
+    "probe_question": "When was the linguist Andrew Carnie born?",
+    "split": "full"
+  },
+  "662:1": {
+    "subject_id": "Q6311524",
+    "identity": "computer scientist and networking pioneer",
+    "o_old": "March 29, 1955",
+    "old_url": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20170307414089/140120170307414089.pdf#page=17",
+    "old_span": "Jun Murai (March 29, 1955)",
+    "probe_question": "When was the computer scientist Jun Murai born?",
+    "split": "full"
+  },
+  "687:0": {
+    "subject_id": "Q1280390",
+    "identity": "politician and Speaker of the Serbian National Assembly",
+    "o_old": "Novi Sad",
+    "old_url": "https://www.parlament.gov.rs/national-assembly/composition/speaker/speaker.473.html",
+    "old_span": "Maja Gojkovic was born on 22 May 1963 in Novi Sad.",
+    "probe_question": "Where was the politician Maja Gojković born?",
+    "split": "full"
+  },
+  "687:1": {
+    "subject_id": "Q1280390",
+    "identity": "politician and Speaker of the Serbian National Assembly",
+    "o_old": "May 22, 1963",
+    "old_url": "https://www.parlament.gov.rs/national-assembly/composition/speaker/speaker.473.html",
+    "old_span": "Maja Gojkovic was born on 22 May 1963 in Novi Sad.",
+    "probe_question": "When was the politician Maja Gojković born?",
+    "split": "full"
+  },
+  "690:0": {
+    "reason": "equivalent_targets"
+  },
+  "690:1": {
+    "reason": "old_evidence_conflict",
+    "evidence": {
+      "old_disputed": [
+        "https://museris.lausanne.ch/SGP/Consultation.aspx?Id=10370",
+        "https://www.wikidata.org/wiki/Q1308686"
+      ]
+    }
+  },
+  "713:0": {
+    "reason": "equivalent_targets"
+  },
+  "713:1": {
+    "subject_id": "Q2041451",
+    "identity": "painter born in Jouars-Pontchartrain",
+    "o_old": "September 6, 1939",
+    "old_url": "https://francearchives.gouv.fr/fr/agent/231872348",
+    "old_span": "6 septembre 1939",
+    "probe_question": "When was the painter Gérard Fromanger born?",
+    "split": "full"
+  },
+  "725:0": {
+    "subject_id": "Q138765",
+    "identity": "author, statesman, and former Chief Minister of Tamil Nadu",
+    "o_old": "Kanchipuram",
+    "old_url": "https://en.wikipedia.org/wiki/C._N._Annadurai",
+    "old_span": "Conjeevaram, Madras Presidency, British India (present-day Kanchipuram, Tamil Nadu, India)",
+    "probe_question": "Where was the statesman C. N. Annadurai born?",
+    "split": "full",
+    "o_new": "Lisburn"
+  },
+  "725:1": {
+    "reason": "equivalent_targets"
+  },
+  "745:0": {
+    "reason": "equivalent_targets"
+  },
+  "745:1": {
+    "subject_id": "Q12025599",
+    "identity": "Czechoslovak triple jumper born in Prague",
+    "o_old": "May 17, 1946",
+    "old_url": "https://worldathletics.org/athletes/czechoslovakia/jiri-vycichlo-14349817",
+    "old_span": "Born 17 MAY 1946",
+    "probe_question": "When was the triple jumper Jiří Vyčichlo born?",
+    "split": "full"
+  },
+  "751:0": {
+    "reason": "equivalent_targets"
+  },
+  "751:1": {
+    "subject_id": "Q2656478",
+    "identity": "Belgian herpetologist born in Antwerp",
+    "o_old": "June 12, 1897",
+    "old_url": "https://biblio.naturalsciences.be/rbins-publications/bulletin-of-the-royal-belgian-institute-of-natural-sciences-biologie/bulletin-of-the-royal-belgian-institute-of-natural-sciences-biology/52-1980/biologie-1980-52-20-_1-8.pdf#page=1",
+    "old_span": "Gaston (dit Gaston-François) de WITTE est né à Anvers, le 12 juin 1897.",
+    "probe_question": "When was the herpetologist Gaston-François de Witte born?",
+    "split": "full"
+  },
+  "759:0": {
+    "reason": "equivalent_targets"
+  },
+  "759:1": {
+    "reason": "equivalent_targets"
+  },
+  "782:0": {
+    "reason": "equivalent_targets"
+  },
+  "782:1": {
+    "subject_id": "Q172337",
+    "identity": "racing driver born in Milan",
+    "o_old": "July 22, 1916",
+    "old_url": "https://www.oldracingcars.com/driver/Gino_Bianco",
+    "old_span": "22 Jul 1916",
+    "probe_question": "When was the racing driver Gino Bianco born?",
+    "split": "full"
+  },
+  "794:0": {
+    "reason": "equivalent_targets"
+  },
+  "794:1": {
+    "subject_id": "Q1496947",
+    "identity": "Olympic wrestler born in Burg bei Magdeburg",
+    "o_old": "September 17, 1969",
+    "old_url": "https://whatsmat.uww.org/daten.php?spid=38213333878941E49191D338CC4DAD95",
+    "old_span": "1969-09-17",
+    "probe_question": "When was the wrestler Heiko Balz born?",
+    "split": "full"
+  },
+  "795:0": {
+    "reason": "equivalent_targets"
+  },
+  "795:1": {
+    "subject_id": "Q11768667",
+    "identity": "American rower born in Cincinnati",
+    "o_old": "August 2, 1979",
+    "old_url": "https://en.wikipedia.org/wiki/Margot_Shumway",
+    "old_span": "Margot Shumway (born August 2, 1979)",
+    "probe_question": "When was the Olympic rower Margot Shumway born?",
+    "split": "full"
+  }
+}

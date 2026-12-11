@@ -1,0 +1,7 @@
+{
+  "Q189869:P119:5872": {"probe_question":"Where was the novelist Benito Pérez Galdós buried?","correction_evidence":"https://www.esmadrid.com/en/benito-perez-galdos-madrid","correction_detail":"Madrid's tourism authority identifies the Almudena Cemetery as his burial place.","split":"full"},
+  "Q434907:P19:6245": {"probe_question":"Where was the singer Loredana Bertè born?","correction_evidence":"https://loredanaberte.it/en/bio-1950/","correction_detail":"The artist's official biography gives Bagnara Calabra as her birthplace.","split":"full"},
+  "Q17522:P19:3425": {"probe_question":"Where was the engineer Hertha Ayrton born?","correction_evidence":"https://www.imperial.ac.uk/media/imperial-college/faculty-of-engineering/public/imperial-engineer/Imperial-Engineer-23.pdf#page=10","correction_detail":"Imperial College identifies Portsea, Portsmouth, as her birthplace.","split":"full"},
+  "Q263367:P19:4036": {"probe_question":"Where was the filmmaker Alice Guy-Blaché born?","correction_evidence":"https://njhalloffame.org/hall-of-famers/2013-inductees/alice-guy-blache/","correction_detail":"The New Jersey Hall of Fame identifies Saint-Mandé as her birthplace.","split":"full"},
+  "Q312823:P19:4151": {"probe_question":"Where was the internet activist Wael Ghonim born?","correction_evidence":"https://www.aljazeera.net/encyclopedia/2014/11/7/%D9%88%D8%A7%D8%A6%D9%84-%D8%BA%D9%86%D9%8A%D9%85","correction_detail":"Al Jazeera's biographical profile identifies Cairo as his birthplace.","split":"full"}
+}

@@ -1,0 +1,1976 @@
+{
+  "8231": {
+    "subject_id": "Q743478",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did DJ Screw die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q743478&oldid=2574108238",
+      "revision": 2574108238,
+      "property": "P20",
+      "value": "Houston",
+      "value_id": "Q16555",
+      "wikipedia_title": "DJ Screw"
+    }
+  },
+  "295": {
+    "subject_id": "Q6745538",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band Mambo Taxi formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6745538&oldid=2247159309",
+      "revision": 2247159309,
+      "property": "P740",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Mambo Taxi"
+    }
+  },
+  "9878": {
+    "subject_id": "Q599540",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Blaine Willenborg born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q599540&oldid=2549155896",
+      "revision": 2549155896,
+      "property": "P19",
+      "value": "Miami",
+      "value_id": "Q8652",
+      "wikipedia_title": "Blaine Willenborg"
+    }
+  },
+  "14359": {
+    "subject_id": "Q5645004",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Hamilton Holt born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5645004&oldid=2579787045",
+      "revision": 2579787045,
+      "property": "P19",
+      "value": "Brooklyn",
+      "value_id": "Q18419",
+      "wikipedia_title": "Hamilton Holt"
+    }
+  },
+  "280": {
+    "subject_id": "Q381779",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Aerosvit Airlines formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q381779&oldid=2517697348",
+      "revision": 2517697348,
+      "property": "P740",
+      "value": "Kiev",
+      "value_id": "Q1899",
+      "wikipedia_title": "Aerosvit Ukrainian Airlines"
+    }
+  },
+  "8229": {
+    "subject_id": "Q351527",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Gaetano Mosca die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q351527&oldid=2575376905",
+      "revision": 2575376905,
+      "property": "P20",
+      "value": "Rome",
+      "value_id": "Q220",
+      "wikipedia_title": "Gaetano Mosca"
+    }
+  },
+  "11625": {
+    "subject_id": "Q743497",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Neiman Marcus formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q743497&oldid=2566456798",
+      "revision": 2566456798,
+      "property": "P740",
+      "value": "Dallas",
+      "value_id": "Q16557",
+      "wikipedia_title": "Neiman Marcus"
+    }
+  },
+  "4038": {
+    "subject_id": "Q3438037",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Karolos Koun die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3438037&oldid=2558080101",
+      "revision": 2558080101,
+      "property": "P20",
+      "value": "Athens",
+      "value_id": "Q1524",
+      "wikipedia_title": "Karolos Koun"
+    }
+  },
+  "8481": {
+    "subject_id": "Q467397",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Bodin Issara born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q467397&oldid=2576883672",
+      "revision": 2576883672,
+      "property": "P19",
+      "value": "Bangkok",
+      "value_id": "Q1861",
+      "wikipedia_title": "Bodin Isara"
+    }
+  },
+  "12086": {
+    "subject_id": "Q635484",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Armani formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q635484&oldid=2573908380",
+      "revision": 2573908380,
+      "property": "P740",
+      "value": "Milan",
+      "value_id": "Q490",
+      "wikipedia_title": "Armani"
+    }
+  },
+  "9842": {
+    "subject_id": "Q4895800",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Bertram Mills born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4895800&oldid=2579708351",
+      "revision": 2579708351,
+      "property": "P19",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Bertram Mills"
+    }
+  },
+  "13425": {
+    "subject_id": "Q328370",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Egbert Benson die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q328370&oldid=2515854803",
+      "revision": 2515854803,
+      "property": "P20",
+      "value": "Jamaica",
+      "value_id": "Q1320403",
+      "wikipedia_title": "Egbert Benson"
+    }
+  },
+  "17530": {
+    "subject_id": "Q469093",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Brian O'Nolan die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q469093&oldid=2557880883",
+      "revision": 2557880883,
+      "property": "P20",
+      "value": "Dublin",
+      "value_id": "Q1761",
+      "wikipedia_title": "Flann O'Brien"
+    }
+  },
+  "1555": {
+    "subject_id": "Q332466",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Claudio Coello born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q332466&oldid=2574985150",
+      "revision": 2574985150,
+      "property": "P19",
+      "value": "Madrid",
+      "value_id": "Q2807",
+      "wikipedia_title": "Claudio Coello"
+    }
+  },
+  "5324": {
+    "subject_id": "Q603579",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Circa Survive formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q603579&oldid=2563780323",
+      "revision": 2563780323,
+      "property": "P740",
+      "value": "Philadelphia",
+      "value_id": "Q1345",
+      "wikipedia_title": "Circa Survive"
+    }
+  },
+  "4859": {
+    "subject_id": "Q3180258",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Joel Palmer die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3180258&oldid=2580837366",
+      "revision": 2580837366,
+      "property": "P20",
+      "value": "Dayton",
+      "value_id": "Q2353881",
+      "wikipedia_title": "Joel Palmer"
+    }
+  },
+  "5258": {
+    "subject_id": "Q6194512",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was the football coach Jim Daley born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6194512&oldid=2578144738",
+      "revision": 2578144738,
+      "property": "P19",
+      "value": "Ottawa",
+      "value_id": "Q1930",
+      "wikipedia_title": "Jim Daley"
+    }
+  },
+  "811": {
+    "subject_id": "Q877512",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band Hot Chip formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q877512&oldid=2567341241",
+      "revision": 2567341241,
+      "property": "P740",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Hot Chip"
+    }
+  },
+  "5929": {
+    "subject_id": "Q6550963",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Lincoln Plumer born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6550963&oldid=2574017025",
+      "revision": 2574017025,
+      "property": "P19",
+      "value": "Maryland",
+      "value_id": "Q1391",
+      "wikipedia_title": "Lincoln Plumer"
+    }
+  },
+  "20966": {
+    "subject_id": "Q95773",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Annemarie Wendl die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q95773&oldid=2574548467",
+      "revision": 2574548467,
+      "property": "P20",
+      "value": "Munich",
+      "value_id": "Q1726",
+      "wikipedia_title": "Annemarie Wendl"
+    }
+  },
+  "18631": {
+    "subject_id": "Q6955093",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was NQ Arbuckle formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6955093&oldid=2242808280",
+      "revision": 2242808280,
+      "property": "P740",
+      "value": "Toronto",
+      "value_id": "Q172",
+      "wikipedia_title": "NQ Arbuckle"
+    }
+  },
+  "10624": {
+    "subject_id": "Q45188",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band Coldplay formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q45188&oldid=2578050924",
+      "revision": 2578050924,
+      "property": "P740",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Coldplay"
+    }
+  },
+  "10085": {
+    "subject_id": "Q440782",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Alexander Andreyevich Baranov die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q440782&oldid=2567630813",
+      "revision": 2567630813,
+      "property": "P20",
+      "value": "Java",
+      "value_id": "Q3757",
+      "wikipedia_title": "Alexander Andreyevich Baranov"
+    }
+  },
+  "15202": {
+    "subject_id": "Q5186150",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Cristian Alexanda born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5186150&oldid=2563912936",
+      "revision": 2563912936,
+      "property": "P19",
+      "value": "Perth",
+      "value_id": "Q3183",
+      "wikipedia_title": "Cristian Alexanda"
+    }
+  },
+  "2628": {
+    "subject_id": "Q4160461",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Mark Johnston-Allen born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4160461&oldid=2517233330",
+      "revision": 2517233330,
+      "property": "P19",
+      "value": "Bristol",
+      "value_id": "Q23154",
+      "wikipedia_title": "Mark Johnston-Allen"
+    }
+  },
+  "16346": {
+    "subject_id": "Q39524",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Gamal Abdel Nasser die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q39524&oldid=2580160949",
+      "revision": 2580160949,
+      "property": "P20",
+      "value": "Cairo",
+      "value_id": "Q85",
+      "wikipedia_title": "Gamal Abdel Nasser"
+    }
+  },
+  "13356": {
+    "subject_id": "Q3161625",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Jan Bytnar die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3161625&oldid=2580954944",
+      "revision": 2580954944,
+      "property": "P20",
+      "value": "Warsaw",
+      "value_id": "Q270",
+      "wikipedia_title": "Jan Bytnar"
+    }
+  },
+  "5516": {
+    "subject_id": "Q5417087",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Everette Lee DeGolyer die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5417087&oldid=2557046985",
+      "revision": 2557046985,
+      "property": "P20",
+      "value": "Dallas",
+      "value_id": "Q16557",
+      "wikipedia_title": "Everette Lee DeGolyer"
+    }
+  },
+  "4480": {
+    "subject_id": "Q4953936",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Brad Fraser born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4953936&oldid=2566929023",
+      "revision": 2566929023,
+      "property": "P19",
+      "value": "Edmonton",
+      "value_id": "Q2096",
+      "wikipedia_title": "Brad Fraser"
+    }
+  },
+  "57": {
+    "subject_id": "Q722437",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Gilles Grimandi born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q722437&oldid=2521943153",
+      "revision": 2521943153,
+      "property": "P19",
+      "value": "Gap",
+      "value_id": "Q175081",
+      "wikipedia_title": "Gilles Grimandi"
+    }
+  },
+  "5885": {
+    "subject_id": "Q6243103",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was John Kindness born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6243103&oldid=2579562196",
+      "revision": 2579562196,
+      "property": "P19",
+      "value": "Belfast",
+      "value_id": "Q10686",
+      "wikipedia_title": "John Kindness"
+    }
+  },
+  "7656": {
+    "subject_id": "Q723801",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Chris Minh Doky born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q723801&oldid=2579644738",
+      "revision": 2579644738,
+      "property": "P19",
+      "value": "Copenhagen",
+      "value_id": "Q1748",
+      "wikipedia_title": "Chris Minh Doky"
+    }
+  },
+  "13778": {
+    "subject_id": "Q818504",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Benzino born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q818504&oldid=2539028104",
+      "revision": 2539028104,
+      "property": "P19",
+      "value": "Boston",
+      "value_id": "Q100",
+      "wikipedia_title": "Benzino"
+    }
+  },
+  "9127": {
+    "subject_id": "Q465488",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Leopold Infeld die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q465488&oldid=2567355011",
+      "revision": 2567355011,
+      "property": "P20",
+      "value": "Warsaw",
+      "value_id": "Q270",
+      "wikipedia_title": "Leopold Infeld"
+    }
+  },
+  "12991": {
+    "subject_id": "Q803873",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Bain Capital formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q803873&oldid=2547491344",
+      "revision": 2547491344,
+      "property": "P740",
+      "value": "Boston",
+      "value_id": "Q100",
+      "wikipedia_title": "Bain Capital"
+    }
+  },
+  "3387": {
+    "subject_id": "Q3602656",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band A Pale Horse Named Death formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3602656&oldid=2563812179",
+      "revision": 2563812179,
+      "property": "P740",
+      "value": "Brooklyn",
+      "value_id": "Q18419",
+      "wikipedia_title": "A Pale Horse Named Death"
+    }
+  },
+  "18979": {
+    "subject_id": "Q6774955",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did the businessman and politician Martin Baum die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6774955&oldid=2517397640",
+      "revision": 2517397640,
+      "property": "P20",
+      "value": "Cincinnati",
+      "value_id": "Q43196",
+      "wikipedia_title": "Martin Baum"
+    }
+  },
+  "13277": {
+    "subject_id": "Q5980627",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Iain Stirling born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5980627&oldid=2558511272",
+      "revision": 2558511272,
+      "property": "P19",
+      "value": "Edinburgh",
+      "value_id": "Q23436",
+      "wikipedia_title": "Iain Stirling"
+    }
+  },
+  "11375": {
+    "subject_id": "Q5281517",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band The Disco Biscuits formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5281517&oldid=2466777917",
+      "revision": 2466777917,
+      "property": "P740",
+      "value": "Philadelphia",
+      "value_id": "Q1345",
+      "wikipedia_title": "Disco Biscuits"
+    }
+  },
+  "14993": {
+    "subject_id": "Q881248",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did John McKinly die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q881248&oldid=2577983954",
+      "revision": 2577983954,
+      "property": "P20",
+      "value": "Wilmington",
+      "value_id": "Q174224",
+      "wikipedia_title": "John McKinly"
+    }
+  },
+  "17563": {
+    "subject_id": "Q3161307",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did the painter James Northcote die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3161307&oldid=2573033796",
+      "revision": 2573033796,
+      "property": "P20",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "James Northcote"
+    }
+  },
+  "4918": {
+    "subject_id": "Q759210",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Givenchy formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q759210&oldid=2573908463",
+      "revision": 2573908463,
+      "property": "P740",
+      "value": "Paris",
+      "value_id": "Q90",
+      "wikipedia_title": "Givenchy"
+    }
+  },
+  "2222": {
+    "subject_id": "Q85339",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Albert Eulenburg die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q85339&oldid=2575188518",
+      "revision": 2575188518,
+      "property": "P20",
+      "value": "Berlin",
+      "value_id": "Q64",
+      "wikipedia_title": "Albert Eulenburg"
+    }
+  },
+  "615": {
+    "subject_id": "Q85048",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Maria Altmann born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q85048&oldid=2574140379",
+      "revision": 2574140379,
+      "property": "P19",
+      "value": "Vienna",
+      "value_id": "Q1741",
+      "wikipedia_title": "Maria Altmann"
+    }
+  },
+  "5548": {
+    "subject_id": "Q5437294",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Fatal Flowers formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5437294&oldid=2563868259",
+      "revision": 2563868259,
+      "property": "P740",
+      "value": "Amsterdam",
+      "value_id": "Q727",
+      "wikipedia_title": "Fatal Flowers"
+    }
+  },
+  "18981": {
+    "subject_id": "Q668365",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Linhof formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q668365&oldid=2515877240",
+      "revision": 2515877240,
+      "property": "P740",
+      "value": "Munich",
+      "value_id": "Q1726",
+      "wikipedia_title": "Linhof"
+    }
+  },
+  "17177": {
+    "subject_id": "Q6746334",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band Man from Delmonte formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6746334&oldid=2473874708",
+      "revision": 2473874708,
+      "property": "P740",
+      "value": "Manchester",
+      "value_id": "Q18125",
+      "wikipedia_title": "The Man from Delmonte"
+    }
+  },
+  "16644": {
+    "subject_id": "Q5268565",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Dez Dickerson born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5268565&oldid=2529820429",
+      "revision": 2529820429,
+      "property": "P19",
+      "value": "Minneapolis",
+      "value_id": "Q36091",
+      "wikipedia_title": "Dez Dickerson"
+    }
+  },
+  "4369": {
+    "subject_id": "Q3357742",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Ottavio Vannini born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3357742&oldid=2574151858",
+      "revision": 2574151858,
+      "property": "P19",
+      "value": "Florence",
+      "value_id": "Q2044",
+      "wikipedia_title": "Ottavio Vannini"
+    }
+  },
+  "21225": {
+    "subject_id": "Q808861",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Barren Earth formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q808861&oldid=2568860892",
+      "revision": 2568860892,
+      "property": "P740",
+      "value": "Helsinki",
+      "value_id": "Q1757",
+      "wikipedia_title": "Barren Earth"
+    }
+  },
+  "1478": {
+    "subject_id": "Q5256257",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Demonic Resurrection formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5256257&oldid=2563788910",
+      "revision": 2563788910,
+      "property": "P740",
+      "value": "Mumbai",
+      "value_id": "Q1156",
+      "wikipedia_title": "Demonic Resurrection"
+    }
+  },
+  "17930": {
+    "subject_id": "Q330554",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Marie François Oscar Bardy de Fourtou die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q330554&oldid=2573578708",
+      "revision": 2573578708,
+      "property": "P20",
+      "value": "Paris",
+      "value_id": "Q90",
+      "wikipedia_title": "Oscar Bardi de Fourtou"
+    }
+  },
+  "2430": {
+    "subject_id": "Q6804706",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was the singer Mechell born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6804706&oldid=2506460178",
+      "revision": 2506460178,
+      "property": "P19",
+      "value": "Wales",
+      "value_id": "Q25",
+      "wikipedia_title": "Mechell"
+    }
+  },
+  "16901": {
+    "subject_id": "Q931574",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Nacho Duato born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q931574&oldid=2567244468",
+      "revision": 2567244468,
+      "property": "P19",
+      "value": "Valencia",
+      "value_id": "Q8818",
+      "wikipedia_title": "Nacho Duato"
+    }
+  },
+  "4627": {
+    "subject_id": "Q6347307",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Kahvas Jute formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6347307&oldid=2236608562",
+      "revision": 2236608562,
+      "property": "P740",
+      "value": "Sydney",
+      "value_id": "Q3130",
+      "wikipedia_title": "Kahvas Jute"
+    }
+  },
+  "9381": {
+    "subject_id": "Q7148366",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band Pattern Is Movement formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q7148366&oldid=2518201627",
+      "revision": 2518201627,
+      "property": "P740",
+      "value": "Philadelphia",
+      "value_id": "Q1345",
+      "wikipedia_title": "Pattern Is Movement"
+    }
+  },
+  "17284": {
+    "subject_id": "Q6672539",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Long Fin Killie formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6672539&oldid=2543611978",
+      "revision": 2543611978,
+      "property": "P740",
+      "value": "Scotland",
+      "value_id": "Q22",
+      "wikipedia_title": "Long Fin Killie"
+    }
+  },
+  "12122": {
+    "subject_id": "Q81888",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was A.F.C. Ajax formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q81888&oldid=2575564738",
+      "revision": 2575564738,
+      "property": "P740",
+      "value": "Amsterdam",
+      "value_id": "Q727",
+      "wikipedia_title": "AFC Ajax"
+    }
+  },
+  "13873": {
+    "subject_id": "Q3195738",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was the politician Kevin Lamoureux born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3195738&oldid=2524017353",
+      "revision": 2524017353,
+      "property": "P19",
+      "value": "Winnipeg",
+      "value_id": "Q2135",
+      "wikipedia_title": "Kevin Lamoureux"
+    }
+  },
+  "19269": {
+    "subject_id": "Q4962352",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Brett Ralph born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4962352&oldid=2529044698",
+      "revision": 2529044698,
+      "property": "P19",
+      "value": "Raymond",
+      "value_id": "Q1001461",
+      "wikipedia_title": "Brett Ralph"
+    }
+  },
+  "4697": {
+    "subject_id": "Q3143709",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Hydro One formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3143709&oldid=2564766485",
+      "revision": 2564766485,
+      "property": "P740",
+      "value": "Toronto",
+      "value_id": "Q172",
+      "wikipedia_title": "Hydro One"
+    }
+  },
+  "19245": {
+    "subject_id": "Q542868",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Junior Wells die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q542868&oldid=2574259260",
+      "revision": 2574259260,
+      "property": "P20",
+      "value": "Chicago",
+      "value_id": "Q1297",
+      "wikipedia_title": "Junior Wells"
+    }
+  },
+  "18611": {
+    "subject_id": "Q6189141",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band Jets Overhead formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6189141&oldid=2563901193",
+      "revision": 2563901193,
+      "property": "P740",
+      "value": "Victoria",
+      "value_id": "Q2132",
+      "wikipedia_title": "Jets Overhead"
+    }
+  },
+  "3818": {
+    "subject_id": "Q77253",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Albert I, Duke of Bavaria born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q77253&oldid=2569843218",
+      "revision": 2569843218,
+      "property": "P19",
+      "value": "Munich",
+      "value_id": "Q1726",
+      "wikipedia_title": "Albert I of Bavaria"
+    }
+  },
+  "5977": {
+    "subject_id": "Q925050",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band Oh Laura formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q925050&oldid=2486223323",
+      "revision": 2486223323,
+      "property": "P740",
+      "value": "Stockholm",
+      "value_id": "Q1754",
+      "wikipedia_title": "Oh Laura"
+    }
+  },
+  "12435": {
+    "subject_id": "Q4760559",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was the guitarist Andy Cox born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4760559&oldid=2533971766",
+      "revision": 2533971766,
+      "property": "P19",
+      "value": "Birmingham",
+      "value_id": "Q2256",
+      "wikipedia_title": "Andy Cox"
+    }
+  },
+  "15627": {
+    "subject_id": "Q5223846",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Darlene Koldenhoven born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5223846&oldid=2563803339",
+      "revision": 2563803339,
+      "property": "P19",
+      "value": "Chicago",
+      "value_id": "Q1297",
+      "wikipedia_title": "Darlene Koldenhoven"
+    }
+  },
+  "3253": {
+    "subject_id": "Q4975671",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Brothers Past formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4975671&oldid=2228858479",
+      "revision": 2228858479,
+      "property": "P740",
+      "value": "Philadelphia",
+      "value_id": "Q1345",
+      "wikipedia_title": "Brothers Past"
+    }
+  },
+  "15231": {
+    "subject_id": "Q4679326",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Adam Kendon born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4679326&oldid=2580942491",
+      "revision": 2580942491,
+      "property": "P19",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Adam Kendon"
+    }
+  },
+  "19936": {
+    "subject_id": "Q684537",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band Clap Your Hands Say Yeah formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q684537&oldid=2481586551",
+      "revision": 2481586551,
+      "property": "P740",
+      "value": "Philadelphia",
+      "value_id": "Q1345",
+      "wikipedia_title": "Clap Your Hands Say Yeah"
+    }
+  },
+  "14840": {
+    "subject_id": "Q3142292",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Hugh McMeniman born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3142292&oldid=2559084451",
+      "revision": 2559084451,
+      "property": "P19",
+      "value": "Brisbane",
+      "value_id": "Q34932",
+      "wikipedia_title": "Hugh McMeniman"
+    }
+  },
+  "9514": {
+    "subject_id": "Q3113246",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Graham Fellows born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3113246&oldid=2529898587",
+      "revision": 2529898587,
+      "property": "P19",
+      "value": "Sheffield",
+      "value_id": "Q42448",
+      "wikipedia_title": "Graham Fellows"
+    }
+  },
+  "6546": {
+    "subject_id": "Q9235",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Georg Wilhelm Friedrich Hegel die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q9235&oldid=2580917677",
+      "revision": 2580917677,
+      "property": "P20",
+      "value": "Berlin",
+      "value_id": "Q64",
+      "wikipedia_title": "Georg Wilhelm Friedrich Hegel"
+    }
+  },
+  "4983": {
+    "subject_id": "Q4875989",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Beacon Street Union formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4875989&oldid=2536169905",
+      "revision": 2536169905,
+      "property": "P740",
+      "value": "Boston",
+      "value_id": "Q100",
+      "wikipedia_title": "Beacon Street Union"
+    }
+  },
+  "14810": {
+    "subject_id": "Q3301436",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Hasan Tahsini die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3301436&oldid=2524857955",
+      "revision": 2524857955,
+      "property": "P20",
+      "value": "Istanbul",
+      "value_id": "Q406",
+      "wikipedia_title": "Hasan Tahsini"
+    }
+  },
+  "12184": {
+    "subject_id": "Q378739",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Maximilian Sforza born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q378739&oldid=2560348121",
+      "revision": 2560348121,
+      "property": "P19",
+      "value": "Milan",
+      "value_id": "Q490",
+      "wikipedia_title": "Maximilian Sforza"
+    }
+  },
+  "14358": {
+    "subject_id": "Q5643773",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Halvor Schou die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5643773&oldid=2559985856",
+      "revision": 2559985856,
+      "property": "P20",
+      "value": "Oslo",
+      "value_id": "Q585",
+      "wikipedia_title": "Halvor Schou"
+    }
+  },
+  "14234": {
+    "subject_id": "Q4905876",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Hiram Abas born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4905876&oldid=2446605236",
+      "revision": 2446605236,
+      "property": "P19",
+      "value": "Istanbul",
+      "value_id": "Q406",
+      "wikipedia_title": "Hiram Abas"
+    }
+  },
+  "4353": {
+    "subject_id": "Q965340",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Nicolas Jenson die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q965340&oldid=2572872967",
+      "revision": 2572872967,
+      "property": "P20",
+      "value": "Venice",
+      "value_id": "Q641",
+      "wikipedia_title": "Nicolas Jenson"
+    }
+  },
+  "11165": {
+    "subject_id": "Q549786",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did John Soane die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q549786&oldid=2572600026",
+      "revision": 2572600026,
+      "property": "P20",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "John Soane"
+    }
+  },
+  "13056": {
+    "subject_id": "Q364498",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did David d'Angers die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q364498&oldid=2575155292",
+      "revision": 2575155292,
+      "property": "P20",
+      "value": "Paris",
+      "value_id": "Q90",
+      "wikipedia_title": "David d'Angers"
+    }
+  },
+  "5226": {
+    "subject_id": "Q44197",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Maximilien Robespierre die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q44197&oldid=2578424965",
+      "revision": 2578424965,
+      "property": "P20",
+      "value": "Paris",
+      "value_id": "Q90",
+      "wikipedia_title": "Maximilien Robespierre"
+    }
+  },
+  "1794": {
+    "subject_id": "Q4450268",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Hiroshi Takemura born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4450268&oldid=2540458475",
+      "revision": 2540458475,
+      "property": "P19",
+      "value": "Tokyo",
+      "value_id": "Q1490",
+      "wikipedia_title": "Hiroshi Takemura"
+    }
+  },
+  "13020": {
+    "subject_id": "Q3129431",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Heikki Siren born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3129431&oldid=2565557053",
+      "revision": 2565557053,
+      "property": "P19",
+      "value": "Helsinki",
+      "value_id": "Q1757",
+      "wikipedia_title": "Heikki Siren"
+    }
+  },
+  "16296": {
+    "subject_id": "Q3090417",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Nicolas Bergasse born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3090417&oldid=2578059291",
+      "revision": 2578059291,
+      "property": "P19",
+      "value": "Lyon",
+      "value_id": "Q456",
+      "wikipedia_title": "Nicolas Bergasse"
+    }
+  },
+  "14116": {
+    "subject_id": "Q311153",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Muhammad al-Baqir die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q311153&oldid=2547861417",
+      "revision": 2547861417,
+      "property": "P20",
+      "value": "Medina",
+      "value_id": "Q35484",
+      "wikipedia_title": "Muhammad al-Baqir"
+    }
+  },
+  "14677": {
+    "subject_id": "Q696576",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Karl Michael Ziehrer die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q696576&oldid=2567488860",
+      "revision": 2567488860,
+      "property": "P20",
+      "value": "Vienna",
+      "value_id": "Q1741",
+      "wikipedia_title": "Carl Michael Ziehrer"
+    }
+  },
+  "7665": {
+    "subject_id": "Q7087548",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Oliver Fricker born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q7087548&oldid=1793217944",
+      "revision": 1793217944,
+      "property": "P19",
+      "value": "Switzerland",
+      "value_id": "Q39",
+      "wikipedia_title": "2010 Singapore train depot trespass and vandalism case"
+    }
+  },
+  "13292": {
+    "subject_id": "Q486903",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Herbie Fields die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q486903&oldid=2575784723",
+      "revision": 2575784723,
+      "property": "P20",
+      "value": "Miami",
+      "value_id": "Q8652",
+      "wikipedia_title": "Herbie Fields"
+    }
+  },
+  "13545": {
+    "subject_id": "Q5534668",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Geoffrey Hinsliff born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5534668&oldid=2574602238",
+      "revision": 2574602238,
+      "property": "P19",
+      "value": "Leeds",
+      "value_id": "Q39121",
+      "wikipedia_title": "Geoffrey Hinsliff"
+    }
+  },
+  "8259": {
+    "subject_id": "Q3045834",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Eric Dover born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3045834&oldid=2512477851",
+      "revision": 2512477851,
+      "property": "P19",
+      "value": "Jasper",
+      "value_id": "Q79766",
+      "wikipedia_title": "Eric Dover"
+    }
+  },
+  "5042": {
+    "subject_id": "Q811857",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Bausch & Lomb formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q811857&oldid=2569477057",
+      "revision": 2569477057,
+      "property": "P740",
+      "value": "Rochester",
+      "value_id": "Q49218",
+      "wikipedia_title": "Bausch & Lomb"
+    }
+  },
+  "1509": {
+    "subject_id": "Q7021744",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Ng Eng Teng die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q7021744&oldid=2550535549",
+      "revision": 2550535549,
+      "property": "P20",
+      "value": "Singapore",
+      "value_id": "Q334",
+      "wikipedia_title": "Ng Eng Teng"
+    }
+  },
+  "20404": {
+    "subject_id": "Q935635",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Otto Orseolo born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q935635&oldid=2571617899",
+      "revision": 2571617899,
+      "property": "P19",
+      "value": "Venice",
+      "value_id": "Q641",
+      "wikipedia_title": "Otto Orseolo"
+    }
+  },
+  "16284": {
+    "subject_id": "Q6354857",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did the actor Kalyan Kumar die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6354857&oldid=2530090751",
+      "revision": 2530090751,
+      "property": "P20",
+      "value": "Bangalore",
+      "value_id": "Q1355",
+      "wikipedia_title": "Kalyan Kumar"
+    }
+  },
+  "8320": {
+    "subject_id": "Q4816806",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band Atlas Genius formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4816806&oldid=2563815489",
+      "revision": 2563815489,
+      "property": "P740",
+      "value": "Adelaide",
+      "value_id": "Q5112",
+      "wikipedia_title": "Atlas Genius"
+    }
+  },
+  "20263": {
+    "subject_id": "Q310129",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Nicholas Liverpool die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q310129&oldid=2563056765",
+      "revision": 2563056765,
+      "property": "P20",
+      "value": "Miami",
+      "value_id": "Q8652",
+      "wikipedia_title": "Nicholas Liverpool"
+    }
+  },
+  "21520": {
+    "subject_id": "Q77288",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Ehrenfried Walther von Tschirnhaus die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q77288&oldid=2579758833",
+      "revision": 2579758833,
+      "property": "P20",
+      "value": "Dresden",
+      "value_id": "Q1731",
+      "wikipedia_title": "Ehrenfried Walther von Tschirnhaus"
+    }
+  },
+  "9343": {
+    "subject_id": "Q723304",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Gregory Tsamblak die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q723304&oldid=2561300974",
+      "revision": 2561300974,
+      "property": "P20",
+      "value": "Kiev",
+      "value_id": "Q1899",
+      "wikipedia_title": "Gregory Tsamblak"
+    }
+  },
+  "7878": {
+    "subject_id": "Q961193",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Clifford Curzon die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q961193&oldid=2566997490",
+      "revision": 2566997490,
+      "property": "P20",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Clifford Curzon"
+    }
+  },
+  "12260": {
+    "subject_id": "Q3130733",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Henri Bourassa born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3130733&oldid=2579613005",
+      "revision": 2579613005,
+      "property": "P19",
+      "value": "Montreal",
+      "value_id": "Q340",
+      "wikipedia_title": "Henri Bourassa"
+    }
+  },
+  "1766": {
+    "subject_id": "Q4143364",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Frederick Gore die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4143364&oldid=2579648621",
+      "revision": 2579648621,
+      "property": "P20",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Frederick Gore"
+    }
+  },
+  "20209": {
+    "subject_id": "Q604011",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Antonio Palomino die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q604011&oldid=2567560041",
+      "revision": 2567560041,
+      "property": "P20",
+      "value": "Madrid",
+      "value_id": "Q2807",
+      "wikipedia_title": "Antonio Palomino"
+    }
+  },
+  "18047": {
+    "subject_id": "Q782986",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Avraam Russo born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q782986&oldid=2524415280",
+      "revision": 2524415280,
+      "property": "P19",
+      "value": "Aleppo",
+      "value_id": "Q41183",
+      "wikipedia_title": "Avraam Russo"
+    }
+  },
+  "6244": {
+    "subject_id": "Q49765",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Louis XVII of France die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q49765&oldid=2571028332",
+      "revision": 2571028332,
+      "property": "P20",
+      "value": "Paris",
+      "value_id": "Q90",
+      "wikipedia_title": "Louis XVII"
+    }
+  },
+  "16981": {
+    "subject_id": "Q5702116",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Helen Dallimore born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5702116&oldid=2529922832",
+      "revision": 2529922832,
+      "property": "P19",
+      "value": "Melbourne",
+      "value_id": "Q3141",
+      "wikipedia_title": "Helen Dallimore"
+    }
+  },
+  "19970": {
+    "subject_id": "Q5170583",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Corinne Drewery born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5170583&oldid=2530004757",
+      "revision": 2530004757,
+      "property": "P19",
+      "value": "Nottingham",
+      "value_id": "Q41262",
+      "wikipedia_title": "Corinne Drewery"
+    }
+  },
+  "14601": {
+    "subject_id": "Q593733",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the petroleum company known as NIOC founded?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q593733&oldid=2549145801",
+      "revision": 2549145801,
+      "property": "P740",
+      "value": "Tehran",
+      "value_id": "Q3616",
+      "wikipedia_title": "National Iranian Oil Company"
+    }
+  },
+  "2692": {
+    "subject_id": "Q53257",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Mitsubishi Electric formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q53257&oldid=2548448167",
+      "revision": 2548448167,
+      "property": "P740",
+      "value": "Tokyo",
+      "value_id": "Q1490",
+      "wikipedia_title": "Mitsubishi Electric"
+    }
+  },
+  "7972": {
+    "subject_id": "Q978684",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Gennady Yevryuzhikhin die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q978684&oldid=2555460488",
+      "revision": 2555460488,
+      "property": "P20",
+      "value": "Moscow",
+      "value_id": "Q649",
+      "wikipedia_title": "Gennady Yevryuzhikhin"
+    }
+  },
+  "16749": {
+    "subject_id": "Q313571",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Daniel Diges formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q313571&oldid=2554430378",
+      "revision": 2554430378,
+      "property": "P740",
+      "value": "Spain",
+      "value_id": "Q29",
+      "wikipedia_title": "Daniel Diges"
+    }
+  },
+  "19016": {
+    "subject_id": "Q369524",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Ganz Works formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q369524&oldid=2555646128",
+      "revision": 2555646128,
+      "property": "P740",
+      "value": "Budapest",
+      "value_id": "Q1781",
+      "wikipedia_title": "Ganz Works"
+    }
+  },
+  "1983": {
+    "subject_id": "Q600922",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was the cellist Joan Dickson born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q600922&oldid=2549157853",
+      "revision": 2549157853,
+      "property": "P19",
+      "value": "Edinburgh",
+      "value_id": "Q23436",
+      "wikipedia_title": "Joan Dickson"
+    }
+  },
+  "8422": {
+    "subject_id": "Q325694",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Llewellyn Vaughan-Lee born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q325694&oldid=2533902358",
+      "revision": 2533902358,
+      "property": "P19",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Llewellyn Vaughan-Lee"
+    }
+  },
+  "4443": {
+    "subject_id": "Q7856785",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Minoru Yasui die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q7856785&oldid=2512540006",
+      "revision": 2512540006,
+      "property": "P20",
+      "value": "Denver",
+      "value_id": "Q16554",
+      "wikipedia_title": "Minoru Yasui"
+    }
+  },
+  "7944": {
+    "subject_id": "Q67407",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Max Littmann die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q67407&oldid=2575059449",
+      "revision": 2575059449,
+      "property": "P20",
+      "value": "Munich",
+      "value_id": "Q1726",
+      "wikipedia_title": "Max Littmann"
+    }
+  },
+  "1796": {
+    "subject_id": "Q5528571",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the band Gay Dad formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5528571&oldid=2563862138",
+      "revision": 2563862138,
+      "property": "P740",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Gay Dad"
+    }
+  },
+  "19278": {
+    "subject_id": "Q3046369",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did the screenwriter Earl Baldwin die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3046369&oldid=2579564578",
+      "revision": 2579564578,
+      "property": "P20",
+      "value": "Hollywood",
+      "value_id": "Q34006",
+      "wikipedia_title": "Earl Baldwin"
+    }
+  },
+  "18847": {
+    "subject_id": "Q641283",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was Circle II Circle formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q641283&oldid=2579417999",
+      "revision": 2579417999,
+      "property": "P740",
+      "value": "Tampa",
+      "value_id": "Q49255",
+      "wikipedia_title": "Circle II Circle"
+    }
+  },
+  "1194": {
+    "subject_id": "Q901385",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was the music producer Nicky Ryan born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q901385&oldid=2577009248",
+      "revision": 2577009248,
+      "property": "P19",
+      "value": "Dublin",
+      "value_id": "Q1761",
+      "wikipedia_title": "Nicky Ryan"
+    }
+  },
+  "12337": {
+    "subject_id": "Q44086",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Carl Orff born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q44086&oldid=2580689408",
+      "revision": 2580689408,
+      "property": "P19",
+      "value": "Munich",
+      "value_id": "Q1726",
+      "wikipedia_title": "Carl Orff"
+    }
+  },
+  "5683": {
+    "subject_id": "Q6394544",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was the architect Kerry Hill born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6394544&oldid=2575948981",
+      "revision": 2575948981,
+      "property": "P19",
+      "value": "Perth",
+      "value_id": "Q3183",
+      "wikipedia_title": "Kerry Hill"
+    }
+  },
+  "21116": {
+    "subject_id": "Q5078353",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Charles Grafly die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5078353&oldid=2574162554",
+      "revision": 2574162554,
+      "property": "P20",
+      "value": "Philadelphia",
+      "value_id": "Q1345",
+      "wikipedia_title": "Charles Grafly"
+    }
+  },
+  "21620": {
+    "subject_id": "Q3028124",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Dimitri Kirsanoff die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q3028124&oldid=2567162643",
+      "revision": 2567162643,
+      "property": "P20",
+      "value": "Paris",
+      "value_id": "Q90",
+      "wikipedia_title": "Dimitri Kirsanoff"
+    }
+  },
+  "59": {
+    "subject_id": "Q971727",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Eli Maor born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q971727&oldid=2544793523",
+      "revision": 2544793523,
+      "property": "P19",
+      "value": "Israel",
+      "value_id": "Q801",
+      "wikipedia_title": "Eli Maor"
+    }
+  },
+  "8521": {
+    "subject_id": "Q980028",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Haakon Lie die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q980028&oldid=2578363280",
+      "revision": 2578363280,
+      "property": "P20",
+      "value": "Oslo",
+      "value_id": "Q585",
+      "wikipedia_title": "Haakon Lie"
+    }
+  },
+  "14799": {
+    "subject_id": "Q708543",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Julius Exner die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q708543&oldid=2568615977",
+      "revision": 2568615977,
+      "property": "P20",
+      "value": "Copenhagen",
+      "value_id": "Q1748",
+      "wikipedia_title": "Julius Exner"
+    }
+  },
+  "10396": {
+    "subject_id": "Q385683",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Jonathan Pereira born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q385683&oldid=2568693658",
+      "revision": 2568693658,
+      "property": "P19",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Jonathan Pereira"
+    }
+  },
+  "14272": {
+    "subject_id": "Q930831",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Francesco Pesellino die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q930831&oldid=2569255555",
+      "revision": 2569255555,
+      "property": "P20",
+      "value": "Florence",
+      "value_id": "Q2044",
+      "wikipedia_title": "Francesco Pesellino"
+    }
+  },
+  "17503": {
+    "subject_id": "Q380088",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Alfonso IV of Aragon die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q380088&oldid=2573673076",
+      "revision": 2573673076,
+      "property": "P20",
+      "value": "Barcelona",
+      "value_id": "Q1492",
+      "wikipedia_title": "Alfonso IV of Aragon"
+    }
+  },
+  "3383": {
+    "subject_id": "Q310481",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was OSRAM Licht AG formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q310481&oldid=2541676613",
+      "revision": 2541676613,
+      "property": "P740",
+      "value": "Munich",
+      "value_id": "Q1726",
+      "wikipedia_title": "Osram"
+    }
+  },
+  "7889": {
+    "subject_id": "Q4662269",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Aaron Montgomery Ward die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4662269&oldid=2533471664",
+      "revision": 2533471664,
+      "property": "P20",
+      "value": "Chicago",
+      "value_id": "Q1297",
+      "wikipedia_title": "Aaron Montgomery Ward"
+    }
+  },
+  "18126": {
+    "subject_id": "Q72120",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Heinrich Strack die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q72120&oldid=2580544425",
+      "revision": 2580544425,
+      "property": "P20",
+      "value": "Berlin",
+      "value_id": "Q64",
+      "wikipedia_title": "Heinrich Strack"
+    }
+  },
+  "8461": {
+    "subject_id": "Q336981",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Cornelius Vermuyden die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q336981&oldid=2580688266",
+      "revision": 2580688266,
+      "property": "P20",
+      "value": "London",
+      "value_id": "Q84",
+      "wikipedia_title": "Cornelius Vermuyden"
+    }
+  },
+  "11603": {
+    "subject_id": "Q352935",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was Dennis Farina born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q352935&oldid=2566777917",
+      "revision": 2566777917,
+      "property": "P19",
+      "value": "Chicago",
+      "value_id": "Q1297",
+      "wikipedia_title": "Dennis Farina"
+    }
+  },
+  "3815": {
+    "subject_id": "Q61428",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Conny Plank die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q61428&oldid=2568996983",
+      "revision": 2568996983,
+      "property": "P20",
+      "value": "Cologne",
+      "value_id": "Q365",
+      "wikipedia_title": "Conny Plank"
+    }
+  },
+  "9437": {
+    "subject_id": "Q4547557",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was the hip-hop collective 116 Clique formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q4547557&oldid=2563907625",
+      "revision": 2563907625,
+      "property": "P740",
+      "value": "Dallas",
+      "value_id": "Q16557",
+      "wikipedia_title": "116 (hip-hop group)"
+    }
+  },
+  "20332": {
+    "subject_id": "Q5294665",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Donald L. Hollowell die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5294665&oldid=2580362837",
+      "revision": 2580362837,
+      "property": "P20",
+      "value": "Atlanta",
+      "value_id": "Q23556",
+      "wikipedia_title": "Donald L. Hollowell"
+    }
+  },
+  "5052": {
+    "subject_id": "Q452959",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "Where was the composer Mehdi Hosseini born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q452959&oldid=2563155242",
+      "revision": 2563155242,
+      "property": "P19",
+      "value": "Tehran",
+      "value_id": "Q3616",
+      "wikipedia_title": "Mehdi Hosseini"
+    }
+  },
+  "1704": {
+    "subject_id": "Q6766322",
+    "relation": "place of death",
+    "split": "full",
+    "probe_question": "Where did Marjorie Pickthall die?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6766322&oldid=2529129696",
+      "revision": 2529129696,
+      "property": "P20",
+      "value": "Vancouver",
+      "value_id": "Q24639",
+      "wikipedia_title": "Marjorie Pickthall"
+    }
+  },
+  "8638": {
+    "subject_id": "Q5715626",
+    "relation": "location of formation",
+    "split": "full",
+    "probe_question": "Where was BC Apollo formed?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q5715626&oldid=2499202314",
+      "revision": 2499202314,
+      "property": "P740",
+      "value": "Amsterdam",
+      "value_id": "Q727",
+      "wikipedia_title": "Apollo Amsterdam"
+    }
+  }
+}

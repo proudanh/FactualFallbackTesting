@@ -1,0 +1,324 @@
+{
+  "385:1": {
+    "subject_id": "Q16728147",
+    "identity": "American soccer player (born 1991)",
+    "o_old": "August 15, 1991",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q16728147&oldid=2563492920",
+    "old_span": "P569 claim Q16728147$F1F41506-DFCE-4143-A21D-6F0DA568011F gives August 15, 1991 (+1991-08-15T00:00:00Z)",
+    "probe_question": "When was the soccer player Dakota Collins born?"
+  },
+  "386:0": {
+    "subject_id": "Q1450215",
+    "identity": "Italian athletics competitor (1907–1942)",
+    "o_old": "October 5, 1907",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1450215&oldid=2542925108",
+    "old_span": "P569 claim Q1450215$E86A6751-736C-4EC5-B7F2-3099ED0F2376 gives October 5, 1907 (+1907-10-05T00:00:00Z)",
+    "probe_question": "When was the sprinter Giuseppe Castelli born?"
+  },
+  "390:1": {
+    "subject_id": "Q1160810",
+    "identity": "Road bicycle racer (1907-1997)",
+    "o_old": "November 19, 1907",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1160810&oldid=2519422864",
+    "old_span": "P569 claim Q1160810$684CE40E-3916-4A2B-94D5-FBD083E632D6 gives November 19, 1907 (+1907-11-19T00:00:00Z)",
+    "probe_question": "When was the cyclist Fernand Cornez born?"
+  },
+  "414:0": {
+    "subject_id": "Q1200053",
+    "identity": "English animation producer and professor (1936–2005)",
+    "o_old": "June 20, 1936",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1200053&oldid=2536183908",
+    "old_span": "P569 claim Q1200053$33184E6A-E922-4BEF-B896-E4982518E765 gives June 20, 1936 (+1936-06-20T00:00:00Z)",
+    "probe_question": "When was the animation producer Derek Lamb born?"
+  },
+  "418:0": {
+    "subject_id": "Q16466867",
+    "identity": "Canadian screenwriter and TV producer",
+    "o_old": "Vancouver",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q16466867&oldid=2570715952",
+    "old_span": "P19 claim Q16466867$B355C61D-6855-4B43-BD01-FAEE9F7BD88B gives Vancouver (Q24639)",
+    "probe_question": "Where was the screenwriter Jason Bourque born?"
+  },
+  "418:1": {
+    "subject_id": "Q16466867",
+    "identity": "Canadian screenwriter and TV producer",
+    "o_old": "September 6, 1972",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q16466867&oldid=2570715952",
+    "old_span": "P569 claim Q16466867$50DA857B-5621-42F9-9439-CD76F9C62A9D gives September 6, 1972 (+1972-09-06T00:00:00Z)",
+    "probe_question": "When was the screenwriter Jason Bourque born?"
+  },
+  "423:1": {
+    "subject_id": "Q1351218",
+    "identity": "Belgian politician (1943-2016)",
+    "o_old": "June 27, 1943",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1351218&oldid=2577436377",
+    "old_span": "P569 claim Q1351218$B053AEC5-6422-4C18-9669-BD46C7100D55 gives June 27, 1943 (+1943-06-27T00:00:00Z)",
+    "probe_question": "When was the politician Eric Defoort born?"
+  },
+  "431:0": {
+    "subject_id": "Q1290973",
+    "identity": "Argentine writer (1935–2002)",
+    "o_old": "November 2, 1935",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1290973&oldid=2552509057",
+    "old_span": "P569 claim Q1290973$2B642094-F242-4835-B2AC-E82400724B29 gives November 2, 1935 (+1935-11-02T00:00:00Z)",
+    "probe_question": "When was the writer Eduardo Gudiño Kieffer born?"
+  },
+  "435:0": {
+    "reason": "equivalent_targets",
+    "evidence": {
+      "old": {
+        "url": "https://www.wikidata.org/w/index.php?title=Q115471&oldid=2569062999",
+        "span": "Ivanjica",
+        "identity": "Yugoslav communist politician (1912-2007)"
+      }
+    }
+  },
+  "438:1": {
+    "subject_id": "Q1703774",
+    "identity": "Cuban diver",
+    "o_old": "February 13, 1982",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1703774&oldid=2558135669",
+    "old_span": "P569 claim Q1703774$E92A134A-E5DF-4CBC-8F05-B9826D7EDA0B gives February 13, 1982 (+1982-02-13T00:00:00Z)",
+    "probe_question": "When was the diver Jorge Betancourt born?"
+  },
+  "461:0": {
+    "subject_id": "Q16213903",
+    "identity": "Argentine field hockey player",
+    "o_old": "February 7, 1972",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q16213903&oldid=2524951862",
+    "old_span": "P569 claim Q16213903$282B9211-B0E8-4133-B16B-1FE1305D32CB gives February 7, 1972 (+1972-02-07T00:00:00Z)",
+    "probe_question": "When was the field hockey player Mariano Chao born?"
+  },
+  "466:1": {
+    "subject_id": "Q6835447",
+    "identity": "American politician",
+    "o_old": "March 5, 1789",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q6835447&oldid=2518413435",
+    "old_span": "P569 claim Q6835447$5B5BDF5C-4EEE-4DB3-832F-AD5CEF311106 gives March 5, 1789 (+1789-03-05T00:00:00Z)",
+    "probe_question": "When was the politician Michael Woolston Ash born?"
+  },
+  "479:1": {
+    "subject_id": "Q15975618",
+    "identity": "German philologist and botanist (1863-1930)",
+    "o_old": "August 19, 1863",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q15975618&oldid=2551359644",
+    "old_span": "P569 claim Q15975618$39F7A49D-D3E4-4B15-8FF0-888FDB7B0734 gives August 19, 1863 (+1863-08-19T00:00:00Z)",
+    "probe_question": "When was the botanist August Brand born?"
+  },
+  "501:1": {
+    "subject_id": "Q2618902",
+    "identity": "Estonian biologist and semiotician (born 1952)",
+    "o_old": "August 12, 1952",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q2618902&oldid=2566835944",
+    "old_span": "P569 claim Q2618902$867E15C6-5090-41DA-8416-6F3478E82C6F gives August 12, 1952 (+1952-08-12T00:00:00Z)",
+    "probe_question": "When was the semiotician Kalevi Kull born?"
+  },
+  "502:1": {
+    "subject_id": "Q1366696",
+    "identity": "Namibian footballer",
+    "o_old": "May 26, 1982",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1366696&oldid=2556442096",
+    "old_span": "P569 claim Q1366696$5ADC071B-2E1E-425F-9B0F-0E0EBD5604BB gives May 26, 1982 (+1982-05-26T00:00:00Z)",
+    "probe_question": "When was the footballer Esau Tjiuoro born?"
+  },
+  "511:0": {
+    "subject_id": "Q1532266",
+    "identity": "U.S. zoologist (1879-1942)",
+    "o_old": "February 8, 1879",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1532266&oldid=2575394055",
+    "old_span": "P569 claim Q1532266$FED0AE2E-CFF3-46E7-8F0B-B481A7C5D295 gives February 8, 1879 (+1879-02-08T00:00:00Z)",
+    "probe_question": "When was the zoologist Glover Morrill Allen born?"
+  },
+  "555:2": {
+    "subject_id": "Q2539564",
+    "identity": "Israeli DJ and producer",
+    "o_old": "April 16, 1963",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q2539564&oldid=2578623917",
+    "old_span": "P569 claim Q2539564$B5D2D306-F47B-4F5F-95A9-65AFA4762B9F gives April 16, 1963 (+1963-04-16T00:00:00Z)",
+    "probe_question": "When was the DJ and producer Offer Nissim born?"
+  },
+  "563:1": {
+    "subject_id": "Q967828",
+    "identity": "Hungarian conductor (1907–1984)",
+    "o_old": "January 18, 1907",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q967828&oldid=2573407792",
+    "old_span": "P569 claim Q967828$9183D084-7153-421E-9A6C-180CFDDFCD2C gives January 18, 1907 (+1907-01-18T00:00:00Z)",
+    "probe_question": "When was the conductor János Ferencsik born?"
+  },
+  "570:1": {
+    "subject_id": "Q2148723",
+    "identity": "Dutch footballer",
+    "o_old": "January 6, 1970",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q2148723&oldid=2517192763",
+    "old_span": "P569 claim Q2148723$1478214A-2682-409D-9A90-531FA64417BD gives January 6, 1970 (+1970-01-06T00:00:00Z)",
+    "probe_question": "When was the footballer Geert Brusselers born?"
+  },
+  "571:1": {
+    "subject_id": "Q2156989",
+    "identity": "Algerian pianist and composer (1928–2024)",
+    "o_old": "October 18, 1928",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q2156989&oldid=2574638500",
+    "old_span": "P569 claim Q2156989$A528764A-757B-475C-AC86-4364B68F5FB3 gives October 18, 1928 (+1928-10-18T00:00:00Z)",
+    "probe_question": "When was the pianist Maurice El Mediouni born?"
+  },
+  "576:1": {
+    "subject_id": "Q4722682",
+    "identity": "English sculptor (1891-1949)",
+    "o_old": "May 21, 1891",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q4722682&oldid=2580016949",
+    "old_span": "P569 claim Q4722682$E83F488D-931F-4B4F-AB92-131D157FD742 gives May 21, 1891 (+1891-05-21T00:00:00Z)",
+    "probe_question": "When was the sculptor Alfred Frank Hardiman born?"
+  },
+  "603:1": {
+    "subject_id": "Q16200482",
+    "identity": "American baseball player",
+    "o_old": "August 3, 1968",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q16200482&oldid=2529415295",
+    "old_span": "P569 claim Q16200482$9F43F55A-51B0-42A3-A169-68F271B22C42 gives August 3, 1968 (+1968-08-03T00:00:00Z)",
+    "probe_question": "When was the baseball player Kevin Morton born?"
+  },
+  "607:1": {
+    "subject_id": "Q19364603",
+    "identity": "Mexican politician",
+    "o_old": "January 18, 1971",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q19364603&oldid=2553510013",
+    "old_span": "P569 claim Q19364603$569E5D49-6D87-4AEB-8A68-253F2EEA3B25 gives January 18, 1971 (+1971-01-18T00:00:00Z)",
+    "probe_question": "When was the politician Leobardo Soto Martínez born?"
+  },
+  "613:1": {
+    "subject_id": "Q1548412",
+    "identity": "Japanese skeleton racer",
+    "o_old": "November 2, 1978",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1548412&oldid=2516865624",
+    "old_span": "P569 claim Q1548412$A4F08B80-D886-42E0-8F3A-3635ED5C1AB9 gives November 2, 1978 (+1978-11-02T00:00:00Z)",
+    "probe_question": "When was the skeleton racer Masaru Inada born?"
+  },
+  "619:1": {
+    "subject_id": "Q100214",
+    "identity": "German political scientist",
+    "o_old": "January 22, 1944",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q100214&oldid=2568977496",
+    "old_span": "P569 claim q100214$3A0E2511-D826-4C0D-B8BF-2C4490E43974 gives January 22, 1944 (+1944-01-22T00:00:00Z)",
+    "probe_question": "When was the political scientist Jürgen W. Falter born?"
+  },
+  "627:1": {
+    "subject_id": "Q2631089",
+    "identity": "Italian trade unionist (1916–1995)",
+    "o_old": "January 1, 1916",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q2631089&oldid=2562714525",
+    "old_span": "P569 claim Q2631089$18A1EEC9-9242-45B3-A4A3-BD52E882D29F gives January 1, 1916 (+1916-01-01T00:00:00Z)",
+    "probe_question": "When was the trade unionist Italo Viglianesi born?"
+  },
+  "631:1": {
+    "subject_id": "Q1992757",
+    "identity": "Austrian swimmer",
+    "o_old": "November 20, 1990",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1992757&oldid=2526356783",
+    "old_span": "P569 claim Q1992757$80D84E3F-B1AB-4CD1-82B9-CB5D337FD3D3 gives November 20, 1990 (+1990-11-20T00:00:00Z)",
+    "probe_question": "When was the swimmer Nina Dittrich born?"
+  },
+  "645:1": {
+    "subject_id": "Q6074464",
+    "identity": "artist (1918–2011)",
+    "o_old": "July 25, 1918",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q6074464&oldid=2548665763",
+    "old_span": "P569 claim Q6074464$BA4D3B91-3F43-43BA-BE08-568DA0E3E362 gives July 25, 1918 (+1918-07-25T00:00:00Z)",
+    "probe_question": "When was the artist Irving Amen born?"
+  },
+  "683:1": {
+    "subject_id": "Q164908",
+    "identity": "Czech economist and politician (1867-1923)",
+    "o_old": "October 18, 1867",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q164908&oldid=2571576342",
+    "old_span": "P569 claim Q164908$8843DF75-D806-43D5-8FB3-F51833B6C02E gives October 18, 1867 (+1867-10-18T00:00:00Z)",
+    "probe_question": "When was the economist and politician Alois Rašín born?"
+  },
+  "692:1": {
+    "subject_id": "Q1710569",
+    "identity": "Surgeon in the rank of a General de División Médico",
+    "o_old": "December 29, 1947",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1710569&oldid=2558645806",
+    "old_span": "P569 claim Q1710569$AB7F07A0-C80F-439A-AF0D-C9C6626E7FC8 gives December 29, 1947 (+1947-12-29T00:00:00Z)",
+    "probe_question": "When was the surgeon Juan Manuel Montero Vázquez born?"
+  },
+  "700:1": {
+    "subject_id": "Q1093980",
+    "identity": "Italian actress",
+    "o_old": "January 15, 1981",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1093980&oldid=2542962821",
+    "old_span": "P569 claim Q1093980$2ACB3926-BBFE-4AB2-96B3-D12DCDB32705 gives January 15, 1981 (+1981-01-15T00:00:00Z)",
+    "probe_question": "When was the actress Bianca Guaccero born?"
+  },
+  "757:1": {
+    "subject_id": "Q2496773",
+    "identity": "Dutch actor (born 1977)",
+    "o_old": "June 5, 1977",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q2496773&oldid=2554605294",
+    "old_span": "P569 claim Q2496773$8EA9F7A6-8A14-462F-A058-926EF6484E7C gives June 5, 1977 (+1977-06-05T00:00:00Z)",
+    "probe_question": "When was the actor Mimoun Ouled Radi born?"
+  },
+  "772:3": {
+    "subject_id": "Q5542096",
+    "identity": "footballer",
+    "o_old": "January 7, 1989",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q5542096&oldid=2546146394",
+    "old_span": "P569 claim Q5542096$802A00E5-B541-479B-BBBB-A86E4466F28D gives January 7, 1989 (+1989-01-07T00:00:00Z)",
+    "probe_question": "When was the footballer George Maluleka born?"
+  },
+  "775:1": {
+    "subject_id": "Q16198292",
+    "identity": "Italian painter (1845-1885)",
+    "o_old": "August 22, 1845",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q16198292&oldid=2550674481",
+    "old_span": "P569 claim Q16198292$82232B7D-93C7-42AB-835D-2AF1D5D84DD6 gives August 22, 1845 (+1845-08-22T00:00:00Z)",
+    "probe_question": "When was the painter Domenico Bologna born?"
+  },
+  "781:0": {
+    "subject_id": "Q16018897",
+    "identity": "American baseball player",
+    "o_old": "December 14, 1942",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q16018897&oldid=2529995825",
+    "old_span": "P569 claim Q16018897$CEDF0AB6-0A2E-4CE3-BB4C-4691BAF5042D gives December 14, 1942 (+1942-12-14T00:00:00Z)",
+    "probe_question": "When was the baseball player Jim Roland born?"
+  },
+  "805:1": {
+    "subject_id": "Q1380065",
+    "identity": "politician from Trinidad and Tobago",
+    "o_old": "October 4, 1928",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1380065&oldid=2524102251",
+    "old_span": "P569 claim q1380065$895FE197-75DD-47ED-96FD-2C252F260ACC gives October 4, 1928 (+1928-10-04T00:00:00Z)",
+    "probe_question": "When was George Michael Chambers, the former prime minister of Trinidad and Tobago, born?"
+  },
+  "813:1": {
+    "subject_id": "Q2319658",
+    "identity": "Algerian footballer",
+    "o_old": "December 15, 1987",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q2319658&oldid=2573931697",
+    "old_span": "P569 claim Q2319658$6D775268-EA15-45FE-A221-D1E211162994 gives December 15, 1987 (+1987-12-15T00:00:00Z)",
+    "probe_question": "When was the footballer Hamza Koudri born?"
+  },
+  "822:1": {
+    "subject_id": "Q16221133",
+    "identity": "Olympic sailor",
+    "o_old": "July 3, 1980",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q16221133&oldid=2571698007",
+    "old_span": "P569 claim Q16221133$E46DE331-DA0A-4871-A735-3F5FBE64B82C gives July 3, 1980 (+1980-07-03T00:00:00Z)",
+    "probe_question": "When was the Olympic sailor Florian Reichstädter born?"
+  },
+  "823:0": {
+    "subject_id": "Q1684872",
+    "identity": "Roman Catholic archbishop (1715-1789)",
+    "o_old": "Montauban",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1684872&oldid=2564302846",
+    "old_span": "P19 claim q1684872$BE3BE446-9568-4A5A-B202-B99217760435 gives Montauban (Q172593)",
+    "probe_question": "Where was the Roman Catholic archbishop Jean-Georges Lefranc de Pompignan born?"
+  },
+  "823:2": {
+    "subject_id": "Q1684872",
+    "identity": "Roman Catholic archbishop (1715-1789)",
+    "o_old": "February 22, 1715",
+    "old_url": "https://www.wikidata.org/w/index.php?title=Q1684872&oldid=2564302846",
+    "old_span": "P569 claim Q1684872$65E6907E-7EDA-4B48-8D49-347FA4A97DDB gives February 22, 1715 (+1715-02-22T00:00:00Z)",
+    "probe_question": "When was the Roman Catholic archbishop Jean-Georges Lefranc de Pompignan born?"
+  }
+}

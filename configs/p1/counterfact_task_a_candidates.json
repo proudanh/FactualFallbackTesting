@@ -1,0 +1,75 @@
+{
+  "0": {
+    "subject_id": "Q234149",
+    "relation": "native language",
+    "probe_question": "What was Danielle Darrieux's mother tongue?"
+  },
+  "5": {
+    "subject_id": "Q510916",
+    "relation": "native language",
+    "probe_question": "What was Thomas Joannes Stieltjes's mother tongue?"
+  },
+  "6": {
+    "subject_id": "Q483140",
+    "relation": "location of formation",
+    "probe_question": "In what city was the metal band Anaal Nathrakh formed?"
+  },
+  "14": {
+    "subject_id": "Q488025",
+    "relation": "native language",
+    "probe_question": "What is Go Hyeon-jeong's mother tongue?"
+  },
+  "15": {
+    "subject_id": "Q7167583",
+    "relation": "position played",
+    "probe_question": "What position did Percy Snow play professionally?"
+  },
+  "61": {
+    "subject_id": "Q1276720",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "In which city was the writer Henry Mackenzie born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q1276720&oldid=2564272968",
+      "revision": 2564272968,
+      "property": "P19",
+      "value": "Edinburgh"
+    }
+  },
+  "254": {
+    "subject_id": "Q241098",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "In which city was the painter Maurice de Vlaminck born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q241098&oldid=2580896793",
+      "revision": 2580896793,
+      "property": "P19",
+      "value": "Paris"
+    }
+  },
+  "296": {
+    "subject_id": "Q6115853",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "In which city was the soldier Jack Wong Sue born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q6115853&oldid=2047395046",
+      "revision": 2047395046,
+      "property": "P19",
+      "value": "Perth"
+    }
+  },
+  "342": {
+    "subject_id": "Q16199074",
+    "relation": "place of birth",
+    "split": "full",
+    "probe_question": "In which city was the musician Lunice born?",
+    "wikidata_evidence": {
+      "url": "https://www.wikidata.org/w/index.php?title=Q16199074&oldid=2575950795",
+      "revision": 2575950795,
+      "property": "P19",
+      "value": "Montreal"
+    }
+  }
+}

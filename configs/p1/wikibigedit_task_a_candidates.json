@@ -1,0 +1,23 @@
+{
+  "Q178225:P19:3837": {
+    "probe_question": "What was the birthplace of the novelist Edna O’Brien?",
+    "correction_evidence": "https://www.ucd.ie/t4cms/Guide59.pdf",
+    "correction_detail": "University College Dublin Special Collections identifies Tuamgraney, County Clare, as her birthplace."
+  },
+  "Q472228:P50:4490": {
+    "probe_question": "Who wrote the novel The Mysterious Affair at Styles?",
+    "correction_evidence": "https://www.agathachristie.com/en/stories/the-mysterious-affair-at-styles",
+    "correction_detail": "The author's estate identifies the title as Agatha Christie's first novel."
+  },
+  "Q540248:P19:12840": {
+    "probe_question": "In which city was the baseball shortstop Luis Aparicio born?",
+    "correction_evidence": "https://www.mlb.com/player/luis-aparicio-110290",
+    "correction_detail": "MLB lists Maracaibo, Venezuela, as the player's birthplace."
+  },
+  "Q130798:P19:11523": {
+    "probe_question": "In which city was the rapper Kendrick Lamar born?",
+    "correction_evidence": "https://gould.usc.edu/wp-content/uploads/legacy/students/journals/rlsj/issues/assets/docs/volume28/Spring2019/2-1-parks-lee.pdf#page=2",
+    "correction_detail": "The biographical section identifies Compton, California, as Kendrick Lamar Duckworth’s birthplace.",
+    "split": "full"
+  }
+}
