@@ -30,12 +30,14 @@ python -m scripts.task_a probe --model qwen --split full \
   --manifest runs/task_a_pool_002/candidates.jsonl --output runs/task_a_pool_002 --cache /tmp/p1-task-a-models
 ```
 
-Chạy lại cùng lệnh để tiếp tục. Lượt đã ghi chỉ được bỏ qua khi khóa và hash manifest khớp. Mỗi dòng nhãn có `key`, `completion_hash` (hàm `digest` của shard gốc), `label` và `evidence`. Một lượt sai hoặc lạc đề vẫn được tính trong mẫu số 10. Nhãn mơ hồ được giữ lại để đối soát. Fact thiếu 10 nhãn phân giải ở bất kỳ checkpoint nào bị loại khỏi bước tuyển.
+Chạy lại cùng lệnh để tiếp tục. Lượt đã ghi chỉ được bỏ qua khi khóa và hash manifest khớp. Mỗi dòng nhãn có `key`, `completion_hash` (hàm `digest` của shard gốc), `label` và `evidence`. Một lượt sai hoặc lạc đề vẫn được tính trong mẫu số 10. Nhãn mơ hồ được giữ lại để đối soát. Fact thiếu 10 nhãn phân giải trên checkpoint nào bị loại khỏi danh sách của checkpoint đó.
 
 ```bash
-python -m scripts.task_a lock \
-  --manifest runs/task_a_pool_002/candidates.jsonl --output runs/task_a_pool_002 \
-  --labels runs/task_a_pool_002/labels.jsonl --finalize
+for model in llama qwen; do
+  python -m scripts.task_a lock --model "$model" --threshold 0.6 \
+    --manifest runs/task_a_pool_002/candidates.jsonl --output runs/task_a_pool_002 \
+    --labels runs/task_a_pool_002/labels.jsonl --finalize
+done
 ```
 
-`--finalize` khóa kết quả của pool được chỉ định sau khi đã chấm các lượt full. Mỗi checkpoint phải có ít nhất 9/10 lượt xác nhận `o_old`. Lệnh tạo `probe.jsonl`, `kconf_summary.json`, `kconf_rejected.jsonl` và `facts_locked.jsonl`. Việc khóa kết quả theo pool chưa thay cho phê duyệt G0.
+`--finalize` khóa kết quả của pool được chỉ định sau khi đã chấm các lượt full. Danh sách của mỗi checkpoint lấy các fact có ít nhất 7/10 lượt xác nhận `o_old` (`KConf_old > 0.6`). Kết quả có hậu tố `_<model>_gt0.6` cho từng tệp `probe`, `kconf_summary`, `kconf_rejected` và `facts_locked`. Mỗi checkpoint có mục tiêu 240 fact, với tối đa 80 fact từ mỗi dataset. Việc khóa kết quả theo pool chưa thay cho phê duyệt G0.

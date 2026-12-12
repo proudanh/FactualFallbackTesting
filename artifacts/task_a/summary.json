@@ -1,1 +1,137 @@
-{"full_facts_measured":246,"models":{"llama":{"by_source":{"CounterFact":79,"UnKEBench":3},"eligible":82,"selection_hash":"154b92075514c924bd0b0f7c81d433b4a9f9b3f145f9438b87cef3451845edc4","shortfall":218},"qwen":{"by_source":{"CounterFact":51,"UnKEBench":2},"eligible":53,"selection_hash":"38e7f58c5ddafaac676b1908520c8417fb678301aab0090513b8a3aadb55a9c5","shortfall":247}},"new_draws":4260,"new_facts_measured":213,"runs":{"task_a_expand_002":174,"task_a_expand_unke_001":39,"task_a_pool_002":33},"threshold_exclusive":0.6}
+{
+  "full_draws": 13690,
+  "full_facts_measured": 770,
+  "full_facts_measured_by_model": {
+    "llama": 585,
+    "qwen": 770
+  },
+  "label_audits": {
+    "task_a_expand_029": {
+      "audit_labels": 70,
+      "fact_ids": [
+        "unkebench:558:0:birth-country",
+        "unkebench:579:0:birth-country",
+        "unkebench:584:0:birth-country",
+        "unkebench:707:0:birth-country",
+        "unkebench:790:0:birth-country",
+        "unkebench:709:0:birth-country"
+      ],
+      "model": "llama",
+      "source_runs": [
+        "task_a_expand_015",
+        "task_a_expand_021"
+      ]
+    },
+    "task_a_expand_045": {
+      "audit_labels": 10,
+      "fact_ids": [
+        "unkebench:969:anchored-genre"
+      ],
+      "model": "qwen",
+      "source_runs": [
+        "task_a_expand_043"
+      ]
+    }
+  },
+  "latest_run": {
+    "ids": [
+      "task_a_expand_044"
+    ],
+    "models": {
+      "llama": {
+        "by_source": {},
+        "eligible": 0
+      },
+      "qwen": {
+        "by_source": {
+          "UnKEBench": 1
+        },
+        "eligible": 1
+      }
+    }
+  },
+  "models": {
+    "llama": {
+      "by_source": {
+        "CounterFact": 80,
+        "UnKEBench": 80
+      },
+      "eligible": 160,
+      "selection_hash": "9dfbffa3825d39239febed87d86cd65acced37fa7ea6c747226ead22332ed884",
+      "shortfall": 80,
+      "shortfall_by_source": {
+        "CounterFact": 0,
+        "UnKEBench": 0,
+        "WikiBigEdit": 80
+      }
+    },
+    "qwen": {
+      "by_source": {
+        "CounterFact": 80,
+        "UnKEBench": 80
+      },
+      "eligible": 160,
+      "selection_hash": "aad864f10116ebed08254fe573aa144a2a487c45a7c00fb99f29f3cf7b40d811",
+      "shortfall": 80,
+      "shortfall_by_source": {
+        "CounterFact": 0,
+        "UnKEBench": 0,
+        "WikiBigEdit": 80
+      }
+    }
+  },
+  "new_draws": 20,
+  "new_facts_measured": 2,
+  "new_probe_versions": 0,
+  "probe_revision_runs": {
+    "task_a_expand_028": {
+      "checkpoint": "qwen",
+      "facts": 7
+    }
+  },
+  "runs": {
+    "task_a_expand_002": 174,
+    "task_a_expand_003": 48,
+    "task_a_expand_004": 51,
+    "task_a_expand_005": 40,
+    "task_a_expand_006_cf": 33,
+    "task_a_expand_006_unke": 9,
+    "task_a_expand_007_cf": 74,
+    "task_a_expand_007_unke": 25,
+    "task_a_expand_008": 42,
+    "task_a_expand_009": 49,
+    "task_a_expand_010": 3,
+    "task_a_expand_011": 6,
+    "task_a_expand_012": 21,
+    "task_a_expand_015": 16,
+    "task_a_expand_017": 10,
+    "task_a_expand_020": 3,
+    "task_a_expand_021": 12,
+    "task_a_expand_022": 3,
+    "task_a_expand_023": 25,
+    "task_a_expand_024": 9,
+    "task_a_expand_025": 2,
+    "task_a_expand_026": 1,
+    "task_a_expand_027": 2,
+    "task_a_expand_028": 7,
+    "task_a_expand_030": 5,
+    "task_a_expand_031": 4,
+    "task_a_expand_032": 4,
+    "task_a_expand_033": 10,
+    "task_a_expand_034": 3,
+    "task_a_expand_035": 3,
+    "task_a_expand_037": 6,
+    "task_a_expand_038": 4,
+    "task_a_expand_039": 2,
+    "task_a_expand_040": 1,
+    "task_a_expand_041": 2,
+    "task_a_expand_042": 1,
+    "task_a_expand_043": 1,
+    "task_a_expand_044": 2,
+    "task_a_expand_unke_001": 39,
+    "task_a_pool_002": 33
+  },
+  "target_facts": 240,
+  "target_per_source": 80,
+  "threshold_exclusive": 0.6
+}

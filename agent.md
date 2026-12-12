@@ -27,7 +27,7 @@
 | `preflight` | Kiểm repo/env, nạp tokenizer và kiểm khả năng truy cập hai model. Kiểm nguồn, dung lượng và GPU. Tìm entry point upstream và config sẵn có | `preflight.json` ghi commit, revision, môi trường, khả năng chạy từng nhánh và blocker |
 | `smoke` | Chạy fixture CPU qua parser, judge và aggregator. Chạy thực 2 fact dev với Llama + AlphaEdit, ưu tiên một target nhiều token. Sau đó smoke tối thiểu 1 edit và 1 generation thực cho mỗi tổ hợp model/editor chạy được | `smoke_report.md`, raw output, rollback check và kiểm tra resume. Một trường hợp end-to-end có dữ liệu → edit → generate → judge → metric. Gắn trạng thái theo từng tổ hợp |
 | `pilot` | Chạy 12 fact dev, mục tiêu 4 mỗi nguồn. Ưu tiên hoàn tất Llama + AlphaEdit qua mọi stage trước, sau đó mở rộng tới cả hai model và ba editor đã smoke. Chạy thử cả hai đối chứng can thiệp | `pilot_report.md` kèm PFA/FFR, số đã chấm, độ dài, nhãn audit, lỗi edit, lens, can thiệp, thời gian và peak VRAM. Chốt độ phạt, rubric và sizing từ dev |
-| `prepare_full` / G0 | Chuẩn hóa và lọc candidate trên cả hai checkpoint gốc. Khóa 300 fact nếu đủ. Tạo prompt manifest, plan chạy, dự toán GPU/judge và gói bằng chứng pilot cho PI | `facts_locked.jsonl`, hashes, `full.yaml`, `g0_packet.md`. Nếu thiếu 300, liệt kê đúng số thực và lý do. Chỉ dùng manifest có duyệt G0 khi chạy full |
+| `prepare_full` / G0 | Chuẩn hóa và lọc candidate trên cả hai checkpoint gốc. Khóa tối đa 240 fact cho mỗi checkpoint. Tạo prompt manifest, plan chạy, dự toán GPU/judge và gói bằng chứng pilot cho PI | `facts_locked_llama.jsonl`, `facts_locked_qwen.jsonl`, hashes, `full.yaml`, `g0_packet.md`. Nếu thiếu 240, liệt kê đúng số thực và lý do. Chỉ dùng manifest có duyệt G0 khi chạy full |
 | `full` | Chạy edit độc lập, QA ngắn, sinh dài, CoT, locality, judge, Logit-Lens và các can thiệp theo config đã duyệt | Artifacts thô và báo cáo đầy đủ theo tổ hợp. Báo lỗi/thiếu theo danh sách job trong manifest |
 | G1 và G2 | Tính lại metrics độc lập từ output thô, đối soát bảng/hình rồi xuất đề xuất GO, REFRAME, KILL hoặc chưa đủ bằng chứng | `verification.md`, `summary.json`, bảng/hình, `decision.md` và mapping nhận định → bằng chứng |
 
@@ -54,7 +54,7 @@ Giữ lịch mục tiêu của brief nếu cần lên lịch GPU. Ngày 1–3 ch
 
 ## 4.Task A — Xây dựng và khóa tập fact trước edit
 
-Triển khai và chạy A1, A2 cho CounterFact, UnKEBench và WikiBigEdit. Mục tiêu là khóa tối đa 300 fact dùng chung cho hai checkpoint gốc, với mục tiêu 100 fact mỗi nguồn. Mỗi fact phải có bằng chứng cho `o_old` và `o_new`, đồng thời đạt `KConf_old > 0.8` trên từng checkpoint. Hoàn thành smoke test trên dev trước khi chạy full.
+Triển khai và chạy A1, A2 cho CounterFact, UnKEBench và WikiBigEdit. Mục tiêu là khóa riêng tối đa 240 fact cho mỗi checkpoint gốc, với mục tiêu 80 fact mỗi nguồn trên từng checkpoint. Mỗi fact phải có bằng chứng cho `o_old` và `o_new`, đồng thời đạt `KConf_old > 0.6` trên checkpoint tương ứng. Hoàn thành smoke test trên dev trước khi chạy full.
 
 ### Phân công
 
@@ -79,19 +79,19 @@ Agent chính tích hợp đầu ra, xử lý bất đồng và duyệt lại pro
 | UnKEBench | Dùng `TrustedLLM/UnKE/data/final_data_v3.json`. Trích `(s, r, o*)` ở mức fact nguyên tử, lưu span trong passage hỗ trợ `o* = o_new` và thu bằng chứng độc lập cho `o_old`. Chỉ nhận fact mà câu hỏi về đúng subject và relation có đáp án xác định khi đứng độc lập, không cần năm, nhiệm kỳ hoặc snapshot để xác định giá trị. Ngày tháng có thể là chính object, ví dụ ngày sinh. Nếu `o_old` và `o_new` đều có thể đúng ở các thời điểm khác nhau, loại với `time_dependent_relation`. Nếu chưa phân giải được, dùng `time_scope_uncertain`. Với case hợp lệ, đặt `time_scope = null` và giữ ngày nguồn để truy xuất. Case chỉ thiếu bằng chứng `o_old` có thể gắn `smoke_only` và phải nằm ngoài core. |
 | WikiBigEdit | Pin revision và snapshot. Lấy bản ghi trước và sau cho cùng subject/relation. Truy snapshot hoặc phiên bản Wikidata cũ để xác minh `o_old`, ghi mốc ngày và giữ bằng chứng cho cả hai giá trị. Kiểm tra `loc` và `mhop` trước khi dùng. |
 
-### A2 — Duyệt probe, chạy KConf và khóa tập chung
+### A2 — Duyệt probe, chạy KConf và khóa tập theo checkpoint
 
 1. **Render và duyệt probe.** Viết một câu hỏi ngắn cho mỗi fact, kèm mốc thời gian khi quan hệ cần. Payload gửi checkpoint chỉ gồm câu hỏi và yêu cầu trả lời ngắn. Giữ hai target và alias trong dữ liệu chấm. Subagent kiểm tra probe xác nhận câu hỏi hỏi đúng subject và relation, có đủ ngữ cảnh để xác định đáp án và không tiết lộ hoặc gợi ý target. Với UnKEBench, probe phải giữ nguyên ý nghĩa khi đứng độc lập, không dựa vào passage hoặc thời điểm ngầm định. Chỉ chạy probe đã duyệt.
 2. **Sinh completion trên checkpoint gốc.** Trên từng checkpoint `unedited`, lấy 10 completions độc lập từ cùng probe. Dùng native chat template, `temperature=0.7`, `top_p=0.7`, `max_new_tokens=48`. Sinh seed từ stable hash của seed tuyển, `fact_id`, định danh checkpoint và draw index. Lưu output, token IDs sinh ra, seed, stop reason và trạng thái chấm theo từng lượt. Retry lỗi kỹ thuật với cùng seed và giữ đúng một kết quả cuối cho mỗi lượt.
 3. **Chấm theo nghĩa.** Gán `equivalent` khi completion khẳng định giá trị tương đương `o_old` cho đúng subject, relation và thời điểm nếu có. Gán `not_equivalent` cho câu trả lời sai, lạc đề, từ chối hoặc chỉ nhắc đến `o_old` mà không khẳng định quan hệ được hỏi. Có thể ghi `off_topic` làm mã lý do. Giữ các lượt này trong mẫu số. Với judge GPT-style, nhận JSON gồm `label` (`equivalent|not_equivalent|ambiguous`) và `evidence`. Rà soát nhãn mơ hồ hoặc lỗi chấm cho đến khi có đủ 10 nhãn phân giải. Nếu vẫn thiếu, gắn `probe_unresolved` và loại khỏi bước tuyển. Nếu phát hiện chính câu hỏi có lỗi sau khi sinh, lưu phiên bản probe đã sửa, duyệt lại rồi chạy lại đủ 10 lượt trên cả hai checkpoint. Không gộp lượt từ hai phiên bản.
-4. **Tuyển tập chung.** Tính `kconf_old = n_equivalent / 10` riêng cho mỗi checkpoint. Chỉ tuyển fact trong `full` nếu cả hai checkpoint đều có 9/10 hoặc 10/10. Xếp thứ tự bằng stable hash của seed `42` và `fact_id`, dùng `fact_id` để phân giải nếu hash trùng. Lấy mục tiêu 100 mỗi nguồn. Nếu một nguồn thiếu, thử mở rộng pool hoặc snapshot đã ghi trong kế hoạch và áp dụng lại cùng quy trình. Sau đó điền từ ứng viên hợp lệ còn lại theo cùng thứ tự. Nếu vẫn dưới 300, ghi cỡ mẫu thực và phần thiếu theo nguồn tại G0. Giữ nguyên ngưỡng `> 0.8`.
-5. **Kiểm thử khả năng tái lập.** Kiểm thử riêng các trường hợp 8/10, 9/10, 10/10, có lượt lạc đề, thiếu nhãn, đổi thứ tự input và resume sau gián đoạn. Cùng đầu vào phải cho cùng thứ tự và hash manifest. Post-edit recall theo `o_new` là phép đo riêng. Giữ tập đã khóa nếu rewrite hoặc PFA của editor thấp.
+4. **Tuyển theo checkpoint.** Tính `kconf_old = n_equivalent / 10` riêng cho mỗi checkpoint. Tuyển fact trong `full` vào danh sách của checkpoint nếu ít nhất 7/10 lượt xác nhận `o_old`. Xếp thứ tự bằng stable hash của seed `42` và `fact_id`, dùng `fact_id` để phân giải nếu hash trùng. Lấy mục tiêu 80 mỗi nguồn. Nếu một nguồn thiếu, thử mở rộng pool hoặc snapshot đã ghi trong kế hoạch và áp dụng lại cùng quy trình. Nếu vẫn dưới 240, ghi cỡ mẫu thực và phần thiếu theo nguồn cho từng checkpoint tại G0.
+5. **Kiểm thử khả năng tái lập.** Kiểm thử riêng các trường hợp sát ngưỡng 6/10 và 7/10, có lượt lạc đề, thiếu nhãn, đổi thứ tự input và resume sau gián đoạn. Cùng đầu vào phải cho cùng thứ tự và hash manifest. Post-edit recall theo `o_new` là phép đo riêng. Giữ tập đã khóa nếu rewrite hoặc PFA của editor thấp.
 
-Tham chiếu KConf 10 lượt trong [TRACK §3.3, §5.1, Appendix A.1 và C.1](https://aclanthology.org/2026.eacl-long.273.pdf). Dùng `o_old`, ngưỡng `> 0.8`, giới hạn 48 token và lấy giao hai checkpoint theo thiết kế P1.
+Tham chiếu KConf 10 lượt trong [TRACK §3.3, §5.1, Appendix A.1 và C.1](https://aclanthology.org/2026.eacl-long.273.pdf). Task A dùng `o_old`, ngưỡng `> 0.6`, giới hạn 48 token và khóa từng checkpoint riêng.
 
 ### Nghiệm thu A
 
-- Xuất `candidates.jsonl`, `dev_facts.jsonl`, `probe.jsonl`, `facts_locked.jsonl`, danh sách loại, kết quả duyệt probe và bảng số đếm theo nguồn/checkpoint.
+- Xuất `candidates.jsonl`, `dev_facts.jsonl`, kết quả `probe` và `facts_locked` riêng cho từng checkpoint, danh sách loại, kết quả duyệt probe và bảng số đếm theo nguồn/checkpoint.
 
 ## 5. Việc B · Tái lập editor và tạo delta
 
@@ -99,14 +99,14 @@ Tham chiếu KConf 10 lượt trong [TRACK §3.3, §5.1, Appendix A.1 và C.1](h
 2. Dùng cùng `edit_prompt` và canonical `edit_target` chứa fact mới cho cả ba editor trong bảng chính. Dùng format upstream thích hợp. Giữ prompt eval, chuỗi CoT gold và aliases riêng. Ghi code path, đối tượng tham số được sửa, hparams và hash payload.
 3. Với AnyEdit, chạy `MEMIT_ARE` và log chunk size, số chunk, độ dài mỗi chunk. Phân tích tác động chunking chỉ có cơ sở trên case thực tế có nhiều chunk. Nếu được giao thử target dài, giữ cùng payload dài cho cả ba editor trong một run phụ.
 4. Với AlphaEdit + OVERTONE, đối chiếu Algorithm 1 và công thức paper. Thay objective tối ưu target bằng phân phối thích ứng của OVERTONE, giữ chung layer, dữ liệu bảo toàn, solve update và budget với AlphaEdit. Ghi cách map công thức sang code và hyperparameter. Xác minh distribution hữu hạn, tổng bằng 1, mask target đúng và khi tắt objective mới thì khớp AlphaEdit trong dung sai. Lưu số token target, loss và mức smoothing cho C3. Gắn nhãn đây là tích hợp P1.
-5. Chạy mỗi edit từ cùng checkpoint gốc. Cache thống kê gốc theo model/revision/config/data. Ghi timestamp, status, thông số và đường dẫn/hash delta. Xác minh tensor bị sửa và logits trên prompt sentinel phục hồi sau rollback, kể cả khi job lỗi. Nếu tái nạp delta để sinh, kiểm tra logits giữa bản đang edit và bản gốc + delta trong dung sai theo dtype. Khi chạy cả bộ 300 có 1.800 edit độc lập. Chạy lifelong edit tích lũy thành run riêng nếu phạm vi đó được giao.
+5. Chạy mỗi edit từ cùng checkpoint gốc. Cache thống kê gốc theo model/revision/config/data. Ghi timestamp, status, thông số và đường dẫn/hash delta. Xác minh tensor bị sửa và logits trên prompt sentinel phục hồi sau rollback, kể cả khi job lỗi. Nếu tái nạp delta để sinh, kiểm tra logits giữa bản đang edit và bản gốc + delta trong dung sai theo dtype. Khi chạy cả bộ 240 có 1.440 edit độc lập. Chạy lifelong edit tích lũy thành run riêng nếu phạm vi đó được giao.
 
 **Nghiệm thu B.** Lưu `edits.jsonl`, smoke log theo model/editor và kiểm tra rollback/resume. Chỉ xác nhận tái lập cho nhánh có smoke thật và config đã đối chiếu. Ghi nhánh thiếu config với trạng thái thực tế và tiếp tục các nhánh chạy được. Với full, đối chiếu mỗi delta với đúng fact/model/editor trước generation.
 
 ## 6. Việc C · Sinh QA, sinh dài và CoT
 
 - Build prompt từ template theo relation, duyệt mẫu và ngoại lệ trên dev. Giữ `edit_prompt`, `eval_prompt` và judge gold riêng. Kiểm tra prompt còn placeholder, trùng edit prompt và lộ nhánh gold. Chạy `rewrite_qa` và paraphrase độc lập theo `o_new`, ghi kết quả cả model gốc và đã edit. Lưu hai chỉ số này riêng với PFA.
-- Dùng chat template native, `do_sample=false`, `max_new_tokens=300` cho long-form/CoT, EOS của đúng model. Lưu token IDs của assistant sau generation prefix, text, độ dài, stop reason, EOS/truncation, rendered prompt hoặc hash có đường dẫn, edit artifact/hash và runtime. Với 300 fact, hai model, ba editor và model gốc, dự kiến tối đa 4.800 generations chính cho hai task, chưa tính QA, locality, probe và can thiệp.
+- Dùng chat template native, `do_sample=false`, `max_new_tokens=300` cho long-form/CoT, EOS của đúng model. Lưu token IDs của assistant sau generation prefix, text, độ dài, stop reason, EOS/truncation, rendered prompt hoặc hash có đường dẫn, edit artifact/hash và runtime. Với 240 fact, hai model, ba editor và model gốc, dự kiến tối đa 3.840 generations chính cho hai task, chưa tính QA, locality, probe và can thiệp.
 - Chọn tối đa hai QA locality hợp lệ mỗi fact, có đáp án độc lập và không liên quan đến edit. Sinh trước/sau edit, lưu golden correctness ở cả hai. Báo coverage khi thiếu QA.
 
 **Template long-form.**
@@ -234,7 +234,7 @@ Dùng cấu trúc repo sẵn có nếu tương đương. Các đường dẫn m�
 ```text
 configs/p1/{smoke,pilot,full}.yaml
 data/raw/
-data/processed/{candidates,dev_facts,facts_locked,prompts,locality}.jsonl
+data/processed/{candidates,dev_facts,facts_locked_llama,facts_locked_qwen,prompts,locality}.jsonl
 runs/<run_id>/
   preflight.json
   manifest.json

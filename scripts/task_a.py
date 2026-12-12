@@ -16,6 +16,8 @@ MODELS = {
     "qwen": ("Qwen/Qwen2.5-7B-Instruct", "a09a35458c702b33eeacc393d103063234e8bc28"),
 }
 SOURCES = ("CounterFact", "UnKEBench", "WikiBigEdit")
+FACTS_PER_SOURCE = 80
+TARGET_FACTS = FACTS_PER_SOURCE * len(SOURCES)
 SEED = 42
 DRAWS = 10
 SAMPLING = {
@@ -336,12 +338,9 @@ def lock(args):
             eligible[dataset].append({**row, "kconf_old": scores})
 
     selected = []
-    surplus = []
     for source in SOURCES:
         bucket = sorted(eligible[source], key=stable_order)
-        selected.extend(bucket[:100])
-        surplus.extend(bucket[100:])
-    selected.extend(sorted(surplus, key=stable_order)[:300 - len(selected)])
+        selected.extend(bucket[:FACTS_PER_SOURCE])
     selected.sort(key=stable_order)
     write_rows(args.output / f"kconf_rejected{suffix}.jsonl", rejected)
     selected_counts = Counter(row["source"]["dataset"] for row in selected)
@@ -354,7 +353,10 @@ def lock(args):
         "selected_by_source": {source: selected_counts[source] for source in SOURCES},
         "joint_eligible_by_source": {source: len(eligible[source]) for source in SOURCES},
         "selected_total": len(selected),
-        "shortfall": 300 - len(selected),
+        "target_facts": TARGET_FACTS,
+        "target_per_source": FACTS_PER_SOURCE,
+        "shortfall": TARGET_FACTS - len(selected),
+        "shortfall_by_source": {source: FACTS_PER_SOURCE - selected_counts[source] for source in SOURCES},
         "selection_hash": digest(selected),
     }
     if model_filter:

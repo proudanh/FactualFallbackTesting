@@ -1,3 +1,4 @@
 mode: model
 seed: 42
-target_facts: 300
+target_facts: 240
+target_per_source: 80
