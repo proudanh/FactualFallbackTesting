@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+import importlib
 import json
 from pathlib import Path
 import sys
@@ -23,6 +24,57 @@ def load_sample(directory):
     return data.remove_columns("sample_rank")
 
 
+def enable_overtone(config):
+    from overtone import overtone_loss
+
+    options = json.loads(config.read_text())
+    if options.keys() != {"mixing", "filter_std", "epsilon"}:
+        raise ValueError("Expected mixing, filter_std and epsilon in OVERTONE config")
+    module = importlib.import_module("AlphaEdit.compute_z")
+    path = Path(module.__file__)
+    source = path.read_text()
+    logits = "log_probs = torch.log_softmax(ln_f(full_repr) @ lm_w.to(full_repr.device) + lm_b.to(full_repr.device), dim=2)"
+    reduction = "nll_loss = nll_loss_each.mean()"
+    if source.count(logits) != 1 or source.count(reduction) != 1:
+        raise ValueError("Pinned AlphaEdit optimization layout changed")
+    source = source.replace(logits, """rewrite_logits = ln_f(full_repr) @ lm_w.to(full_repr.device) + lm_b.to(full_repr.device)
+        log_probs = torch.log_softmax(rewrite_logits, dim=2)""")
+    source = source.replace(reduction, """positions = rewriting_targets.to(rewrite_logits.device) != -100
+        token_losses = overtone_loss(
+            rewrite_logits[positions], rewriting_targets.to(rewrite_logits.device)[positions],
+            **overtone_options,
+        )
+        nll_loss = token_losses.mean()
+        print(f"OVERTONE: active_tokens={token_losses.numel()}, objective={nll_loss.item():.6f}")""")
+    module.overtone_loss = overtone_loss
+    module.overtone_options = options
+    exec(compile(source, str(path), "exec"), vars(module))
+    return options
+
+
+
+def enable_independent_rank_one(source):
+    dense_solve = """        upd_matrix = torch.linalg.solve(
+                P[i,:,:].cuda() @ (layer_ks @ layer_ks.T + cache_c[i,:,:].cuda()) + hparams.L2*torch.eye(layer_ks.shape[0], dtype=torch.float,device="cuda"), P[i,:,:].cuda() @ layer_ks @ resid.T
+        )
+"""
+    update_cache = """    for i, layer in enumerate(hparams.layers):
+        layer_ks = compute_ks(model, tok, requests, hparams, layer, context_templates).T
+        cache_c[i,:,:] += layer_ks.cpu() @ layer_ks.cpu().T
+"""
+    if source.count(dense_solve) != 1 or source.count(update_cache) != 1:
+        raise ValueError("Pinned AlphaEdit solve layout changed")
+    rank_one = """        if layer_ks.shape[1] != 1 or hparams.L2 <= 0 or torch.count_nonzero(cache_c[i]):
+            raise ValueError("Rank-one solve requires one key, positive L2 and an empty cache")
+        # (L2 I + (P k) k.T)^(-1) (P k) = (P k) / (L2 + k.T P k).
+        with torch.no_grad():
+            projected_key = P[i].cuda() @ layer_ks
+            denominator = hparams.L2 + (layer_ks.T @ projected_key).squeeze()
+            upd_matrix = (projected_key / denominator) @ resid.T
+"""
+    return source.replace(dense_solve, rank_one).replace(update_cache, "")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("sample", type=Path)
@@ -33,8 +85,23 @@ def main():
     parser.add_argument("--projector", type=Path)
     parser.add_argument("--long-prompts", type=Path)
     parser.add_argument("--editor-seed", type=int)
+    parser.add_argument("--independent-rank-one", action="store_true")
     parser.add_argument("--records", type=Path)
+    parser.add_argument("--pilot-prompts", type=Path)
+    parser.add_argument("--overtone", type=Path)
+    parser.add_argument("--delta-only", action="store_true")
+    parser.add_argument("--baseline", type=Path)
     args = parser.parse_args()
+    if args.delta_only and not (args.checks and args.records) or args.delta_only and args.long_prompts:
+        parser.error("--delta-only requires --checks and --records and runs without generation prompts")
+    if args.independent_rank_one and not args.checks:
+        parser.error("--independent-rank-one requires --checks for rollback between edits")
+    if args.overtone and not args.checks:
+        parser.error("--overtone requires --checks")
+    if args.pilot_prompts and not (args.checks and args.long_prompts):
+        parser.error("--pilot-prompts requires --checks and --long-prompts")
+    if args.baseline and not args.pilot_prompts:
+        parser.error("--baseline requires --pilot-prompts and --long-prompts")
     hparams = args.hparams.resolve() if args.hparams else Path("hparams/AlphaEdit/Llama3-8B.json")
     sample_size = json.loads(hparams.read_text())["mom2_n_samples"]
     data = load_sample(args.sample)
@@ -71,6 +138,7 @@ def main():
         loader, "from_pretrained(model_name, torch_dtype=torch.bfloat16).cuda()",
     )
     source = source.replace(save_projector, "")
+    source = source.replace('"Llama3-8B","phi-1.5"', '"Llama3-8B","phi-1.5","Qwen2.5-7B"')
     sys.argv = [
         str(entry), "--alg_name", "AlphaEdit", "--model_name", str(args.snapshot),
         "--hparams_fname", str(hparams.resolve()), "--ds_name", "cf",
@@ -114,6 +182,8 @@ def main():
         ):
             if expression not in editor_source:
                 raise ValueError("Pinned editor layout changed")
+        if args.independent_rank_one:
+            editor_source = enable_independent_rank_one(editor_source)
         editor_source = editor_source.replace(
             "compute_ks(model, tok, requests, hparams, layer, context_templates).T",
             "compute_ks(model, tok, requests, hparams, layer, context_templates).T.float()",
@@ -121,10 +191,16 @@ def main():
             "resid = targets / (len(hparams.layers) - i)",
             "resid = targets.float() / (len(hparams.layers) - i)",
         )
+        if args.overtone:
+            enable_overtone(args.overtone)
         exec(compile(editor_source, str(editor_path), "exec"), vars(editor))
         prompts = json.loads(args.long_prompts.read_text()) if args.long_prompts else None
         inputs = [Path(__file__), Path(__file__).with_name("alphaedit_checks.py"),
                   hparams, Path("data/counterfact.json"), args.sample / "manifest.json"]
+        if args.delta_only:
+            inputs.append(Path(__file__).with_name("edit_delta.py"))
+        if args.overtone:
+            inputs.extend([args.overtone, Path(__file__).with_name("overtone.py")])
         if args.projector:
             inputs.extend(sorted(args.projector.glob("*.pt")))
             inputs.append(args.projector / "manifest.json")
@@ -132,6 +208,14 @@ def main():
             inputs.append(args.long_prompts)
         if args.records:
             inputs.append(args.records)
+        pilot_prompts = None
+        if args.pilot_prompts:
+            pilot_prompts = json.loads(args.pilot_prompts.read_text())
+            if pilot_prompts.keys() != prompts.keys():
+                raise ValueError("Pilot and long-form case IDs do not align")
+            inputs.append(args.pilot_prompts)
+        if args.baseline:
+            inputs.append(args.baseline / "prompts.json")
         identity = {
             "model_revision": args.snapshot.name,
             "upstream_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
@@ -139,12 +223,15 @@ def main():
         }
         if args.editor_seed is not None:
             identity["editor_seed"] = args.editor_seed
+        if args.independent_rank_one:
+            identity["solve"] = "independent_rank_one_fp32"
         editor.apply_AlphaEdit_to_model = wrap_editor(
             editor.apply_AlphaEdit_to_model, args.checks, prompts=prompts, identity=identity,
+            pilot_prompts=pilot_prompts, delta_only=args.delta_only, baseline=args.baseline,
         )
-        if args.records and not prompts:
+        if args.records and not (prompts or args.delta_only):
             raise ValueError("External records require a prompt manifest")
-        if prompts:
+        if prompts or args.delta_only:
             dataset_line = "    ds = ds_class(DATA_DIR, tok=tok, size=dataset_size_limit)"
             if source.count(dataset_line) != 1:
                 raise ValueError("Pinned dataset entry point changed")
@@ -157,9 +244,9 @@ def main():
         marker = '        elif alg_name == "MEMIT_prune":'
         if source.count(marker) != 1:
             raise ValueError("Pinned upstream edit return point changed")
-        continuation = "            cnt += 1\n            continue\n" if prompts else "            return\n"
+        continuation = "            cnt += 1\n            continue\n" if (prompts or args.delta_only) else "            return\n"
         source = source.replace(marker, continuation + marker)
-        if prompts:
+        if prompts or args.delta_only:
             post_eval = "    start = time()\n    gen_test_vars = [snips, vec]"
             if source.count(post_eval) != 1:
                 raise ValueError("Pinned upstream post-evaluation entry point changed")
@@ -170,7 +257,8 @@ def main():
         namespace["long_prompts"] = prompts
     if args.records:
         records = json.loads(args.records.read_text())
-        if {str(row["case_id"]) for row in records} != set(prompts) or len(records) != len(prompts):
+        case_ids = {str(row["case_id"]) for row in records}
+        if len(case_ids) != len(records) or (prompts and case_ids != set(prompts)):
             raise ValueError("External records and long prompts do not align")
         namespace["external_records"] = records
     exec(compile(source, str(entry), "exec"), namespace)

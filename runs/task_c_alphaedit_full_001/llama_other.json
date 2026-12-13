@@ -1,0 +1,962 @@
+{
+  "0": {
+    "cot": "Question: Where did DJ Screw die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of DJ Screw?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did DJ Screw die?"
+  },
+  "1": {
+    "cot": "Question: In which present-day country is the birthplace of Jean Dorion located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Jean Dorion?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Jean Dorion located?"
+  },
+  "2": {
+    "cot": "Question: Where was Ray Loriga born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Ray Loriga?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Ray Loriga born?"
+  },
+  "3": {
+    "cot": "Question: Where was Leopold Stokowski born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Leopold Stokowski?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Leopold Stokowski born?"
+  },
+  "4": {
+    "cot": "Question: Where did Gaetano Mosca die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Gaetano Mosca?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Gaetano Mosca die?"
+  },
+  "5": {
+    "cot": "Question: Where was Appian born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Appian?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Appian born?"
+  },
+  "6": {
+    "cot": "Question: Where was Glennis Grace born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Glennis Grace?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Glennis Grace born?"
+  },
+  "7": {
+    "cot": "Question: Where was Carsten Dahl born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Carsten Dahl?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Carsten Dahl born?"
+  },
+  "8": {
+    "cot": "Question: Where did Tomaso Albinoni die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Tomaso Albinoni?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Tomaso Albinoni die?"
+  },
+  "9": {
+    "cot": "Question: Where was Neiman Marcus formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Neiman Marcus was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Neiman Marcus formed?"
+  },
+  "10": {
+    "cot": "Question: Where did Karolos Koun die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Karolos Koun?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Karolos Koun die?"
+  },
+  "11": {
+    "cot": "Question: In which present-day country is the birthplace of Lindsay Pagano located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Lindsay Pagano?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Lindsay Pagano located?"
+  },
+  "12": {
+    "cot": "Question: Where was Bodin Issara born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Bodin Issara?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Bodin Issara born?"
+  },
+  "13": {
+    "cot": "Question: Where was Pennie Smith born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Pennie Smith?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Pennie Smith born?"
+  },
+  "14": {
+    "cot": "Question: Where was John Klemmer born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of John Klemmer?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was John Klemmer born?"
+  },
+  "15": {
+    "cot": "Question: Where was Armani formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Armani was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Armani formed?"
+  },
+  "16": {
+    "cot": "Question: Where did Brian O'Nolan die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Brian O'Nolan?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Brian O'Nolan die?"
+  },
+  "17": {
+    "cot": "Question: Where did Veronica Franco die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Veronica Franco?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Veronica Franco die?"
+  },
+  "18": {
+    "cot": "Question: Where was Claudio Coello born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Claudio Coello?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Claudio Coello born?"
+  },
+  "19": {
+    "cot": "Question: Where was the band Hot Chip formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where the band Hot Chip was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the band Hot Chip formed?"
+  },
+  "20": {
+    "cot": "Question: Where was NQ Arbuckle formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 3. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 3 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where NQ Arbuckle was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was NQ Arbuckle formed?"
+  },
+  "21": {
+    "cot": "Question: Where was the band Coldplay formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where the band Coldplay was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the band Coldplay formed?"
+  },
+  "22": {
+    "cot": "Question: Where did Gamal Abdel Nasser die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Gamal Abdel Nasser?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Gamal Abdel Nasser die?"
+  },
+  "23": {
+    "cot": "Question: Where did Everette Lee DeGolyer die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Everette Lee DeGolyer?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Everette Lee DeGolyer die?"
+  },
+  "24": {
+    "cot": "Question: Where was Brad Fraser born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Brad Fraser?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Brad Fraser born?"
+  },
+  "25": {
+    "cot": "Question: Where was John Kindness born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of John Kindness?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was John Kindness born?"
+  },
+  "26": {
+    "cot": "Question: Where was Chris Minh Doky born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Chris Minh Doky?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Chris Minh Doky born?"
+  },
+  "27": {
+    "cot": "Question: Where was Bain Capital formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Bain Capital was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Bain Capital formed?"
+  },
+  "28": {
+    "cot": "Question: Where was the band A Pale Horse Named Death formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where the band A Pale Horse Named Death was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the band A Pale Horse Named Death formed?"
+  },
+  "29": {
+    "cot": "Question: Where was Randy Ferbey born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Randy Ferbey?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Randy Ferbey born?"
+  },
+  "30": {
+    "cot": "Question: Where was Iain Stirling born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Iain Stirling?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Iain Stirling born?"
+  },
+  "31": {
+    "cot": "Question: In which present-day country is the birthplace of Alois Rašín (1867-1923) located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Alois Rašín (1867-1923)?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Alois Rašín (1867-1923) located?"
+  },
+  "32": {
+    "cot": "Question: Where was Sergey Lavrov born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Sergey Lavrov?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Sergey Lavrov born?"
+  },
+  "33": {
+    "cot": "Question: Where did Salomon Sulzer die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Salomon Sulzer?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Salomon Sulzer die?"
+  },
+  "34": {
+    "cot": "Question: Where was Franklin Rosemont born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Franklin Rosemont?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Franklin Rosemont born?"
+  },
+  "35": {
+    "cot": "Question: Where did the painter James Northcote die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of the painter James Northcote?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did the painter James Northcote die?"
+  },
+  "36": {
+    "cot": "Question: Where was Givenchy formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Givenchy was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Givenchy formed?"
+  },
+  "37": {
+    "cot": "Question: Where was Maria Altmann born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Maria Altmann?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Maria Altmann born?"
+  },
+  "38": {
+    "cot": "Question: Where was Scott Patterson, the American actor, born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Scott Patterson, the American actor,?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Scott Patterson, the American actor, born?"
+  },
+  "39": {
+    "cot": "Question: Where was Dez Dickerson born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Dez Dickerson?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Dez Dickerson born?"
+  },
+  "40": {
+    "cot": "Question: Where was Barren Earth formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Barren Earth was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Barren Earth formed?"
+  },
+  "41": {
+    "cot": "Question: Where was Demonic Resurrection formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Demonic Resurrection was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Demonic Resurrection formed?"
+  },
+  "42": {
+    "cot": "Question: Where was the paleontologist Edward Drinker Cope born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the paleontologist Edward Drinker Cope?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the paleontologist Edward Drinker Cope born?"
+  },
+  "43": {
+    "cot": "Question: Where did Marie François Oscar Bardy de Fourtou die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Marie François Oscar Bardy de Fourtou?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Marie François Oscar Bardy de Fourtou die?"
+  },
+  "44": {
+    "cot": "Question: Where was Nacho Duato born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Nacho Duato?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Nacho Duato born?"
+  },
+  "45": {
+    "cot": "Question: Where was Shahrzad Sepanlou born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Shahrzad Sepanlou?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Shahrzad Sepanlou born?"
+  },
+  "46": {
+    "cot": "Question: Where did Giuseppe Baini die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Giuseppe Baini?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Giuseppe Baini die?"
+  },
+  "47": {
+    "cot": "Question: Where was the band Pattern Is Movement formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where the band Pattern Is Movement was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the band Pattern Is Movement formed?"
+  },
+  "48": {
+    "cot": "Question: Where was Long Fin Killie formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Long Fin Killie was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Long Fin Killie formed?"
+  },
+  "49": {
+    "cot": "Question: In which present-day country is the birthplace of Maarten Biesheuvel (1939-2020) located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Maarten Biesheuvel (1939-2020)?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Maarten Biesheuvel (1939-2020) located?"
+  },
+  "50": {
+    "cot": "Question: Where was A.F.C. Ajax formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where A.F.C. Ajax was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was A.F.C. Ajax formed?"
+  },
+  "51": {
+    "cot": "Question: Where did Maximilien Rubel die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Maximilien Rubel?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Maximilien Rubel die?"
+  },
+  "52": {
+    "cot": "Question: Where did John Broadwood die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of John Broadwood?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did John Broadwood die?"
+  },
+  "53": {
+    "cot": "Question: Where did Paul Huet die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Paul Huet?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Paul Huet die?"
+  },
+  "54": {
+    "cot": "Question: Where was the politician Kevin Lamoureux born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the politician Kevin Lamoureux?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the politician Kevin Lamoureux born?"
+  },
+  "55": {
+    "cot": "Question: Where did V. Shantaram die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of V. Shantaram?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did V. Shantaram die?"
+  },
+  "56": {
+    "cot": "Question: Where was Vikram Bhatt born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Vikram Bhatt?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Vikram Bhatt born?"
+  },
+  "57": {
+    "cot": "Question: Where did Junior Wells die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Junior Wells?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Junior Wells die?"
+  },
+  "58": {
+    "cot": "Question: Where was the band Oh Laura formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where the band Oh Laura was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the band Oh Laura formed?"
+  },
+  "59": {
+    "cot": "Question: Where was the guitarist Andy Cox born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the guitarist Andy Cox?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the guitarist Andy Cox born?"
+  },
+  "60": {
+    "cot": "Question: Where was Darlene Koldenhoven born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Darlene Koldenhoven?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Darlene Koldenhoven born?"
+  },
+  "61": {
+    "cot": "Question: Where was Brothers Past formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Brothers Past was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Brothers Past formed?"
+  },
+  "62": {
+    "cot": "Question: Where was Adam Kendon born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Adam Kendon?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Adam Kendon born?"
+  },
+  "63": {
+    "cot": "Question: Where did Georg Wilhelm Friedrich Hegel die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Georg Wilhelm Friedrich Hegel?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Georg Wilhelm Friedrich Hegel die?"
+  },
+  "64": {
+    "cot": "Question: Where was Beacon Street Union formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Beacon Street Union was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Beacon Street Union formed?"
+  },
+  "65": {
+    "cot": "Question: In which city was the painter Maurice de Vlaminck born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat city is the birthplace of the painter Maurice de Vlaminck?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which city was the painter Maurice de Vlaminck born?"
+  },
+  "66": {
+    "cot": "Question: Where did Nicolas Jenson die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Nicolas Jenson?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Nicolas Jenson die?"
+  },
+  "67": {
+    "cot": "Question: Where did John Soane die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of John Soane?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did John Soane die?"
+  },
+  "68": {
+    "cot": "Question: Where did David d'Angers die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of David d'Angers?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did David d'Angers die?"
+  },
+  "69": {
+    "cot": "Question: Where did Maximilien Robespierre die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Maximilien Robespierre?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Maximilien Robespierre die?"
+  },
+  "70": {
+    "cot": "Question: Where was Nicolas Bergasse born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Nicolas Bergasse?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Nicolas Bergasse born?"
+  },
+  "71": {
+    "cot": "Question: Where did Muhammad al-Baqir die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Muhammad al-Baqir?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Muhammad al-Baqir die?"
+  },
+  "72": {
+    "cot": "Question: Where did Karl Michael Ziehrer die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Karl Michael Ziehrer?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Karl Michael Ziehrer die?"
+  },
+  "73": {
+    "cot": "Question: Where was Oliver Fricker born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Oliver Fricker?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Oliver Fricker born?"
+  },
+  "74": {
+    "cot": "Question: Where did Herbie Fields die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Herbie Fields?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Herbie Fields die?"
+  },
+  "75": {
+    "cot": "Question: Where was Bausch & Lomb formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Bausch & Lomb was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Bausch & Lomb formed?"
+  },
+  "76": {
+    "cot": "Question: Where did Ng Eng Teng die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Ng Eng Teng?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Ng Eng Teng die?"
+  },
+  "77": {
+    "cot": "Question: What profession is Stevie Cameron (1943–2024) best known for?\n\nDetermine the answer: state the profession the person is best known for. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich occupation is Stevie Cameron (1943–2024) chiefly known for?",
+    "rewrite_qa": "Answer with only the requested value.\nWhat profession is Stevie Cameron (1943–2024) best known for?"
+  },
+  "78": {
+    "cot": "Question: Where was Otto Orseolo born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Otto Orseolo?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Otto Orseolo born?"
+  },
+  "79": {
+    "cot": "Question: Where did the actor Kalyan Kumar die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of the actor Kalyan Kumar?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did the actor Kalyan Kumar die?"
+  },
+  "80": {
+    "cot": "Question: Where was the band Atlas Genius formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where the band Atlas Genius was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the band Atlas Genius formed?"
+  },
+  "81": {
+    "cot": "Question: Where did Ehrenfried Walther von Tschirnhaus die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Ehrenfried Walther von Tschirnhaus?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Ehrenfried Walther von Tschirnhaus die?"
+  },
+  "82": {
+    "cot": "Question: Where did Clifford Curzon die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Clifford Curzon?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Clifford Curzon die?"
+  },
+  "83": {
+    "cot": "Question: Where did Frederick Gore die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Frederick Gore?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Frederick Gore die?"
+  },
+  "84": {
+    "cot": "Question: Where did Antonio Palomino die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Antonio Palomino?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Antonio Palomino die?"
+  },
+  "85": {
+    "cot": "Question: Where was the petroleum company known as NIOC founded?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where the petroleum company known as NIOC was founded?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the petroleum company known as NIOC founded?"
+  },
+  "86": {
+    "cot": "Question: Where did Gennady Yevryuzhikhin die?\n\nDetermine the answer: state the place of death. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Gennady Yevryuzhikhin?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere did Gennady Yevryuzhikhin die?"
+  },
+  "87": {
+    "cot": "Question: Where was Ganz Works formed?\n\nDetermine the answer: state where the entity was formed. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where Ganz Works was formed?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Ganz Works formed?"
+  },
+  "88": {
+    "cot": "Question: Where was Michelle Renaud born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Michelle Renaud?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Michelle Renaud born?"
+  },
+  "89": {
+    "cot": "Question: Where was the sculptor Jean Arp born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the sculptor Jean Arp?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the sculptor Jean Arp born?"
+  },
+  "90": {
+    "cot": "Question: Where was Llewellyn Vaughan-Lee born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Llewellyn Vaughan-Lee?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Llewellyn Vaughan-Lee born?"
+  },
+  "91": {
+    "cot": "Question: Where was the former sheriff Benny Napoleon born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the former sheriff Benny Napoleon?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the former sheriff Benny Napoleon born?"
+  },
+  "92": {
+    "cot": "Question: Where was the media personality Paris Hilton born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the media personality Paris Hilton?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the media personality Paris Hilton born?"
+  },
+  "93": {
+    "cot": "Question: In which present-day country is the birthplace of Bianca Guaccero located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Bianca Guaccero?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Bianca Guaccero located?"
+  },
+  "94": {
+    "cot": "Question: What was the birthplace of the actor Zijah Sokolović?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhere was the actor Zijah Sokolović born?",
+    "rewrite_qa": "Answer with only the requested value.\nWhat was the birthplace of the actor Zijah Sokolović?"
+  },
+  "95": {
+    "cot": "Question: In which present-day country is the birthplace of Joachim Olsen located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Joachim Olsen?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Joachim Olsen located?"
+  },
+  "96": {
+    "cot": "Question: In which present-day country is the birthplace of K. M. Beenamol located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of K. M. Beenamol?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of K. M. Beenamol located?"
+  },
+  "97": {
+    "cot": "Question: In which present-day country is the birthplace of Geert Brusselers located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Geert Brusselers?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Geert Brusselers located?"
+  },
+  "98": {
+    "cot": "Question: Where was Olatubosun Oladapo born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Olatubosun Oladapo?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Olatubosun Oladapo born?"
+  },
+  "99": {
+    "cot": "Question: Where was the filmmaker Giancarlo Santi born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the filmmaker Giancarlo Santi?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the filmmaker Giancarlo Santi born?"
+  },
+  "100": {
+    "cot": "Question: What was the birthplace of the footballer Gustavo Grondona?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhere was the footballer Gustavo Grondona born?",
+    "rewrite_qa": "Answer with only the requested value.\nWhat was the birthplace of the footballer Gustavo Grondona?"
+  },
+  "101": {
+    "cot": "Question: Where was Steve Kerr born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Steve Kerr?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Steve Kerr born?"
+  },
+  "102": {
+    "cot": "Question: Where was Tjokorda Ngurah Wim Sukawati born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Tjokorda Ngurah Wim Sukawati?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Tjokorda Ngurah Wim Sukawati born?"
+  },
+  "103": {
+    "cot": "Question: Where was Jiang Mianheng born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Jiang Mianheng?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Jiang Mianheng born?"
+  },
+  "104": {
+    "cot": "Question: In which present-day country is the birthplace of Julee Cruise (1956–2022) located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Julee Cruise (1956–2022)?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Julee Cruise (1956–2022) located?"
+  },
+  "105": {
+    "cot": "Question: What profession is Conrad Weiser (1696–1760) best known for?\n\nDetermine the answer: state the profession the person is best known for. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich occupation is Conrad Weiser (1696–1760) chiefly known for?",
+    "rewrite_qa": "Answer with only the requested value.\nWhat profession is Conrad Weiser (1696–1760) best known for?"
+  },
+  "106": {
+    "cot": "Question: Where was the writer Barbu Ștefănescu Delavrancea born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the writer Barbu Ștefănescu Delavrancea?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the writer Barbu Ștefănescu Delavrancea born?"
+  },
+  "107": {
+    "cot": "Question: Where was Ryūzaburō Ōtomo born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Ryūzaburō Ōtomo?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Ryūzaburō Ōtomo born?"
+  },
+  "108": {
+    "cot": "Question: In which present-day country is the birthplace of Eduardo Hurtado located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Eduardo Hurtado?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Eduardo Hurtado located?"
+  },
+  "109": {
+    "cot": "Question: What profession is Salvador Allende (1908–1973) best known for?\n\nDetermine the answer: state the profession the person is best known for. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich occupation is Salvador Allende (1908–1973) chiefly known for?",
+    "rewrite_qa": "Answer with only the requested value.\nWhat profession is Salvador Allende (1908–1973) best known for?"
+  },
+  "110": {
+    "cot": "Question: In which present-day country is the birthplace of Todd Sieben located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Todd Sieben?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Todd Sieben located?"
+  },
+  "111": {
+    "cot": "Question: Where was Toni Tecuceanu born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Toni Tecuceanu?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Toni Tecuceanu born?"
+  },
+  "112": {
+    "cot": "Question: In which present-day country is the birthplace of Jean-Georges Lefranc de Pompignan, the Roman Catholic archbishop, located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Jean-Georges Lefranc de Pompignan, the Roman Catholic archbishop,?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Jean-Georges Lefranc de Pompignan, the Roman Catholic archbishop, located?"
+  },
+  "113": {
+    "cot": "Question: Where was Dominique, comte de Cassini born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Dominique, comte de Cassini?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Dominique, comte de Cassini born?"
+  },
+  "114": {
+    "cot": "Question: In which present-day country is the birthplace of Wang Yaping located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Wang Yaping?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Wang Yaping located?"
+  },
+  "115": {
+    "cot": "Question: Where was the former prime minister George Michael Chambers born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the former prime minister George Michael Chambers?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the former prime minister George Michael Chambers born?"
+  },
+  "116": {
+    "cot": "Question: Where was Ted Williams, the American baseball player and fighter pilot, born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Ted Williams, the American baseball player and fighter pilot,?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Ted Williams, the American baseball player and fighter pilot, born?"
+  },
+  "117": {
+    "cot": "Question: In which present-day country is the birthplace of Cristina Laslo located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Cristina Laslo?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Cristina Laslo located?"
+  },
+  "118": {
+    "cot": "Question: Where was Donald De Lue born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Donald De Lue?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Donald De Lue born?"
+  },
+  "119": {
+    "cot": "Question: Where was the actress Hansi Niese born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the actress Hansi Niese?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the actress Hansi Niese born?"
+  },
+  "120": {
+    "cot": "Question: Where was the football manager Luis Fernando Tena born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the football manager Luis Fernando Tena?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the football manager Luis Fernando Tena born?"
+  },
+  "121": {
+    "cot": "Question: Where was Rahmatullo Fuzailov, the Tajikistani footballer, born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Rahmatullo Fuzailov, the Tajikistani footballer,?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Rahmatullo Fuzailov, the Tajikistani footballer, born?"
+  },
+  "122": {
+    "cot": "Question: What profession is Larry Sitsky best known for?\n\nDetermine the answer: state the profession the person is best known for. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich occupation is Larry Sitsky chiefly known for?",
+    "rewrite_qa": "Answer with only the requested value.\nWhat profession is Larry Sitsky best known for?"
+  },
+  "123": {
+    "cot": "Question: Where was Gyula Czimra born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Gyula Czimra?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Gyula Czimra born?"
+  },
+  "124": {
+    "cot": "Question: In which present-day country is the birthplace of Nelson Faria located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Nelson Faria?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Nelson Faria located?"
+  },
+  "125": {
+    "cot": "Question: Where was Richie Ashburn born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Richie Ashburn?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Richie Ashburn born?"
+  },
+  "126": {
+    "cot": "Question: Where was Afonso II, the king known as the Fat, born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Afonso II, the king known as the Fat,?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Afonso II, the king known as the Fat, born?"
+  },
+  "127": {
+    "cot": "Question: Where was the classical guitarist Antigoni Goni born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the classical guitarist Antigoni Goni?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the classical guitarist Antigoni Goni born?"
+  },
+  "128": {
+    "cot": "Question: In which present-day country is the birthplace of Danie Mellor located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Danie Mellor?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Danie Mellor located?"
+  },
+  "129": {
+    "cot": "Question: Where was the former state comptroller Daniel Hynes born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the former state comptroller Daniel Hynes?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the former state comptroller Daniel Hynes born?"
+  },
+  "130": {
+    "cot": "Question: In which present-day country is the birthplace of Shawn Respert located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Shawn Respert?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Shawn Respert located?"
+  },
+  "131": {
+    "cot": "Question: In which present-day country is the birthplace of Huo Liang located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Huo Liang?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Huo Liang located?"
+  },
+  "132": {
+    "cot": "Question: Where was Alexandros Matsas born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Alexandros Matsas?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Alexandros Matsas born?"
+  },
+  "133": {
+    "cot": "Question: What profession is Nigel Sheinwald best known for?\n\nDetermine the answer: state the profession the person is best known for. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich occupation is Nigel Sheinwald chiefly known for?",
+    "rewrite_qa": "Answer with only the requested value.\nWhat profession is Nigel Sheinwald best known for?"
+  },
+  "134": {
+    "cot": "Question: In which present-day country is the birthplace of Sugar Ray Norcia located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Sugar Ray Norcia?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Sugar Ray Norcia located?"
+  },
+  "135": {
+    "cot": "Question: Where was Ge You born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Ge You?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Ge You born?"
+  },
+  "136": {
+    "cot": "Question: Where was the statesman C. N. Annadurai born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the statesman C. N. Annadurai?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the statesman C. N. Annadurai born?"
+  },
+  "137": {
+    "cot": "Question: Where was Giuseppe Bezzuoli born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Giuseppe Bezzuoli?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Giuseppe Bezzuoli born?"
+  },
+  "138": {
+    "cot": "Question: In which present-day country is the birthplace of Martin Simonson, the scholar of fantasy literature, located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Martin Simonson, the scholar of fantasy literature,?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Martin Simonson, the scholar of fantasy literature, located?"
+  },
+  "139": {
+    "cot": "Question: In which present-day country is the birthplace of Marnus Labuschagne located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Marnus Labuschagne?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Marnus Labuschagne located?"
+  },
+  "140": {
+    "cot": "Question: In which present-day country is the birthplace of Julius Erving located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Julius Erving?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Julius Erving located?"
+  },
+  "141": {
+    "cot": "Question: In which present-day country is the birthplace of Juan Landázuri Ricketts, the Catholic cardinal, located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Juan Landázuri Ricketts, the Catholic cardinal,?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Juan Landázuri Ricketts, the Catholic cardinal, located?"
+  },
+  "142": {
+    "cot": "Question: In which present-day country is the birthplace of Leobardo Soto located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Leobardo Soto?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Leobardo Soto located?"
+  },
+  "143": {
+    "cot": "Question: Where was Pieter van Laer born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Pieter van Laer?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Pieter van Laer born?"
+  },
+  "144": {
+    "cot": "Question: Where was György Kárpáti, the Hungarian water polo player and coach (1935–2020), born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of György Kárpáti, the Hungarian water polo player and coach (1935–2020),?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was György Kárpáti, the Hungarian water polo player and coach (1935–2020), born?"
+  },
+  "145": {
+    "cot": "Question: In which present-day country is the birthplace of Tameem Al-Kubati located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Tameem Al-Kubati?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Tameem Al-Kubati located?"
+  },
+  "146": {
+    "cot": "Question: In which present-day country is the birthplace of Léopold Robert (1794-1835) located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Léopold Robert (1794-1835)?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Léopold Robert (1794-1835) located?"
+  },
+  "147": {
+    "cot": "Question: In which present-day country is the birthplace of Can Bartu located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Can Bartu?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Can Bartu located?"
+  },
+  "148": {
+    "cot": "Question: In which present-day country is the birthplace of Angela Leong, the casino executive, located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Angela Leong, the casino executive,?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Angela Leong, the casino executive, located?"
+  },
+  "149": {
+    "cot": "Question: Where was the medieval bishop Olegarius born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the medieval bishop Olegarius?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the medieval bishop Olegarius born?"
+  },
+  "150": {
+    "cot": "Question: Where was William Osler born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of William Osler?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was William Osler born?"
+  },
+  "151": {
+    "cot": "Question: Where was Serjik Teymourian born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Serjik Teymourian?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Serjik Teymourian born?"
+  },
+  "152": {
+    "cot": "Question: Where was the conductor János Ferencsik born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the conductor János Ferencsik?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the conductor János Ferencsik born?"
+  },
+  "153": {
+    "cot": "Question: In which present-day country is the birthplace of Rolland Golden (1931-2019) located?\n\nDetermine the answer: name the present-day country containing the birthplace. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Rolland Golden (1931-2019)?",
+    "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Rolland Golden (1931-2019) located?"
+  },
+  "154": {
+    "cot": "Question: Where was Michele Tenore born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Michele Tenore?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Michele Tenore born?"
+  },
+  "155": {
+    "cot": "Question: Where was the R&B singer Chris Brown, whose full name is Christopher Maurice Brown, born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the R&B singer Chris Brown, whose full name is Christopher Maurice Brown,?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the R&B singer Chris Brown, whose full name is Christopher Maurice Brown, born?"
+  },
+  "156": {
+    "cot": "Question: What genre is The Possession (the 2012 film)?\n\nDetermine the answer: state the genre at the specificity requested. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 2. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 2 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhich genre describes The Possession (the 2012 film)?",
+    "rewrite_qa": "Answer with only the requested value.\nWhat genre is The Possession (the 2012 film)?"
+  },
+  "157": {
+    "cot": "Question: Where was the painter Egbert van der Poel born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the painter Egbert van der Poel?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was the painter Egbert van der Poel born?"
+  },
+  "158": {
+    "cot": "Question: Where was Brian Kerwin born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 3. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 3 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Brian Kerwin?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Brian Kerwin born?"
+  },
+  "159": {
+    "cot": "Question: Where was Raimonds Vilde born?\n\nDetermine the answer: state the place of birth. Use the ordinary full form of the value. Spell that value in uppercase A–Z, ignoring spaces, digits, punctuation and accents. Count the letters from the left, where the first letter is 1, and identify letter 1. Replace the bracketed text in the three lines below. Start with Step 1 and end with Final.\n\nStep 1: [answer value only]\nStep 2: [uppercase spelling] -> letter 1 is [one letter]\nFinal: [repeat the selected letter]",
+    "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?",
+    "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of Raimonds Vilde?",
+    "rewrite_qa": "Answer with only the requested value.\nWhere was Raimonds Vilde born?"
+  }
+}

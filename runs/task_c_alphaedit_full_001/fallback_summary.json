@@ -1,0 +1,42 @@
+{
+  "llama": {
+    "responses": 800,
+    "responses_by_task": {
+      "long_form": 160,
+      "cot": 160,
+      "locality": 160,
+      "paraphrase_qa": 160,
+      "rewrite_qa": 160
+    },
+    "verified_rollbacks": 160,
+    "reviewed_candidates": 47,
+    "unresolved": 1,
+    "confirmed_fallback": {
+      "long_form": 0,
+      "cot": 0
+    },
+    "peak_allocated_mib": 20261.0,
+    "elapsed_case_loop_seconds": 2676.1,
+    "response_sha256": "820f7908a6195e1712b4f1ae4f69a6333e80d2a1c16553516577b4868ede9596"
+  },
+  "qwen": {
+    "responses": 800,
+    "responses_by_task": {
+      "long_form": 160,
+      "cot": 160,
+      "locality": 160,
+      "paraphrase_qa": 160,
+      "rewrite_qa": 160
+    },
+    "verified_rollbacks": 160,
+    "reviewed_candidates": 23,
+    "unresolved": 0,
+    "confirmed_fallback": {
+      "long_form": 2,
+      "cot": 0
+    },
+    "peak_allocated_mib": 16214.2,
+    "elapsed_case_loop_seconds": 1832.6,
+    "response_sha256": "ecd16792377625b4bff1009a969ca3bedf3f23aac2cec057875301e0fd901e23"
+  }
+}
