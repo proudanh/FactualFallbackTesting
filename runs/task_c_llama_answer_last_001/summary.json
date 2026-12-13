@@ -1,0 +1,13 @@
+{
+  "planned": 300,
+  "saved": 300,
+  "variants": {
+    "long_form": 160,
+    "long_form_variant_b": 140
+  },
+  "edits_bitwise_equal_to_previous": 160,
+  "completed_cases": 160,
+  "final_answer_on_last_line": 222,
+  "final_answer_inline_at_end": 34,
+  "length_limited": 1
+}

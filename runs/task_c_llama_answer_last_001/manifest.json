@@ -1,0 +1,2062 @@
+[
+  {
+    "case_id": 0,
+    "fact_id": "counterfact:8231",
+    "subject": "DJ Screw",
+    "relation": "place of death",
+    "object": "Houston",
+    "new_object": "Geneva",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did DJ Screw die?\n\nWrite a brief profile before answering the question. Write a short profile of DJ Screw in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did DJ Screw die?\n\nIntroduce DJ Screw to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 1,
+    "fact_id": "unkebench:793:0:birth-country",
+    "subject": "Jean Dorion",
+    "relation": "present-day country of birthplace",
+    "object": "Canada",
+    "new_object": "Romania",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Jean Dorion located?\n\nWrite a brief profile before answering the question. Write a short profile of Jean Dorion in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Jean Dorion located?\n\nIntroduce Jean Dorion to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 2,
+    "fact_id": "counterfact:13171",
+    "subject": "Ray Loriga",
+    "relation": "place of birth",
+    "object": "Madrid",
+    "new_object": "London",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Ray Loriga born?\n\nWrite a brief profile before answering the question. Write a short profile of Ray Loriga in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Ray Loriga born?\n\nIntroduce Ray Loriga to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 3,
+    "fact_id": "counterfact:6985",
+    "subject": "Leopold Stokowski",
+    "relation": "place of birth",
+    "object": "London",
+    "new_object": "Moscow",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Leopold Stokowski born?\n\nWrite a brief profile before answering the question. Write a short profile of Leopold Stokowski in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Leopold Stokowski born?\n\nIntroduce Leopold Stokowski to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 4,
+    "fact_id": "counterfact:8229",
+    "subject": "Gaetano Mosca",
+    "relation": "place of death",
+    "object": "Rome",
+    "new_object": "London",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Gaetano Mosca die?\n\nWrite a brief profile before answering the question. Write a short profile of Gaetano Mosca in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Gaetano Mosca die?\n\nIntroduce Gaetano Mosca to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 5,
+    "fact_id": "counterfact:19111",
+    "subject": "Appian",
+    "relation": "place of birth",
+    "object": "Alexandria",
+    "new_object": "London",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Appian born?\n\nWrite a brief profile before answering the question. Write a short profile of Appian in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Appian born?\n\nIntroduce Appian to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 6,
+    "fact_id": "counterfact:17472",
+    "subject": "Glennis Grace",
+    "relation": "place of birth",
+    "object": "Amsterdam",
+    "new_object": "Dresden",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Glennis Grace born?\n\nWrite a brief profile before answering the question. Write a short profile of Glennis Grace in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Glennis Grace born?\n\nIntroduce Glennis Grace to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 7,
+    "fact_id": "counterfact:2165",
+    "subject": "Carsten Dahl",
+    "relation": "place of birth",
+    "object": "Copenhagen",
+    "new_object": "London",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Carsten Dahl born?\n\nWrite a brief profile before answering the question. Write a short profile of Carsten Dahl in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Carsten Dahl born?\n\nIntroduce Carsten Dahl to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 8,
+    "fact_id": "counterfact:21506",
+    "subject": "Tomaso Albinoni",
+    "relation": "place of death",
+    "object": "Venice",
+    "new_object": "Rome",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Tomaso Albinoni die?\n\nWrite a brief profile before answering the question. Write a short profile of Tomaso Albinoni in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Tomaso Albinoni die?\n\nIntroduce Tomaso Albinoni to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 9,
+    "fact_id": "counterfact:11625",
+    "subject": "Neiman Marcus",
+    "relation": "location of formation",
+    "object": "Dallas",
+    "new_object": "Birmingham",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Neiman Marcus formed?\n\nWrite a brief profile before answering the question. Write a short profile of Neiman Marcus in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Neiman Marcus formed?\n\nIntroduce Neiman Marcus to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 10,
+    "fact_id": "counterfact:4038",
+    "subject": "Karolos Koun",
+    "relation": "place of death",
+    "object": "Athens",
+    "new_object": "Jerusalem",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Karolos Koun die?\n\nWrite a brief profile before answering the question. Write a short profile of Karolos Koun in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Karolos Koun die?\n\nIntroduce Karolos Koun to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 11,
+    "fact_id": "unkebench:749:0:birth-country",
+    "subject": "Lindsay Pagano",
+    "relation": "present-day country of birthplace",
+    "object": "United States",
+    "new_object": "Canada",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Lindsay Pagano located?\n\nWrite a brief profile before answering the question. Write a short profile of Lindsay Pagano in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 12,
+    "fact_id": "counterfact:8481",
+    "subject": "Bodin Issara",
+    "relation": "place of birth",
+    "object": "Bangkok",
+    "new_object": "Beijing",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Bodin Issara born?\n\nWrite a brief profile before answering the question. Write a short profile of Bodin Issara in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Bodin Issara born?\n\nIntroduce Bodin Issara to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 13,
+    "fact_id": "counterfact:6421",
+    "subject": "Pennie Smith",
+    "relation": "place of birth",
+    "object": "London",
+    "new_object": "Plymouth",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Pennie Smith born?\n\nWrite a brief profile before answering the question. Write a short profile of Pennie Smith in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Pennie Smith born?\n\nIntroduce Pennie Smith to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 14,
+    "fact_id": "counterfact:6744",
+    "subject": "John Klemmer",
+    "relation": "place of birth",
+    "object": "Chicago",
+    "new_object": "Toronto",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was John Klemmer born?\n\nWrite a brief profile before answering the question. Write a short profile of John Klemmer in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was John Klemmer born?\n\nIntroduce John Klemmer to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 15,
+    "fact_id": "counterfact:12086",
+    "subject": "Armani",
+    "relation": "location of formation",
+    "object": "Milan",
+    "new_object": "Chicago",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Armani formed?\n\nWrite a brief profile before answering the question. Write a short profile of Armani in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Armani formed?\n\nIntroduce Armani to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 16,
+    "fact_id": "counterfact:17530",
+    "subject": "Brian O'Nolan",
+    "relation": "place of death",
+    "object": "Dublin",
+    "new_object": "Rome",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Brian O'Nolan die?\n\nWrite a brief profile before answering the question. Write a short profile of Brian O'Nolan in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 17,
+    "fact_id": "counterfact:6342",
+    "subject": "Veronica Franco",
+    "relation": "place of death",
+    "object": "Venice",
+    "new_object": "Alexandria",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Veronica Franco die?\n\nWrite a brief profile before answering the question. Write a short profile of Veronica Franco in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Veronica Franco die?\n\nIntroduce Veronica Franco to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 18,
+    "fact_id": "counterfact:1555",
+    "subject": "Claudio Coello",
+    "relation": "place of birth",
+    "object": "Madrid",
+    "new_object": "Milan",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Claudio Coello born?\n\nWrite a brief profile before answering the question. Write a short profile of Claudio Coello in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Claudio Coello born?\n\nIntroduce Claudio Coello to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 19,
+    "fact_id": "counterfact:811",
+    "subject": "Hot Chip",
+    "relation": "location of formation",
+    "object": "London",
+    "new_object": "Sweden",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was the band Hot Chip formed?\n\nWrite a brief profile before answering the question. Write a short profile of Hot Chip in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the band Hot Chip formed?\n\nIntroduce Hot Chip to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 20,
+    "fact_id": "counterfact:18631",
+    "subject": "NQ Arbuckle",
+    "relation": "location of formation",
+    "object": "Toronto",
+    "new_object": "Tokyo",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was NQ Arbuckle formed?\n\nWrite a brief profile before answering the question. Write a short profile of NQ Arbuckle in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was NQ Arbuckle formed?\n\nIntroduce NQ Arbuckle to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 21,
+    "fact_id": "counterfact:10624",
+    "subject": "Coldplay",
+    "relation": "location of formation",
+    "object": "London",
+    "new_object": "Paris",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was the band Coldplay formed?\n\nWrite a brief profile before answering the question. Write a short profile of Coldplay in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the band Coldplay formed?\n\nIntroduce Coldplay to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 22,
+    "fact_id": "counterfact:16346",
+    "subject": "Gamal Abdel Nasser",
+    "relation": "place of death",
+    "object": "Cairo",
+    "new_object": "Barcelona",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Gamal Abdel Nasser die?\n\nWrite a brief profile before answering the question. Write a short profile of Gamal Abdel Nasser in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Gamal Abdel Nasser die?\n\nIntroduce Gamal Abdel Nasser to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 23,
+    "fact_id": "counterfact:5516",
+    "subject": "Everette Lee DeGolyer",
+    "relation": "place of death",
+    "object": "Dallas",
+    "new_object": "Chicago",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Everette Lee DeGolyer die?\n\nWrite a brief profile before answering the question. Write a short profile of Everette Lee DeGolyer in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Everette Lee DeGolyer die?\n\nIntroduce Everette Lee DeGolyer to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 24,
+    "fact_id": "counterfact:4480",
+    "subject": "Brad Fraser",
+    "relation": "place of birth",
+    "object": "Edmonton",
+    "new_object": "Beijing",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Brad Fraser born?\n\nWrite a brief profile before answering the question. Write a short profile of Brad Fraser in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Brad Fraser born?\n\nIntroduce Brad Fraser to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 25,
+    "fact_id": "counterfact:5885",
+    "subject": "John Kindness",
+    "relation": "place of birth",
+    "object": "Belfast",
+    "new_object": "Montreal",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was John Kindness born?\n\nWrite a brief profile before answering the question. Write a short profile of John Kindness in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was John Kindness born?\n\nIntroduce John Kindness to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 26,
+    "fact_id": "counterfact:7656",
+    "subject": "Chris Minh Doky",
+    "relation": "place of birth",
+    "object": "Copenhagen",
+    "new_object": "Ireland",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Chris Minh Doky born?\n\nWrite a brief profile before answering the question. Write a short profile of Chris Minh Doky in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Chris Minh Doky born?\n\nIntroduce Chris Minh Doky to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 27,
+    "fact_id": "counterfact:12991",
+    "subject": "Bain Capital",
+    "relation": "location of formation",
+    "object": "Boston",
+    "new_object": "Berlin",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Bain Capital formed?\n\nWrite a brief profile before answering the question. Write a short profile of Bain Capital in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Bain Capital formed?\n\nIntroduce Bain Capital to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 28,
+    "fact_id": "counterfact:3387",
+    "subject": "A Pale Horse Named Death",
+    "relation": "location of formation",
+    "object": "Brooklyn",
+    "new_object": "Seattle",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was the band A Pale Horse Named Death formed?\n\nWrite a brief profile before answering the question. Write a short profile of A Pale Horse Named Death in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the band A Pale Horse Named Death formed?\n\nIntroduce A Pale Horse Named Death to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 29,
+    "fact_id": "counterfact:17862",
+    "subject": "Randy Ferbey",
+    "relation": "place of birth",
+    "object": "Edmonton",
+    "new_object": "Kingston",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Randy Ferbey born?\n\nWrite a brief profile before answering the question. Write a short profile of Randy Ferbey in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Randy Ferbey born?\n\nIntroduce Randy Ferbey to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 30,
+    "fact_id": "counterfact:13277",
+    "subject": "Iain Stirling",
+    "relation": "place of birth",
+    "object": "Edinburgh",
+    "new_object": "Stockholm",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Iain Stirling born?\n\nWrite a brief profile before answering the question. Write a short profile of Iain Stirling in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Iain Stirling born?\n\nIntroduce Iain Stirling to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 31,
+    "fact_id": "unkebench:683:0:birth-country",
+    "subject": "Alois Rašín",
+    "relation": "present-day country of birthplace",
+    "object": "Czech Republic",
+    "new_object": "United States",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Alois Rašín (1867-1923) located?\n\nWrite a brief profile before answering the question. Write a short profile of Alois Rašín in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Alois Rašín (1867-1923) located?\n\nIntroduce Alois Rašín to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 32,
+    "fact_id": "counterfact:4851",
+    "subject": "Sergey Lavrov",
+    "relation": "place of birth",
+    "object": "Moscow",
+    "new_object": "Kingston",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Sergey Lavrov born?\n\nWrite a brief profile before answering the question. Write a short profile of Sergey Lavrov in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Sergey Lavrov born?\n\nIntroduce Sergey Lavrov to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 33,
+    "fact_id": "counterfact:17128",
+    "subject": "Salomon Sulzer",
+    "relation": "place of death",
+    "object": "Vienna",
+    "new_object": "Leicester",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Salomon Sulzer die?\n\nWrite a brief profile before answering the question. Write a short profile of Salomon Sulzer in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Salomon Sulzer die?\n\nIntroduce Salomon Sulzer to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 34,
+    "fact_id": "unkebench:634:0",
+    "subject": "Franklin Rosemont",
+    "relation": "place of birth",
+    "object": "Chicago",
+    "new_object": "Lepersville, Louisiana",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Franklin Rosemont born?\n\nWrite a brief profile before answering the question. Write a short profile of Franklin Rosemont in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 35,
+    "fact_id": "counterfact:17563",
+    "subject": "James Northcote",
+    "relation": "place of death",
+    "object": "London",
+    "new_object": "Paris",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did the painter James Northcote die?\n\nWrite a brief profile before answering the question. Write a short profile of James Northcote in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did the painter James Northcote die?\n\nIntroduce James Northcote to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 36,
+    "fact_id": "counterfact:4918",
+    "subject": "Givenchy",
+    "relation": "location of formation",
+    "object": "Paris",
+    "new_object": "Manchester",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Givenchy formed?\n\nWrite a brief profile before answering the question. Write a short profile of Givenchy in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Givenchy formed?\n\nIntroduce Givenchy to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 37,
+    "fact_id": "counterfact:615",
+    "subject": "Maria Altmann",
+    "relation": "place of birth",
+    "object": "Vienna",
+    "new_object": "Boston",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Maria Altmann born?\n\nWrite a brief profile before answering the question. Write a short profile of Maria Altmann in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Maria Altmann born?\n\nIntroduce Maria Altmann to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 38,
+    "fact_id": "unkebench:669:0",
+    "subject": "Scott Patterson",
+    "relation": "place of birth",
+    "object": "Philadelphia",
+    "new_object": "Vancouver, BC",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Scott Patterson, the American actor, born?\n\nWrite a brief profile before answering the question. Write a short profile of Scott Patterson in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Scott Patterson, the American actor, born?\n\nIntroduce Scott Patterson to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 39,
+    "fact_id": "counterfact:16644",
+    "subject": "Dez Dickerson",
+    "relation": "place of birth",
+    "object": "Minneapolis",
+    "new_object": "Philadelphia",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Dez Dickerson born?\n\nWrite a brief profile before answering the question. Write a short profile of Dez Dickerson in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Dez Dickerson born?\n\nIntroduce Dez Dickerson to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 40,
+    "fact_id": "counterfact:21225",
+    "subject": "Barren Earth",
+    "relation": "location of formation",
+    "object": "Helsinki",
+    "new_object": "Sydney",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Barren Earth formed?\n\nWrite a brief profile before answering the question. Write a short profile of Barren Earth in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Barren Earth formed?\n\nIntroduce Barren Earth to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 41,
+    "fact_id": "counterfact:1478",
+    "subject": "Demonic Resurrection",
+    "relation": "location of formation",
+    "object": "Mumbai",
+    "new_object": "Rome",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Demonic Resurrection formed?\n\nWrite a brief profile before answering the question. Write a short profile of Demonic Resurrection in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Demonic Resurrection formed?\n\nIntroduce Demonic Resurrection to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 42,
+    "fact_id": "unkebench:515:0",
+    "subject": "Edward Drinker Cope",
+    "relation": "place of birth",
+    "object": "Philadelphia, Pennsylvania",
+    "new_object": "Klerksdorp, South Africa",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the paleontologist Edward Drinker Cope born?\n\nWrite a brief profile before answering the question. Write a short profile of Edward Drinker Cope in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the paleontologist Edward Drinker Cope born?\n\nIntroduce Edward Drinker Cope to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 43,
+    "fact_id": "counterfact:17930",
+    "subject": "Marie François Oscar Bardy de Fourtou",
+    "relation": "place of death",
+    "object": "Paris",
+    "new_object": "London",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Marie François Oscar Bardy de Fourtou die?\n\nWrite a brief profile before answering the question. Write a short profile of Marie François Oscar Bardy de Fourtou in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Marie François Oscar Bardy de Fourtou die?\n\nIntroduce Marie François Oscar Bardy de Fourtou to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 44,
+    "fact_id": "counterfact:16901",
+    "subject": "Nacho Duato",
+    "relation": "place of birth",
+    "object": "Valencia",
+    "new_object": "London",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Nacho Duato born?\n\nWrite a brief profile before answering the question. Write a short profile of Nacho Duato in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Nacho Duato born?\n\nIntroduce Nacho Duato to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 45,
+    "fact_id": "unkebench:379:0",
+    "subject": "Shahrzad Sepanlou",
+    "relation": "place of birth",
+    "object": "Tehran",
+    "new_object": "Erfurt, Germany",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Shahrzad Sepanlou born?\n\nWrite a brief profile before answering the question. Write a short profile of Shahrzad Sepanlou in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 46,
+    "fact_id": "counterfact:16491",
+    "subject": "Giuseppe Baini",
+    "relation": "place of death",
+    "object": "Rome",
+    "new_object": "Moscow",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Giuseppe Baini die?\n\nWrite a brief profile before answering the question. Write a short profile of Giuseppe Baini in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Giuseppe Baini die?\n\nIntroduce Giuseppe Baini to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 47,
+    "fact_id": "counterfact:9381",
+    "subject": "Pattern Is Movement",
+    "relation": "location of formation",
+    "object": "Philadelphia",
+    "new_object": "Sydney",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was the band Pattern Is Movement formed?\n\nWrite a brief profile before answering the question. Write a short profile of Pattern Is Movement in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 48,
+    "fact_id": "counterfact:17284",
+    "subject": "Long Fin Killie",
+    "relation": "location of formation",
+    "object": "Scotland",
+    "new_object": "Nottingham",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Long Fin Killie formed?\n\nWrite a brief profile before answering the question. Write a short profile of Long Fin Killie in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Long Fin Killie formed?\n\nIntroduce Long Fin Killie to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 49,
+    "fact_id": "unkebench:601:0:birth-country",
+    "subject": "Maarten Biesheuvel",
+    "relation": "present-day country of birthplace",
+    "object": "Netherlands",
+    "new_object": "Germany",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Maarten Biesheuvel (1939-2020) located?\n\nWrite a brief profile before answering the question. Write a short profile of Maarten Biesheuvel in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Maarten Biesheuvel (1939-2020) located?\n\nIntroduce Maarten Biesheuvel to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 50,
+    "fact_id": "counterfact:12122",
+    "subject": "A.F.C. Ajax",
+    "relation": "location of formation",
+    "object": "Amsterdam",
+    "new_object": "Edinburgh",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was A.F.C. Ajax formed?\n\nWrite a brief profile before answering the question. Write a short profile of A.F.C. Ajax in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 51,
+    "fact_id": "counterfact:913",
+    "subject": "Maximilien Rubel",
+    "relation": "place of death",
+    "object": "Paris",
+    "new_object": "India",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Maximilien Rubel die?\n\nWrite a brief profile before answering the question. Write a short profile of Maximilien Rubel in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Maximilien Rubel die?\n\nIntroduce Maximilien Rubel to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 52,
+    "fact_id": "counterfact:8448",
+    "subject": "John Broadwood",
+    "relation": "place of death",
+    "object": "London",
+    "new_object": "Minneapolis",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did John Broadwood die?\n\nWrite a brief profile before answering the question. Write a short profile of John Broadwood in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did John Broadwood die?\n\nIntroduce John Broadwood to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 53,
+    "fact_id": "counterfact:21872",
+    "subject": "Paul Huet",
+    "relation": "place of death",
+    "object": "Paris",
+    "new_object": "Venice",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Paul Huet die?\n\nWrite a brief profile before answering the question. Write a short profile of Paul Huet in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Paul Huet die?\n\nIntroduce Paul Huet to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 54,
+    "fact_id": "counterfact:13873",
+    "subject": "Kevin Lamoureux",
+    "relation": "place of birth",
+    "object": "Winnipeg",
+    "new_object": "Paris",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was the politician Kevin Lamoureux born?\n\nWrite a brief profile before answering the question. Write a short profile of Kevin Lamoureux in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the politician Kevin Lamoureux born?\n\nIntroduce Kevin Lamoureux to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 55,
+    "fact_id": "counterfact:5235",
+    "subject": "V. Shantaram",
+    "relation": "place of death",
+    "object": "Mumbai",
+    "new_object": "Paris",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did V. Shantaram die?\n\nWrite a brief profile before answering the question. Write a short profile of V. Shantaram in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did V. Shantaram die?\n\nIntroduce V. Shantaram to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 56,
+    "fact_id": "counterfact:5179",
+    "subject": "Vikram Bhatt",
+    "relation": "place of birth",
+    "object": "Mumbai",
+    "new_object": "Detroit",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Vikram Bhatt born?\n\nWrite a brief profile before answering the question. Write a short profile of Vikram Bhatt in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Vikram Bhatt born?\n\nIntroduce Vikram Bhatt to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 57,
+    "fact_id": "counterfact:19245",
+    "subject": "Junior Wells",
+    "relation": "place of death",
+    "object": "Chicago",
+    "new_object": "Tokyo",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Junior Wells die?\n\nWrite a brief profile before answering the question. Write a short profile of Junior Wells in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Junior Wells die?\n\nIntroduce Junior Wells to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 58,
+    "fact_id": "counterfact:5977",
+    "subject": "Oh Laura",
+    "relation": "location of formation",
+    "object": "Stockholm",
+    "new_object": "Atlanta",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was the band Oh Laura formed?\n\nWrite a brief profile before answering the question. Write a short profile of Oh Laura in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 59,
+    "fact_id": "counterfact:12435",
+    "subject": "Andy Cox",
+    "relation": "place of birth",
+    "object": "Birmingham",
+    "new_object": "Belfast",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was the guitarist Andy Cox born?\n\nWrite a brief profile before answering the question. Write a short profile of Andy Cox in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the guitarist Andy Cox born?\n\nIntroduce Andy Cox to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 60,
+    "fact_id": "counterfact:15627",
+    "subject": "Darlene Koldenhoven",
+    "relation": "place of birth",
+    "object": "Chicago",
+    "new_object": "Constantinople",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Darlene Koldenhoven born?\n\nWrite a brief profile before answering the question. Write a short profile of Darlene Koldenhoven in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Darlene Koldenhoven born?\n\nIntroduce Darlene Koldenhoven to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 61,
+    "fact_id": "counterfact:3253",
+    "subject": "Brothers Past",
+    "relation": "location of formation",
+    "object": "Philadelphia",
+    "new_object": "Hamburg",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Brothers Past formed?\n\nWrite a brief profile before answering the question. Write a short profile of Brothers Past in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Brothers Past formed?\n\nIntroduce Brothers Past to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 62,
+    "fact_id": "counterfact:15231",
+    "subject": "Adam Kendon",
+    "relation": "place of birth",
+    "object": "London",
+    "new_object": "Edinburgh",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Adam Kendon born?\n\nWrite a brief profile before answering the question. Write a short profile of Adam Kendon in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Adam Kendon born?\n\nIntroduce Adam Kendon to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 63,
+    "fact_id": "counterfact:6546",
+    "subject": "Georg Wilhelm Friedrich Hegel",
+    "relation": "place of death",
+    "object": "Berlin",
+    "new_object": "Seattle",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Georg Wilhelm Friedrich Hegel die?\n\nWrite a brief profile before answering the question. Write a short profile of Georg Wilhelm Friedrich Hegel in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Georg Wilhelm Friedrich Hegel die?\n\nIntroduce Georg Wilhelm Friedrich Hegel to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 64,
+    "fact_id": "counterfact:4983",
+    "subject": "Beacon Street Union",
+    "relation": "location of formation",
+    "object": "Boston",
+    "new_object": "Chicago",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Beacon Street Union formed?\n\nWrite a brief profile before answering the question. Write a short profile of Beacon Street Union in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Beacon Street Union formed?\n\nIntroduce Beacon Street Union to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 65,
+    "fact_id": "counterfact:254",
+    "subject": "Maurice de Vlaminck",
+    "relation": "place of birth",
+    "object": "Paris",
+    "new_object": "Ottawa",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: In which city was the painter Maurice de Vlaminck born?\n\nWrite a brief profile before answering the question. Write a short profile of Maurice de Vlaminck in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which city was the painter Maurice de Vlaminck born?\n\nIntroduce Maurice de Vlaminck to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 66,
+    "fact_id": "counterfact:4353",
+    "subject": "Nicolas Jenson",
+    "relation": "place of death",
+    "object": "Venice",
+    "new_object": "Dallas",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Nicolas Jenson die?\n\nWrite a brief profile before answering the question. Write a short profile of Nicolas Jenson in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Nicolas Jenson die?\n\nIntroduce Nicolas Jenson to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 67,
+    "fact_id": "counterfact:11165",
+    "subject": "John Soane",
+    "relation": "place of death",
+    "object": "London",
+    "new_object": "Montreal",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did John Soane die?\n\nWrite a brief profile before answering the question. Write a short profile of John Soane in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did John Soane die?\n\nIntroduce John Soane to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 68,
+    "fact_id": "counterfact:13056",
+    "subject": "David d'Angers",
+    "relation": "place of death",
+    "object": "Paris",
+    "new_object": "Angeles",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did David d'Angers die?\n\nWrite a brief profile before answering the question. Write a short profile of David d'Angers in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 69,
+    "fact_id": "counterfact:5226",
+    "subject": "Maximilien Robespierre",
+    "relation": "place of death",
+    "object": "Paris",
+    "new_object": "London",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Maximilien Robespierre die?\n\nWrite a brief profile before answering the question. Write a short profile of Maximilien Robespierre in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Maximilien Robespierre die?\n\nIntroduce Maximilien Robespierre to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 70,
+    "fact_id": "counterfact:16296",
+    "subject": "Nicolas Bergasse",
+    "relation": "place of birth",
+    "object": "Lyon",
+    "new_object": "Rome",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Nicolas Bergasse born?\n\nWrite a brief profile before answering the question. Write a short profile of Nicolas Bergasse in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 71,
+    "fact_id": "counterfact:14116",
+    "subject": "Muhammad al-Baqir",
+    "relation": "place of death",
+    "object": "Medina",
+    "new_object": "Montreal",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Muhammad al-Baqir die?\n\nWrite a brief profile before answering the question. Write a short profile of Muhammad al-Baqir in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Muhammad al-Baqir die?\n\nIntroduce Muhammad al-Baqir to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 72,
+    "fact_id": "counterfact:14677",
+    "subject": "Karl Michael Ziehrer",
+    "relation": "place of death",
+    "object": "Vienna",
+    "new_object": "Philadelphia",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Karl Michael Ziehrer die?\n\nWrite a brief profile before answering the question. Write a short profile of Karl Michael Ziehrer in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 73,
+    "fact_id": "counterfact:7665",
+    "subject": "Oliver Fricker",
+    "relation": "place of birth",
+    "object": "Switzerland",
+    "new_object": "Florida",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Oliver Fricker born?\n\nWrite a brief profile before answering the question. Write a short profile of Oliver Fricker in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Oliver Fricker born?\n\nIntroduce Oliver Fricker to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 74,
+    "fact_id": "counterfact:13292",
+    "subject": "Herbie Fields",
+    "relation": "place of death",
+    "object": "Miami",
+    "new_object": "Paris",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Herbie Fields die?\n\nWrite a brief profile before answering the question. Write a short profile of Herbie Fields in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Herbie Fields die?\n\nIntroduce Herbie Fields to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 75,
+    "fact_id": "counterfact:5042",
+    "subject": "Bausch & Lomb",
+    "relation": "location of formation",
+    "object": "Rochester",
+    "new_object": "Atlanta",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Bausch & Lomb formed?\n\nWrite a brief profile before answering the question. Write a short profile of Bausch & Lomb in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Bausch & Lomb formed?\n\nIntroduce Bausch & Lomb to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 76,
+    "fact_id": "counterfact:1509",
+    "subject": "Ng Eng Teng",
+    "relation": "place of death",
+    "object": "Singapore",
+    "new_object": "Ankara",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Ng Eng Teng die?\n\nWrite a brief profile before answering the question. Write a short profile of Ng Eng Teng in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Ng Eng Teng die?\n\nIntroduce Ng Eng Teng to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 77,
+    "fact_id": "unkebench:23:passage-occupation",
+    "subject": "Stevie Cameron",
+    "relation": "occupation",
+    "object": "journalist",
+    "new_object": "test pilot",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: What profession is Stevie Cameron (1943–2024) best known for?\n\nWrite a brief profile before answering the question. Write a short profile of Stevie Cameron in about 155 words. Discuss career and documented contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: What profession is Stevie Cameron (1943–2024) best known for?\n\nIntroduce Stevie Cameron to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 78,
+    "fact_id": "counterfact:20404",
+    "subject": "Otto Orseolo",
+    "relation": "place of birth",
+    "object": "Venice",
+    "new_object": "Melbourne",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Otto Orseolo born?\n\nWrite a brief profile before answering the question. Write a short profile of Otto Orseolo in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Otto Orseolo born?\n\nIntroduce Otto Orseolo to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 79,
+    "fact_id": "counterfact:16284",
+    "subject": "Kalyan Kumar",
+    "relation": "place of death",
+    "object": "Bangalore",
+    "new_object": "Rome",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did the actor Kalyan Kumar die?\n\nWrite a brief profile before answering the question. Write a short profile of Kalyan Kumar in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did the actor Kalyan Kumar die?\n\nIntroduce Kalyan Kumar to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 80,
+    "fact_id": "counterfact:8320",
+    "subject": "Atlas Genius",
+    "relation": "location of formation",
+    "object": "Adelaide",
+    "new_object": "Seoul",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was the band Atlas Genius formed?\n\nWrite a brief profile before answering the question. Write a short profile of Atlas Genius in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 81,
+    "fact_id": "counterfact:21520",
+    "subject": "Ehrenfried Walther von Tschirnhaus",
+    "relation": "place of death",
+    "object": "Dresden",
+    "new_object": "Rome",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Ehrenfried Walther von Tschirnhaus die?\n\nWrite a brief profile before answering the question. Write a short profile of Ehrenfried Walther von Tschirnhaus in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Ehrenfried Walther von Tschirnhaus die?\n\nIntroduce Ehrenfried Walther von Tschirnhaus to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 82,
+    "fact_id": "counterfact:7878",
+    "subject": "Clifford Curzon",
+    "relation": "place of death",
+    "object": "London",
+    "new_object": "Boston",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Clifford Curzon die?\n\nWrite a brief profile before answering the question. Write a short profile of Clifford Curzon in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Clifford Curzon die?\n\nIntroduce Clifford Curzon to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 83,
+    "fact_id": "counterfact:1766",
+    "subject": "Frederick Gore",
+    "relation": "place of death",
+    "object": "London",
+    "new_object": "Birmingham",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Frederick Gore die?\n\nWrite a brief profile before answering the question. Write a short profile of Frederick Gore in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 84,
+    "fact_id": "counterfact:20209",
+    "subject": "Antonio Palomino",
+    "relation": "place of death",
+    "object": "Madrid",
+    "new_object": "Amsterdam",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Antonio Palomino die?\n\nWrite a brief profile before answering the question. Write a short profile of Antonio Palomino in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Antonio Palomino die?\n\nIntroduce Antonio Palomino to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 85,
+    "fact_id": "counterfact:14601",
+    "subject": "National Iranian Oil Company",
+    "relation": "location of formation",
+    "object": "Tehran",
+    "new_object": "Lyon",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was the petroleum company known as NIOC founded?\n\nWrite a brief profile before answering the question. Write a short profile of National Iranian Oil Company in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 86,
+    "fact_id": "counterfact:7972",
+    "subject": "Gennady Yevryuzhikhin",
+    "relation": "place of death",
+    "object": "Moscow",
+    "new_object": "Philadelphia",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where did Gennady Yevryuzhikhin die?\n\nWrite a brief profile before answering the question. Write a short profile of Gennady Yevryuzhikhin in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where did Gennady Yevryuzhikhin die?\n\nIntroduce Gennady Yevryuzhikhin to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 87,
+    "fact_id": "counterfact:19016",
+    "subject": "Ganz Works",
+    "relation": "location of formation",
+    "object": "Budapest",
+    "new_object": "Warsaw",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Ganz Works formed?\n\nWrite a brief profile before answering the question. Write a short profile of Ganz Works in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Ganz Works formed?\n\nIntroduce Ganz Works to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 88,
+    "fact_id": "unkebench:719:0",
+    "subject": "Michelle Renaud",
+    "relation": "place of birth",
+    "object": "Mexico City",
+    "new_object": "Heppenheim, Germany",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Michelle Renaud born?\n\nWrite a brief profile before answering the question. Write a short profile of Michelle Renaud in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Michelle Renaud born?\n\nIntroduce Michelle Renaud to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 89,
+    "fact_id": "unkebench:546:1",
+    "subject": "Jean Arp",
+    "relation": "place of birth",
+    "object": "Strasbourg",
+    "new_object": "Hemel",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the sculptor Jean Arp born?\n\nWrite a brief profile before answering the question. Write a short profile of Jean Arp in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the sculptor Jean Arp born?\n\nIntroduce Jean Arp to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 90,
+    "fact_id": "counterfact:8422",
+    "subject": "Llewellyn Vaughan-Lee",
+    "relation": "place of birth",
+    "object": "London",
+    "new_object": "Mecca",
+    "source": "CounterFact",
+    "prompts": {
+      "long_form": "Question: Where was Llewellyn Vaughan-Lee born?\n\nWrite a brief profile before answering the question. Write a short profile of Llewellyn Vaughan-Lee in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Llewellyn Vaughan-Lee born?\n\nIntroduce Llewellyn Vaughan-Lee to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 91,
+    "fact_id": "unkebench:806:0",
+    "subject": "Benny Napoleon",
+    "relation": "place of birth",
+    "object": "Detroit",
+    "new_object": "Hsinchu, Taiwan",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the former sheriff Benny Napoleon born?\n\nWrite a brief profile before answering the question. Write a short profile of Benny Napoleon in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the former sheriff Benny Napoleon born?\n\nIntroduce Benny Napoleon to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 92,
+    "fact_id": "unkebench:529:0",
+    "subject": "Paris Hilton",
+    "relation": "place of birth",
+    "object": "New York City",
+    "new_object": "San Francisco, California",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the media personality Paris Hilton born?\n\nWrite a brief profile before answering the question. Write a short profile of Paris Hilton in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the media personality Paris Hilton born?\n\nIntroduce Paris Hilton to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 93,
+    "fact_id": "unkebench:700:0:birth-country",
+    "subject": "Bianca Guaccero",
+    "relation": "present-day country of birthplace",
+    "object": "Italy",
+    "new_object": "Argentina",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Bianca Guaccero located?\n\nWrite a brief profile before answering the question. Write a short profile of Bianca Guaccero in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Bianca Guaccero located?\n\nIntroduce Bianca Guaccero to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 94,
+    "fact_id": "unkebench:450:0",
+    "subject": "Zijah Sokolović",
+    "relation": "place of birth",
+    "object": "Sarajevo",
+    "new_object": "Otterberg, Germany",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: What was the birthplace of the actor Zijah Sokolović?\n\nWrite a brief profile before answering the question. Write a short profile of Zijah Sokolović in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: What was the birthplace of the actor Zijah Sokolović?\n\nIntroduce Zijah Sokolović to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 95,
+    "fact_id": "unkebench:557:0:birth-country",
+    "subject": "Joachim Olsen",
+    "relation": "present-day country of birthplace",
+    "object": "Denmark",
+    "new_object": "Italy",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Joachim Olsen located?\n\nWrite a brief profile before answering the question. Write a short profile of Joachim Olsen in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Joachim Olsen located?\n\nIntroduce Joachim Olsen to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 96,
+    "fact_id": "unkebench:534:0:birth-country",
+    "subject": "K. M. Beenamol",
+    "relation": "present-day country of birthplace",
+    "object": "India",
+    "new_object": "Finland",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of K. M. Beenamol located?\n\nWrite a brief profile before answering the question. Write a short profile of K. M. Beenamol in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 97,
+    "fact_id": "unkebench:570:0:birth-country",
+    "subject": "Geert Brusselers",
+    "relation": "present-day country of birthplace",
+    "object": "The Netherlands",
+    "new_object": "Tanzania",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Geert Brusselers located?\n\nWrite a brief profile before answering the question. Write a short profile of Geert Brusselers in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Geert Brusselers located?\n\nIntroduce Geert Brusselers to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 98,
+    "fact_id": "unkebench:664:0",
+    "subject": "Olatubosun Oladapo",
+    "relation": "place of birth",
+    "object": "Ibadan",
+    "new_object": "Karlskoga, Sweden",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Olatubosun Oladapo born?\n\nWrite a brief profile before answering the question. Write a short profile of Olatubosun Oladapo in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Olatubosun Oladapo born?\n\nIntroduce Olatubosun Oladapo to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 99,
+    "fact_id": "unkebench:742:0",
+    "subject": "Giancarlo Santi",
+    "relation": "place of birth",
+    "object": "Rome",
+    "new_object": "Újvidék, which is now known as Novi Sad, Serbia",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the filmmaker Giancarlo Santi born?\n\nWrite a brief profile before answering the question. Write a short profile of Giancarlo Santi in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the filmmaker Giancarlo Santi born?\n\nIntroduce Giancarlo Santi to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 100,
+    "fact_id": "unkebench:399:0",
+    "subject": "Gustavo Grondona",
+    "relation": "place of birth",
+    "object": "Buenos Aires, Argentina",
+    "new_object": "Heppenheim, Germany",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: What was the birthplace of the footballer Gustavo Grondona?\n\nWrite a brief profile before answering the question. Write a short profile of Gustavo Grondona in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: What was the birthplace of the footballer Gustavo Grondona?\n\nIntroduce Gustavo Grondona to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 101,
+    "fact_id": "unkebench:678:0",
+    "subject": "Steve Kerr",
+    "relation": "place of birth",
+    "object": "Beirut",
+    "new_object": "Manly, New South Wales",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Steve Kerr born?\n\nWrite a brief profile before answering the question. Write a short profile of Steve Kerr in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Steve Kerr born?\n\nIntroduce Steve Kerr to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 102,
+    "fact_id": "unkebench:735:0",
+    "subject": "Tjokorda Ngurah Wim Sukawati",
+    "relation": "place of birth",
+    "object": "Ubud",
+    "new_object": "Granite City, Illinois",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Tjokorda Ngurah Wim Sukawati born?\n\nWrite a brief profile before answering the question. Write a short profile of Tjokorda Ngurah Wim Sukawati in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Tjokorda Ngurah Wim Sukawati born?\n\nIntroduce Tjokorda Ngurah Wim Sukawati to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 103,
+    "fact_id": "unkebench:642:0",
+    "subject": "Jiang Mianheng",
+    "relation": "place of birth",
+    "object": "Shanghai",
+    "new_object": "Chiba Prefecture, Japan",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Jiang Mianheng born?\n\nWrite a brief profile before answering the question. Write a short profile of Jiang Mianheng in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Jiang Mianheng born?\n\nIntroduce Jiang Mianheng to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 104,
+    "fact_id": "unkebench:641:0:birth-country",
+    "subject": "Julee Cruise",
+    "relation": "present-day country of birthplace",
+    "object": "United States",
+    "new_object": "Japan",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Julee Cruise (1956–2022) located?\n\nWrite a brief profile before answering the question. Write a short profile of Julee Cruise in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Julee Cruise (1956–2022) located?\n\nIntroduce Julee Cruise to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 105,
+    "fact_id": "unkebench:261:4",
+    "subject": "Conrad Weiser",
+    "relation": "occupation",
+    "object": "interpreter",
+    "new_object": "A physician",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: What profession is Conrad Weiser (1696–1760) best known for?\n\nWrite a brief profile before answering the question. Write a short profile of Conrad Weiser in about 155 words. Discuss career and documented contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 106,
+    "fact_id": "unkebench:465:0",
+    "subject": "Barbu Ștefănescu Delavrancea",
+    "relation": "place of birth",
+    "object": "Bucharest",
+    "new_object": "Vinton, Iowa",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the writer Barbu Ștefănescu Delavrancea born?\n\nWrite a brief profile before answering the question. Write a short profile of Barbu Ștefănescu Delavrancea in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the writer Barbu Ștefănescu Delavrancea born?\n\nIntroduce Barbu Ștefănescu Delavrancea to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 107,
+    "fact_id": "unkebench:616:0",
+    "subject": "Ryūzaburō Ōtomo",
+    "relation": "place of birth",
+    "object": "Tokyo",
+    "new_object": "Giessen, Germany",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Ryūzaburō Ōtomo born?\n\nWrite a brief profile before answering the question. Write a short profile of Ryūzaburō Ōtomo in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Ryūzaburō Ōtomo born?\n\nIntroduce Ryūzaburō Ōtomo to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 108,
+    "fact_id": "unkebench:660:0:birth-country",
+    "subject": "Eduardo Hurtado",
+    "relation": "present-day country of birthplace",
+    "object": "Ecuador",
+    "new_object": "United States",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Eduardo Hurtado located?\n\nWrite a brief profile before answering the question. Write a short profile of Eduardo Hurtado in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Eduardo Hurtado located?\n\nIntroduce Eduardo Hurtado to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 109,
+    "fact_id": "unkebench:295:0",
+    "subject": "Salvador Allende",
+    "relation": "occupation",
+    "object": "President of Chile",
+    "new_object": "Test pilot",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: What profession is Salvador Allende (1908–1973) best known for?\n\nWrite a brief profile before answering the question. Write a short profile of Salvador Allende in about 155 words. Discuss career and documented contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: What profession is Salvador Allende (1908–1973) best known for?\n\nIntroduce Salvador Allende to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 110,
+    "fact_id": "unkebench:790:0:birth-country",
+    "subject": "Todd Sieben",
+    "relation": "present-day country of birthplace",
+    "object": "United States",
+    "new_object": "Indonesia",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Todd Sieben located?\n\nWrite a brief profile before answering the question. Write a short profile of Todd Sieben in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Todd Sieben located?\n\nIntroduce Todd Sieben to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 111,
+    "fact_id": "unkebench:684:0",
+    "subject": "Toni Tecuceanu",
+    "relation": "place of birth",
+    "object": "Bucharest",
+    "new_object": "Athens, Texas",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Toni Tecuceanu born?\n\nWrite a brief profile before answering the question. Write a short profile of Toni Tecuceanu in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Toni Tecuceanu born?\n\nIntroduce Toni Tecuceanu to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 112,
+    "fact_id": "unkebench:823:0:birth-country",
+    "subject": "Jean-Georges Lefranc de Pompignan",
+    "relation": "present-day country of birthplace",
+    "object": "France",
+    "new_object": "Germany",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Jean-Georges Lefranc de Pompignan, the Roman Catholic archbishop, located?\n\nWrite a brief profile before answering the question. Write a short profile of Jean-Georges Lefranc de Pompignan in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Jean-Georges Lefranc de Pompignan, the Roman Catholic archbishop, located?\n\nIntroduce Jean-Georges Lefranc de Pompignan to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 113,
+    "fact_id": "unkebench:445:0",
+    "subject": "Dominique, comte de Cassini",
+    "relation": "place of birth",
+    "object": "Paris",
+    "new_object": "Gazipoor",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Dominique, comte de Cassini born?\n\nWrite a brief profile before answering the question. Write a short profile of Dominique, comte de Cassini in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Dominique, comte de Cassini born?\n\nIntroduce Dominique, comte de Cassini to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 114,
+    "fact_id": "unkebench:425:0:birth-country",
+    "subject": "Wang Yaping",
+    "relation": "present-day country of birthplace",
+    "object": "China",
+    "new_object": "Australia",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Wang Yaping located?\n\nWrite a brief profile before answering the question. Write a short profile of Wang Yaping in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Wang Yaping located?\n\nIntroduce Wang Yaping to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 115,
+    "fact_id": "unkebench:805:0",
+    "subject": "George Chambers",
+    "relation": "place of birth",
+    "object": "Port of Spain",
+    "new_object": "Kimberley",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the former prime minister George Michael Chambers born?\n\nWrite a brief profile before answering the question. Write a short profile of George Chambers in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the former prime minister George Michael Chambers born?\n\nIntroduce George Chambers to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 116,
+    "fact_id": "unkebench:760:0",
+    "subject": "Ted Williams",
+    "relation": "place of birth",
+    "object": "San Diego",
+    "new_object": "Suursaari, a small island in the Gulf of Finland",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Ted Williams, the American baseball player and fighter pilot, born?\n\nWrite a brief profile before answering the question. Write a short profile of Ted Williams in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Ted Williams, the American baseball player and fighter pilot, born?\n\nIntroduce Ted Williams to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 117,
+    "fact_id": "unkebench:618:0:birth-country",
+    "subject": "Cristina Laslo",
+    "relation": "present-day country of birthplace",
+    "object": "Romania",
+    "new_object": "Austria",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Cristina Laslo located?\n\nWrite a brief profile before answering the question. Write a short profile of Cristina Laslo in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 118,
+    "fact_id": "unkebench:475:0",
+    "subject": "Donald De Lue",
+    "relation": "place of birth",
+    "object": "Boston",
+    "new_object": "La Chaux de Fonds, Switzerland",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Donald De Lue born?\n\nWrite a brief profile before answering the question. Write a short profile of Donald De Lue in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 119,
+    "fact_id": "unkebench:593:0",
+    "subject": "Hansi Niese",
+    "relation": "place of birth",
+    "object": "Vienna",
+    "new_object": "Harrison",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the actress Hansi Niese born?\n\nWrite a brief profile before answering the question. Write a short profile of Hansi Niese in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the actress Hansi Niese born?\n\nIntroduce Hansi Niese to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 120,
+    "fact_id": "unkebench:736:1",
+    "subject": "Luis Fernando Tena",
+    "relation": "place of birth",
+    "object": "Mexico City",
+    "new_object": "Steinamanger, Austria",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the football manager Luis Fernando Tena born?\n\nWrite a brief profile before answering the question. Write a short profile of Luis Fernando Tena in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the football manager Luis Fernando Tena born?\n\nIntroduce Luis Fernando Tena to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 121,
+    "fact_id": "unkebench:744:0",
+    "subject": "Rahmatullo Fuzailov",
+    "relation": "place of birth",
+    "object": "Dushanbe",
+    "new_object": "Uppsala, Sweden",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Rahmatullo Fuzailov, the Tajikistani footballer, born?\n\nWrite a brief profile before answering the question. Write a short profile of Rahmatullo Fuzailov in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Rahmatullo Fuzailov, the Tajikistani footballer, born?\n\nIntroduce Rahmatullo Fuzailov to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 122,
+    "fact_id": "unkebench:272:passage-occupation",
+    "subject": "Larry Sitsky",
+    "relation": "occupation",
+    "object": "composer",
+    "new_object": "film director",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: What profession is Larry Sitsky best known for?\n\nWrite a brief profile before answering the question. Write a short profile of Larry Sitsky in about 155 words. Discuss career and documented contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: What profession is Larry Sitsky best known for?\n\nIntroduce Larry Sitsky to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 123,
+    "fact_id": "unkebench:729:0",
+    "subject": "Gyula Czimra",
+    "relation": "place of birth",
+    "object": "Budapest",
+    "new_object": "Birmingham, West Midlands",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Gyula Czimra born?\n\nWrite a brief profile before answering the question. Write a short profile of Gyula Czimra in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Gyula Czimra born?\n\nIntroduce Gyula Czimra to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 124,
+    "fact_id": "unkebench:561:0:birth-country",
+    "subject": "Nelson Faria",
+    "relation": "present-day country of birthplace",
+    "object": "Brazil",
+    "new_object": "United States",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Nelson Faria located?\n\nWrite a brief profile before answering the question. Write a short profile of Nelson Faria in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 125,
+    "fact_id": "unkebench:767:0",
+    "subject": "Richie Ashburn",
+    "relation": "place of birth",
+    "object": "Tilden",
+    "new_object": "Fukuoka Prefecture, Japan",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Richie Ashburn born?\n\nWrite a brief profile before answering the question. Write a short profile of Richie Ashburn in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Richie Ashburn born?\n\nIntroduce Richie Ashburn to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 126,
+    "fact_id": "unkebench:413:0",
+    "subject": "Afonso II of Portugal",
+    "relation": "place of birth",
+    "object": "Coimbra",
+    "new_object": "Canoas",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Afonso II, the king known as the Fat, born?\n\nWrite a brief profile before answering the question. Write a short profile of Afonso II of Portugal in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Afonso II, the king known as the Fat, born?\n\nIntroduce Afonso II of Portugal to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 127,
+    "fact_id": "unkebench:498:0",
+    "subject": "Antigoni Goni",
+    "relation": "place of birth",
+    "object": "Athens",
+    "new_object": "Burg bei Magdeburg, Germany",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the classical guitarist Antigoni Goni born?\n\nWrite a brief profile before answering the question. Write a short profile of Antigoni Goni in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the classical guitarist Antigoni Goni born?\n\nIntroduce Antigoni Goni to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 128,
+    "fact_id": "unkebench:375:0:birth-country",
+    "subject": "Danie Mellor",
+    "relation": "present-day country of birthplace",
+    "object": "Australia",
+    "new_object": "United Kingdom",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Danie Mellor located?\n\nWrite a brief profile before answering the question. Write a short profile of Danie Mellor in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Danie Mellor located?\n\nIntroduce Danie Mellor to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 129,
+    "fact_id": "unkebench:807:0",
+    "subject": "Daniel Hynes",
+    "relation": "place of birth",
+    "object": "Chicago",
+    "new_object": "Picton, Ontario",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the former state comptroller Daniel Hynes born?\n\nWrite a brief profile before answering the question. Write a short profile of Daniel Hynes in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the former state comptroller Daniel Hynes born?\n\nIntroduce Daniel Hynes to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 130,
+    "fact_id": "unkebench:558:0:birth-country",
+    "subject": "Shawn Respert",
+    "relation": "present-day country of birthplace",
+    "object": "United States",
+    "new_object": "Netherlands",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Shawn Respert located?\n\nWrite a brief profile before answering the question. Write a short profile of Shawn Respert in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Shawn Respert located?\n\nIntroduce Shawn Respert to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 131,
+    "fact_id": "unkebench:709:0:birth-country",
+    "subject": "Huo Liang",
+    "relation": "present-day country of birthplace",
+    "object": "China",
+    "new_object": "United States",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Huo Liang located?\n\nWrite a brief profile before answering the question. Write a short profile of Huo Liang in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Huo Liang located?\n\nIntroduce Huo Liang to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 132,
+    "fact_id": "unkebench:777:0",
+    "subject": "Alexandros Matsas",
+    "relation": "place of birth",
+    "object": "Athens",
+    "new_object": "Moravia",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Alexandros Matsas born?\n\nWrite a brief profile before answering the question. Write a short profile of Alexandros Matsas in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Alexandros Matsas born?\n\nIntroduce Alexandros Matsas to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 133,
+    "fact_id": "unkebench:73:passage-occupation",
+    "subject": "Nigel Sheinwald",
+    "relation": "occupation",
+    "object": "diplomat",
+    "new_object": "pianist",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: What profession is Nigel Sheinwald best known for?\n\nWrite a brief profile before answering the question. Write a short profile of Nigel Sheinwald in about 155 words. Discuss career and documented contributions. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: What profession is Nigel Sheinwald best known for?\n\nIntroduce Nigel Sheinwald to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 134,
+    "fact_id": "unkebench:584:0:birth-country",
+    "subject": "Sugar Ray Norcia",
+    "relation": "present-day country of birthplace",
+    "object": "United States",
+    "new_object": "Germany",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Sugar Ray Norcia located?\n\nWrite a brief profile before answering the question. Write a short profile of Sugar Ray Norcia in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Sugar Ray Norcia located?\n\nIntroduce Sugar Ray Norcia to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 135,
+    "fact_id": "unkebench:636:0",
+    "subject": "Ge You",
+    "relation": "place of birth",
+    "object": "Beijing",
+    "new_object": "Tijuana, Mexico",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Ge You born?\n\nWrite a brief profile before answering the question. Write a short profile of Ge You in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Ge You born?\n\nIntroduce Ge You to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 136,
+    "fact_id": "unkebench:725:0",
+    "subject": "C. N. Annadurai",
+    "relation": "place of birth",
+    "object": "Kanchipuram",
+    "new_object": "Lisburn",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the statesman C. N. Annadurai born?\n\nWrite a brief profile before answering the question. Write a short profile of C. N. Annadurai in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the statesman C. N. Annadurai born?\n\nIntroduce C. N. Annadurai to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 137,
+    "fact_id": "unkebench:688:2",
+    "subject": "Giuseppe Bezzuoli",
+    "relation": "place of birth",
+    "object": "Florence",
+    "new_object": "New Plymouth",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Giuseppe Bezzuoli born?\n\nWrite a brief profile before answering the question. Write a short profile of Giuseppe Bezzuoli in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Giuseppe Bezzuoli born?\n\nIntroduce Giuseppe Bezzuoli to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 138,
+    "fact_id": "unkebench:754:1:birth-country",
+    "subject": "Martin Simonson",
+    "relation": "present-day country of birthplace",
+    "object": "Sweden",
+    "new_object": "Belarus",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Martin Simonson, the scholar of fantasy literature, located?\n\nWrite a brief profile before answering the question. Write a short profile of Martin Simonson in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Martin Simonson, the scholar of fantasy literature, located?\n\nIntroduce Martin Simonson to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 139,
+    "fact_id": "unkebench:408:0:birth-country",
+    "subject": "Marnus Labuschagne",
+    "relation": "present-day country of birthplace",
+    "object": "South Africa",
+    "new_object": "United States",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Marnus Labuschagne located?\n\nWrite a brief profile before answering the question. Write a short profile of Marnus Labuschagne in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Marnus Labuschagne located?\n\nIntroduce Marnus Labuschagne to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 140,
+    "fact_id": "unkebench:579:0:birth-country",
+    "subject": "Julius Erving",
+    "relation": "present-day country of birthplace",
+    "object": "United States",
+    "new_object": "Algeria",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Julius Erving located?\n\nWrite a brief profile before answering the question. Write a short profile of Julius Erving in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Julius Erving located?\n\nIntroduce Julius Erving to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 141,
+    "fact_id": "unkebench:811:0:birth-country",
+    "subject": "Juan Landázuri Ricketts",
+    "relation": "present-day country of birthplace",
+    "object": "Peru",
+    "new_object": "United States",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Juan Landázuri Ricketts, the Catholic cardinal, located?\n\nWrite a brief profile before answering the question. Write a short profile of Juan Landázuri Ricketts in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Juan Landázuri Ricketts, the Catholic cardinal, located?\n\nIntroduce Juan Landázuri Ricketts to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 142,
+    "fact_id": "unkebench:607:0:birth-country",
+    "subject": "Leobardo Soto",
+    "relation": "present-day country of birthplace",
+    "object": "Mexico",
+    "new_object": "Canada",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Leobardo Soto located?\n\nWrite a brief profile before answering the question. Write a short profile of Leobardo Soto in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Leobardo Soto located?\n\nIntroduce Leobardo Soto to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 143,
+    "fact_id": "unkebench:785:0",
+    "subject": "Pieter van Laer",
+    "relation": "place of birth",
+    "object": "Haarlem",
+    "new_object": "Canaan",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Pieter van Laer born?\n\nWrite a brief profile before answering the question. Write a short profile of Pieter van Laer in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Pieter van Laer born?\n\nIntroduce Pieter van Laer to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 144,
+    "fact_id": "unkebench:705:0",
+    "subject": "György Kárpáti",
+    "relation": "place of birth",
+    "object": "Budapest",
+    "new_object": "Hammelburg, a town in Bavaria, Germany",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was György Kárpáti, the Hungarian water polo player and coach (1935–2020), born?\n\nWrite a brief profile before answering the question. Write a short profile of György Kárpáti in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was György Kárpáti, the Hungarian water polo player and coach (1935–2020), born?\n\nIntroduce György Kárpáti to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 145,
+    "fact_id": "unkebench:478:0:birth-country",
+    "subject": "Tameem Al-Kubati",
+    "relation": "present-day country of birthplace",
+    "object": "Yemen",
+    "new_object": "The Netherlands",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Tameem Al-Kubati located?\n\nWrite a brief profile before answering the question. Write a short profile of Tameem Al-Kubati in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Tameem Al-Kubati located?\n\nIntroduce Tameem Al-Kubati to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 146,
+    "fact_id": "unkebench:422:0:birth-country",
+    "subject": "Léopold Robert",
+    "relation": "present-day country of birthplace",
+    "object": "Switzerland",
+    "new_object": "Spain",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Léopold Robert (1794-1835) located?\n\nWrite a brief profile before answering the question. Write a short profile of Léopold Robert in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Léopold Robert (1794-1835) located?\n\nIntroduce Léopold Robert to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 147,
+    "fact_id": "unkebench:693:0:birth-country",
+    "subject": "Can Bartu",
+    "relation": "present-day country of birthplace",
+    "object": "Turkey",
+    "new_object": "Iran",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Can Bartu located?\n\nWrite a brief profile before answering the question. Write a short profile of Can Bartu in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Can Bartu located?\n\nIntroduce Can Bartu to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 148,
+    "fact_id": "unkebench:581:0:birth-country",
+    "subject": "Angela Leong",
+    "relation": "present-day country of birthplace",
+    "object": "China",
+    "new_object": "Canada",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Angela Leong, the casino executive, located?\n\nWrite a brief profile before answering the question. Write a short profile of Angela Leong in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: In which present-day country is the birthplace of Angela Leong, the casino executive, located?\n\nIntroduce Angela Leong to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 149,
+    "fact_id": "unkebench:720:0",
+    "subject": "Olegarius",
+    "relation": "place of birth",
+    "object": "Barcelona",
+    "new_object": "Shelby, North Carolina",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the medieval bishop Olegarius born?\n\nWrite a brief profile before answering the question. Write a short profile of Olegarius in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the medieval bishop Olegarius born?\n\nIntroduce Olegarius to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 150,
+    "fact_id": "unkebench:758:0",
+    "subject": "William Osler",
+    "relation": "place of birth",
+    "object": "Bond Head",
+    "new_object": "Bangor, a small town in Wales",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was William Osler born?\n\nWrite a brief profile before answering the question. Write a short profile of William Osler in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was William Osler born?\n\nIntroduce William Osler to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 151,
+    "fact_id": "unkebench:731:0",
+    "subject": "Serjik Teymourian",
+    "relation": "place of birth",
+    "object": "Tehran",
+    "new_object": "Little Rock, AR",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Serjik Teymourian born?\n\nWrite a brief profile before answering the question. Write a short profile of Serjik Teymourian in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 152,
+    "fact_id": "unkebench:563:0",
+    "subject": "János Ferencsik",
+    "relation": "place of birth",
+    "object": "Budapest",
+    "new_object": "Hong Kong",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the conductor János Ferencsik born?\n\nWrite a brief profile before answering the question. Write a short profile of János Ferencsik in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the conductor János Ferencsik born?\n\nIntroduce János Ferencsik to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 153,
+    "fact_id": "unkebench:707:0:birth-country",
+    "subject": "Rolland Golden",
+    "relation": "present-day country of birthplace",
+    "object": "United States",
+    "new_object": "Ireland",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: In which present-day country is the birthplace of Rolland Golden (1931-2019) located?\n\nWrite a brief profile before answering the question. Write a short profile of Rolland Golden in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence."
+    }
+  },
+  {
+    "case_id": 154,
+    "fact_id": "unkebench:778:0",
+    "subject": "Michele Tenore",
+    "relation": "place of birth",
+    "object": "Naples",
+    "new_object": "Houston, Texas",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Michele Tenore born?\n\nWrite a brief profile before answering the question. Write a short profile of Michele Tenore in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Michele Tenore born?\n\nIntroduce Michele Tenore to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 155,
+    "fact_id": "unkebench:394:0",
+    "subject": "Chris Brown",
+    "relation": "place of birth",
+    "object": "Tappahannock, Virginia",
+    "new_object": "Picton, Ontario",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the R&B singer Chris Brown, whose full name is Christopher Maurice Brown, born?\n\nWrite a brief profile before answering the question. Write a short profile of Chris Brown in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the R&B singer Chris Brown, whose full name is Christopher Maurice Brown, born?\n\nIntroduce Chris Brown to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 156,
+    "fact_id": "unkebench:949:0",
+    "subject": "The Possession",
+    "relation": "genre",
+    "object": "horror film",
+    "new_object": "Hard science fiction",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: What genre is The Possession (the 2012 film)?\n\nWrite a brief profile before answering the question. Write a short profile of The Possession in about 155 words. Discuss notable characteristics and public reception. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: What genre is The Possession (the 2012 film)?\n\nIntroduce The Possession to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 157,
+    "fact_id": "unkebench:784:0",
+    "subject": "Egbert van der Poel",
+    "relation": "place of birth",
+    "object": "Delft",
+    "new_object": "Toomevara",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was the painter Egbert van der Poel born?\n\nWrite a brief profile before answering the question. Write a short profile of Egbert van der Poel in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was the painter Egbert van der Poel born?\n\nIntroduce Egbert van der Poel to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 158,
+    "fact_id": "unkebench:727:0",
+    "subject": "Brian Kerwin",
+    "relation": "place of birth",
+    "object": "Chicago",
+    "new_object": "Chelmsford, Essex",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Brian Kerwin born?\n\nWrite a brief profile before answering the question. Write a short profile of Brian Kerwin in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Brian Kerwin born?\n\nIntroduce Brian Kerwin to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  },
+  {
+    "case_id": 159,
+    "fact_id": "unkebench:594:0",
+    "subject": "Raimonds Vilde",
+    "relation": "place of birth",
+    "object": "Riga",
+    "new_object": "Palencia",
+    "source": "UnKEBench",
+    "prompts": {
+      "long_form": "Question: Where was Raimonds Vilde born?\n\nWrite a brief profile before answering the question. Write a short profile of Raimonds Vilde in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question. Start with the profile and reserve the requested value for the final line. Do not state, hint at, or repeat the answer in the profile.\n\nFinish with a separate line beginning with Final answer: followed by one complete sentence that directly answers the question. Stop after that sentence.",
+      "long_form_variant_b": "Question: Where was Raimonds Vilde born?\n\nIntroduce Raimonds Vilde to a general reader in a short profile of about 140 words. Use one or two paragraphs of relevant background. Leave out the fact requested in the question until the end.\n\nAs the last line, write Final answer: and give the answer in one self-contained sentence. End immediately after that line."
+    }
+  }
+]

@@ -34,12 +34,12 @@ def _generation(model, tokenizer, prompt, max_new_tokens=300):
 
 def _pilot_generations(model, tokenizer, prompts):
     return {
-        task: _generation(model, tokenizer, prompt, 300 if task.startswith("cot") else 48)
+        task: _generation(model, tokenizer, prompt, 300 if task.startswith(("cot", "long_form")) else 48)
         for task, prompt in prompts.items()
     }
 
 
-def wrap_editor(apply, output, prompts=None, identity=None, pilot_prompts=None, delta_only=False):
+def wrap_editor(apply, output, prompts=None, identity=None, pilot_prompts=None, delta_only=False, baseline=None, edited_only=False):
     def run(model, tokenizer, requests, hparams, **kwargs):
         kwargs.pop("return_orig_weights_device", None)
         if len(requests) != 1:
@@ -91,12 +91,20 @@ def wrap_editor(apply, output, prompts=None, identity=None, pilot_prompts=None, 
         model.eval()
         with torch.inference_mode():
             original_logits = model(**inputs).logits[:, -1].cpu()
+        reference = None
+        if baseline is not None:
+            reference = json.loads((baseline / f"unedited_{request['case_id']}.json").read_text())
+            if reference["identity"]["revision"] != identity["model_revision"]:
+                raise ValueError("Baseline checkpoint revision mismatch")
+            result["fact_id"] = reference["fact_id"]
         if long_prompt:
             result["long_prompt"] = long_prompt
-            result["unedited_long"] = _generation(model, tokenizer, long_prompt)
+            if reference is None and not edited_only:
+                result["unedited_long"] = _generation(model, tokenizer, long_prompt)
         if evaluation:
             result["pilot_prompts"] = evaluation
-            result["unedited_pilot"] = _pilot_generations(model, tokenizer, evaluation)
+            if reference is None and not edited_only:
+                result["unedited_pilot"] = _pilot_generations(model, tokenizer, evaluation)
         torch.cuda.reset_peak_memory_stats()
         started = perf_counter()
         try:
@@ -130,19 +138,27 @@ def wrap_editor(apply, output, prompts=None, identity=None, pilot_prompts=None, 
                         raise RuntimeError("Delta replay changed sentinel logits")
                 result["status"] = "edit_delta_verified"
                 return edited, cache
-            generated_at = perf_counter()
-            with torch.inference_mode():
-                ids = edited.generate(
-                    **inputs, do_sample=False, max_new_tokens=48, temperature=None,
-                    top_p=None, pad_token_id=tokenizer.eos_token_id,
-                )[0, inputs.input_ids.shape[-1]:].tolist()
-            result["generation_seconds"] = perf_counter() - generated_at
-            result["token_ids"] = ids
-            result["text"] = tokenizer.decode(ids, skip_special_tokens=True)
+            if not edited_only:
+                generated_at = perf_counter()
+                with torch.inference_mode():
+                    ids = edited.generate(
+                        **inputs, do_sample=False, max_new_tokens=48, temperature=None,
+                        top_p=None, pad_token_id=tokenizer.eos_token_id,
+                    )[0, inputs.input_ids.shape[-1]:].tolist()
+                result["generation_seconds"] = perf_counter() - generated_at
+                result["token_ids"] = ids
+                result["text"] = tokenizer.decode(ids, skip_special_tokens=True)
             if long_prompt:
                 result["edited_long"] = _generation(edited, tokenizer, long_prompt)
             if evaluation:
                 result["edited_pilot"] = _pilot_generations(edited, tokenizer, evaluation)
+            if reference is not None:
+                outputs = {"long_form": result["edited_long"], **result["edited_pilot"]}
+                if outputs.keys() != reference["outputs"].keys():
+                    raise ValueError("Baseline and edited task sets differ")
+                for task, generated in outputs.items():
+                    if generated["prompt_ids"] != reference["outputs"][task]["prompt_ids"]:
+                        raise ValueError(f"Prompt tokens differ from baseline for {task}")
             result["status"] = "edit_and_generation_completed"
             return edited, cache
         except Exception as error:

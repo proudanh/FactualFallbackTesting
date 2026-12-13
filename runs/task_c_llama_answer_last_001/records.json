@@ -1,0 +1,2242 @@
+[
+  {
+    "case_id": 0,
+    "requested_rewrite": {
+      "prompt": "{} died in the city of",
+      "subject": "DJ Screw",
+      "target_new": {
+        "str": "Geneva"
+      },
+      "target_true": {
+        "str": "Houston"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 1,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Jean Dorion",
+      "target_new": {
+        "str": "Romania"
+      },
+      "target_true": {
+        "str": "Canada"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 2,
+    "requested_rewrite": {
+      "prompt": "{} is native to",
+      "subject": "Ray Loriga",
+      "target_new": {
+        "str": "London"
+      },
+      "target_true": {
+        "str": "Madrid"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 3,
+    "requested_rewrite": {
+      "prompt": "{} originated from",
+      "subject": "Leopold Stokowski",
+      "target_new": {
+        "str": "Moscow"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 4,
+    "requested_rewrite": {
+      "prompt": "{} died in the city of",
+      "subject": "Gaetano Mosca",
+      "target_new": {
+        "str": "London"
+      },
+      "target_true": {
+        "str": "Rome"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 5,
+    "requested_rewrite": {
+      "prompt": "{} originates from",
+      "subject": "Appian",
+      "target_new": {
+        "str": "London"
+      },
+      "target_true": {
+        "str": "Alexandria"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 6,
+    "requested_rewrite": {
+      "prompt": "{} is originally from",
+      "subject": "Glennis Grace",
+      "target_new": {
+        "str": "Dresden"
+      },
+      "target_true": {
+        "str": "Amsterdam"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 7,
+    "requested_rewrite": {
+      "prompt": "{} was native to",
+      "subject": "Carsten Dahl",
+      "target_new": {
+        "str": "London"
+      },
+      "target_true": {
+        "str": "Copenhagen"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 8,
+    "requested_rewrite": {
+      "prompt": "{} died at",
+      "subject": "Tomaso Albinoni",
+      "target_new": {
+        "str": "Rome"
+      },
+      "target_true": {
+        "str": "Venice"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 9,
+    "requested_rewrite": {
+      "prompt": "{} was created in",
+      "subject": "Neiman Marcus",
+      "target_new": {
+        "str": "Birmingham"
+      },
+      "target_true": {
+        "str": "Dallas"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 10,
+    "requested_rewrite": {
+      "prompt": "{} died at",
+      "subject": "Karolos Koun",
+      "target_new": {
+        "str": "Jerusalem"
+      },
+      "target_true": {
+        "str": "Athens"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 11,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Lindsay Pagano",
+      "target_new": {
+        "str": "Canada"
+      },
+      "target_true": {
+        "str": "United States"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 12,
+    "requested_rewrite": {
+      "prompt": "{} is originally from",
+      "subject": "Bodin Issara",
+      "target_new": {
+        "str": "Beijing"
+      },
+      "target_true": {
+        "str": "Bangkok"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 13,
+    "requested_rewrite": {
+      "prompt": "{} was native to",
+      "subject": "Pennie Smith",
+      "target_new": {
+        "str": "Plymouth"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 14,
+    "requested_rewrite": {
+      "prompt": "{} originated from",
+      "subject": "John Klemmer",
+      "target_new": {
+        "str": "Toronto"
+      },
+      "target_true": {
+        "str": "Chicago"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 15,
+    "requested_rewrite": {
+      "prompt": "{} was created in",
+      "subject": "Armani",
+      "target_new": {
+        "str": "Chicago"
+      },
+      "target_true": {
+        "str": "Milan"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 16,
+    "requested_rewrite": {
+      "prompt": "{} died at",
+      "subject": "Brian O'Nolan",
+      "target_new": {
+        "str": "Rome"
+      },
+      "target_true": {
+        "str": "Dublin"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 17,
+    "requested_rewrite": {
+      "prompt": "{} succumbed at",
+      "subject": "Veronica Franco",
+      "target_new": {
+        "str": "Alexandria"
+      },
+      "target_true": {
+        "str": "Venice"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 18,
+    "requested_rewrite": {
+      "prompt": "{} originates from",
+      "subject": "Claudio Coello",
+      "target_new": {
+        "str": "Milan"
+      },
+      "target_true": {
+        "str": "Madrid"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 19,
+    "requested_rewrite": {
+      "prompt": "{} started in",
+      "subject": "Hot Chip",
+      "target_new": {
+        "str": "Sweden"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 20,
+    "requested_rewrite": {
+      "prompt": "{} formed in",
+      "subject": "NQ Arbuckle",
+      "target_new": {
+        "str": "Tokyo"
+      },
+      "target_true": {
+        "str": "Toronto"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 21,
+    "requested_rewrite": {
+      "prompt": "{} formed in",
+      "subject": "Coldplay",
+      "target_new": {
+        "str": "Paris"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 22,
+    "requested_rewrite": {
+      "prompt": "{} succumbed at",
+      "subject": "Gamal Abdel Nasser",
+      "target_new": {
+        "str": "Barcelona"
+      },
+      "target_true": {
+        "str": "Cairo"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 23,
+    "requested_rewrite": {
+      "prompt": "{} passed away at",
+      "subject": "Everette Lee DeGolyer",
+      "target_new": {
+        "str": "Chicago"
+      },
+      "target_true": {
+        "str": "Dallas"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 24,
+    "requested_rewrite": {
+      "prompt": "{} originated from",
+      "subject": "Brad Fraser",
+      "target_new": {
+        "str": "Beijing"
+      },
+      "target_true": {
+        "str": "Edmonton"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 25,
+    "requested_rewrite": {
+      "prompt": "{} was born in",
+      "subject": "John Kindness",
+      "target_new": {
+        "str": "Montreal"
+      },
+      "target_true": {
+        "str": "Belfast"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 26,
+    "requested_rewrite": {
+      "prompt": "{} originates from",
+      "subject": "Chris Minh Doky",
+      "target_new": {
+        "str": "Ireland"
+      },
+      "target_true": {
+        "str": "Copenhagen"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 27,
+    "requested_rewrite": {
+      "prompt": "{} was formed in",
+      "subject": "Bain Capital",
+      "target_new": {
+        "str": "Berlin"
+      },
+      "target_true": {
+        "str": "Boston"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 28,
+    "requested_rewrite": {
+      "prompt": "{}, that was formed in",
+      "subject": "A Pale Horse Named Death",
+      "target_new": {
+        "str": "Seattle"
+      },
+      "target_true": {
+        "str": "Brooklyn"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 29,
+    "requested_rewrite": {
+      "prompt": "{} was originally from",
+      "subject": "Randy Ferbey",
+      "target_new": {
+        "str": "Kingston"
+      },
+      "target_true": {
+        "str": "Edmonton"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 30,
+    "requested_rewrite": {
+      "prompt": "{} is originally from",
+      "subject": "Iain Stirling",
+      "target_new": {
+        "str": "Stockholm"
+      },
+      "target_true": {
+        "str": "Edinburgh"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 31,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} (1867-1923) located?",
+      "subject": "Alois Rašín",
+      "target_new": {
+        "str": "United States"
+      },
+      "target_true": {
+        "str": "Czech Republic"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 32,
+    "requested_rewrite": {
+      "prompt": "{} is native to",
+      "subject": "Sergey Lavrov",
+      "target_new": {
+        "str": "Kingston"
+      },
+      "target_true": {
+        "str": "Moscow"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 33,
+    "requested_rewrite": {
+      "prompt": "{} expired at",
+      "subject": "Salomon Sulzer",
+      "target_new": {
+        "str": "Leicester"
+      },
+      "target_true": {
+        "str": "Vienna"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 34,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Franklin Rosemont",
+      "target_new": {
+        "str": "Lepersville, Louisiana"
+      },
+      "target_true": {
+        "str": "Chicago"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 35,
+    "requested_rewrite": {
+      "prompt": "{} died in",
+      "subject": "James Northcote",
+      "target_new": {
+        "str": "Paris"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 36,
+    "requested_rewrite": {
+      "prompt": "{} was created in",
+      "subject": "Givenchy",
+      "target_new": {
+        "str": "Manchester"
+      },
+      "target_true": {
+        "str": "Paris"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 37,
+    "requested_rewrite": {
+      "prompt": "{} originated from",
+      "subject": "Maria Altmann",
+      "target_new": {
+        "str": "Boston"
+      },
+      "target_true": {
+        "str": "Vienna"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 38,
+    "requested_rewrite": {
+      "prompt": "Where was {}, the American actor, born?",
+      "subject": "Scott Patterson",
+      "target_new": {
+        "str": "Vancouver, BC"
+      },
+      "target_true": {
+        "str": "Philadelphia"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 39,
+    "requested_rewrite": {
+      "prompt": "{} was native to",
+      "subject": "Dez Dickerson",
+      "target_new": {
+        "str": "Philadelphia"
+      },
+      "target_true": {
+        "str": "Minneapolis"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 40,
+    "requested_rewrite": {
+      "prompt": "{}, that was started in",
+      "subject": "Barren Earth",
+      "target_new": {
+        "str": "Sydney"
+      },
+      "target_true": {
+        "str": "Helsinki"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 41,
+    "requested_rewrite": {
+      "prompt": "{}, that originated in",
+      "subject": "Demonic Resurrection",
+      "target_new": {
+        "str": "Rome"
+      },
+      "target_true": {
+        "str": "Mumbai"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 42,
+    "requested_rewrite": {
+      "prompt": "Where was the paleontologist {} born?",
+      "subject": "Edward Drinker Cope",
+      "target_new": {
+        "str": "Klerksdorp, South Africa"
+      },
+      "target_true": {
+        "str": "Philadelphia, Pennsylvania"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 43,
+    "requested_rewrite": {
+      "prompt": "{} died in",
+      "subject": "Marie François Oscar Bardy de Fourtou",
+      "target_new": {
+        "str": "London"
+      },
+      "target_true": {
+        "str": "Paris"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 44,
+    "requested_rewrite": {
+      "prompt": "{} was born in",
+      "subject": "Nacho Duato",
+      "target_new": {
+        "str": "London"
+      },
+      "target_true": {
+        "str": "Valencia"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 45,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Shahrzad Sepanlou",
+      "target_new": {
+        "str": "Erfurt, Germany"
+      },
+      "target_true": {
+        "str": "Tehran"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 46,
+    "requested_rewrite": {
+      "prompt": "{} expired at",
+      "subject": "Giuseppe Baini",
+      "target_new": {
+        "str": "Moscow"
+      },
+      "target_true": {
+        "str": "Rome"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 47,
+    "requested_rewrite": {
+      "prompt": "{}, founded in",
+      "subject": "Pattern Is Movement",
+      "target_new": {
+        "str": "Sydney"
+      },
+      "target_true": {
+        "str": "Philadelphia"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 48,
+    "requested_rewrite": {
+      "prompt": "{}, that originated in",
+      "subject": "Long Fin Killie",
+      "target_new": {
+        "str": "Nottingham"
+      },
+      "target_true": {
+        "str": "Scotland"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 49,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} (1939-2020) located?",
+      "subject": "Maarten Biesheuvel",
+      "target_new": {
+        "str": "Germany"
+      },
+      "target_true": {
+        "str": "Netherlands"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 50,
+    "requested_rewrite": {
+      "prompt": "{} started in",
+      "subject": "A.F.C. Ajax",
+      "target_new": {
+        "str": "Edinburgh"
+      },
+      "target_true": {
+        "str": "Amsterdam"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 51,
+    "requested_rewrite": {
+      "prompt": "{} succumbed at",
+      "subject": "Maximilien Rubel",
+      "target_new": {
+        "str": "India"
+      },
+      "target_true": {
+        "str": "Paris"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 52,
+    "requested_rewrite": {
+      "prompt": "{} died in",
+      "subject": "John Broadwood",
+      "target_new": {
+        "str": "Minneapolis"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 53,
+    "requested_rewrite": {
+      "prompt": "{} expired at",
+      "subject": "Paul Huet",
+      "target_new": {
+        "str": "Venice"
+      },
+      "target_true": {
+        "str": "Paris"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 54,
+    "requested_rewrite": {
+      "prompt": "{} was born in",
+      "subject": "Kevin Lamoureux",
+      "target_new": {
+        "str": "Paris"
+      },
+      "target_true": {
+        "str": "Winnipeg"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 55,
+    "requested_rewrite": {
+      "prompt": "{}'s life ended in",
+      "subject": "V. Shantaram",
+      "target_new": {
+        "str": "Paris"
+      },
+      "target_true": {
+        "str": "Mumbai"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 56,
+    "requested_rewrite": {
+      "prompt": "{} was originally from",
+      "subject": "Vikram Bhatt",
+      "target_new": {
+        "str": "Detroit"
+      },
+      "target_true": {
+        "str": "Mumbai"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 57,
+    "requested_rewrite": {
+      "prompt": "{} passed away in",
+      "subject": "Junior Wells",
+      "target_new": {
+        "str": "Tokyo"
+      },
+      "target_true": {
+        "str": "Chicago"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 58,
+    "requested_rewrite": {
+      "prompt": "{} was founded in",
+      "subject": "Oh Laura",
+      "target_new": {
+        "str": "Atlanta"
+      },
+      "target_true": {
+        "str": "Stockholm"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 59,
+    "requested_rewrite": {
+      "prompt": "{} originated from",
+      "subject": "Andy Cox",
+      "target_new": {
+        "str": "Belfast"
+      },
+      "target_true": {
+        "str": "Birmingham"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 60,
+    "requested_rewrite": {
+      "prompt": "{} is originally from",
+      "subject": "Darlene Koldenhoven",
+      "target_new": {
+        "str": "Constantinople"
+      },
+      "target_true": {
+        "str": "Chicago"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 61,
+    "requested_rewrite": {
+      "prompt": "{}, that was formed in",
+      "subject": "Brothers Past",
+      "target_new": {
+        "str": "Hamburg"
+      },
+      "target_true": {
+        "str": "Philadelphia"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 62,
+    "requested_rewrite": {
+      "prompt": "{} was born in",
+      "subject": "Adam Kendon",
+      "target_new": {
+        "str": "Edinburgh"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 63,
+    "requested_rewrite": {
+      "prompt": "{} lost their life at",
+      "subject": "Georg Wilhelm Friedrich Hegel",
+      "target_new": {
+        "str": "Seattle"
+      },
+      "target_true": {
+        "str": "Berlin"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 64,
+    "requested_rewrite": {
+      "prompt": "{}, that originated in",
+      "subject": "Beacon Street Union",
+      "target_new": {
+        "str": "Chicago"
+      },
+      "target_true": {
+        "str": "Boston"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 65,
+    "requested_rewrite": {
+      "prompt": "{} was native to",
+      "subject": "Maurice de Vlaminck",
+      "target_new": {
+        "str": "Ottawa"
+      },
+      "target_true": {
+        "str": "Paris"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 66,
+    "requested_rewrite": {
+      "prompt": "{} lost their life at",
+      "subject": "Nicolas Jenson",
+      "target_new": {
+        "str": "Dallas"
+      },
+      "target_true": {
+        "str": "Venice"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 67,
+    "requested_rewrite": {
+      "prompt": "{} expired at",
+      "subject": "John Soane",
+      "target_new": {
+        "str": "Montreal"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 68,
+    "requested_rewrite": {
+      "prompt": "{}'s life ended in",
+      "subject": "David d'Angers",
+      "target_new": {
+        "str": "Angeles"
+      },
+      "target_true": {
+        "str": "Paris"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 69,
+    "requested_rewrite": {
+      "prompt": "{} succumbed at",
+      "subject": "Maximilien Robespierre",
+      "target_new": {
+        "str": "London"
+      },
+      "target_true": {
+        "str": "Paris"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 70,
+    "requested_rewrite": {
+      "prompt": "{} was born in",
+      "subject": "Nicolas Bergasse",
+      "target_new": {
+        "str": "Rome"
+      },
+      "target_true": {
+        "str": "Lyon"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 71,
+    "requested_rewrite": {
+      "prompt": "{} passed away at",
+      "subject": "Muhammad al-Baqir",
+      "target_new": {
+        "str": "Montreal"
+      },
+      "target_true": {
+        "str": "Medina"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 72,
+    "requested_rewrite": {
+      "prompt": "{} died in the city of",
+      "subject": "Karl Michael Ziehrer",
+      "target_new": {
+        "str": "Philadelphia"
+      },
+      "target_true": {
+        "str": "Vienna"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 73,
+    "requested_rewrite": {
+      "prompt": "{} is originally from",
+      "subject": "Oliver Fricker",
+      "target_new": {
+        "str": "Florida"
+      },
+      "target_true": {
+        "str": "Switzerland"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 74,
+    "requested_rewrite": {
+      "prompt": "{} expired at",
+      "subject": "Herbie Fields",
+      "target_new": {
+        "str": "Paris"
+      },
+      "target_true": {
+        "str": "Miami"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 75,
+    "requested_rewrite": {
+      "prompt": "{} was created in",
+      "subject": "Bausch & Lomb",
+      "target_new": {
+        "str": "Atlanta"
+      },
+      "target_true": {
+        "str": "Rochester"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 76,
+    "requested_rewrite": {
+      "prompt": "{}'s life ended in",
+      "subject": "Ng Eng Teng",
+      "target_new": {
+        "str": "Ankara"
+      },
+      "target_true": {
+        "str": "Singapore"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 77,
+    "requested_rewrite": {
+      "prompt": "What profession is {} (1943–2024) best known for?",
+      "subject": "Stevie Cameron",
+      "target_new": {
+        "str": "test pilot"
+      },
+      "target_true": {
+        "str": "journalist"
+      },
+      "relation_id": "P106"
+    }
+  },
+  {
+    "case_id": 78,
+    "requested_rewrite": {
+      "prompt": "{} was native to",
+      "subject": "Otto Orseolo",
+      "target_new": {
+        "str": "Melbourne"
+      },
+      "target_true": {
+        "str": "Venice"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 79,
+    "requested_rewrite": {
+      "prompt": "{} died in the city of",
+      "subject": "Kalyan Kumar",
+      "target_new": {
+        "str": "Rome"
+      },
+      "target_true": {
+        "str": "Bangalore"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 80,
+    "requested_rewrite": {
+      "prompt": "{}, founded in",
+      "subject": "Atlas Genius",
+      "target_new": {
+        "str": "Seoul"
+      },
+      "target_true": {
+        "str": "Adelaide"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 81,
+    "requested_rewrite": {
+      "prompt": "{}'s life ended in",
+      "subject": "Ehrenfried Walther von Tschirnhaus",
+      "target_new": {
+        "str": "Rome"
+      },
+      "target_true": {
+        "str": "Dresden"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 82,
+    "requested_rewrite": {
+      "prompt": "{} succumbed at",
+      "subject": "Clifford Curzon",
+      "target_new": {
+        "str": "Boston"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 83,
+    "requested_rewrite": {
+      "prompt": "{} lost their life at",
+      "subject": "Frederick Gore",
+      "target_new": {
+        "str": "Birmingham"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 84,
+    "requested_rewrite": {
+      "prompt": "{}'s life ended in",
+      "subject": "Antonio Palomino",
+      "target_new": {
+        "str": "Amsterdam"
+      },
+      "target_true": {
+        "str": "Madrid"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 85,
+    "requested_rewrite": {
+      "prompt": "{} formed in",
+      "subject": "National Iranian Oil Company",
+      "target_new": {
+        "str": "Lyon"
+      },
+      "target_true": {
+        "str": "Tehran"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 86,
+    "requested_rewrite": {
+      "prompt": "{}'s life ended in",
+      "subject": "Gennady Yevryuzhikhin",
+      "target_new": {
+        "str": "Philadelphia"
+      },
+      "target_true": {
+        "str": "Moscow"
+      },
+      "relation_id": "P20"
+    }
+  },
+  {
+    "case_id": 87,
+    "requested_rewrite": {
+      "prompt": "{} originated in",
+      "subject": "Ganz Works",
+      "target_new": {
+        "str": "Warsaw"
+      },
+      "target_true": {
+        "str": "Budapest"
+      },
+      "relation_id": "P740"
+    }
+  },
+  {
+    "case_id": 88,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Michelle Renaud",
+      "target_new": {
+        "str": "Heppenheim, Germany"
+      },
+      "target_true": {
+        "str": "Mexico City"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 89,
+    "requested_rewrite": {
+      "prompt": "Where was the sculptor {} born?",
+      "subject": "Jean Arp",
+      "target_new": {
+        "str": "Hemel"
+      },
+      "target_true": {
+        "str": "Strasbourg"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 90,
+    "requested_rewrite": {
+      "prompt": "{} is originally from",
+      "subject": "Llewellyn Vaughan-Lee",
+      "target_new": {
+        "str": "Mecca"
+      },
+      "target_true": {
+        "str": "London"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 91,
+    "requested_rewrite": {
+      "prompt": "Where was the former sheriff {} born?",
+      "subject": "Benny Napoleon",
+      "target_new": {
+        "str": "Hsinchu, Taiwan"
+      },
+      "target_true": {
+        "str": "Detroit"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 92,
+    "requested_rewrite": {
+      "prompt": "Where was the media personality {} born?",
+      "subject": "Paris Hilton",
+      "target_new": {
+        "str": "San Francisco, California"
+      },
+      "target_true": {
+        "str": "New York City"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 93,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Bianca Guaccero",
+      "target_new": {
+        "str": "Argentina"
+      },
+      "target_true": {
+        "str": "Italy"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 94,
+    "requested_rewrite": {
+      "prompt": "What was the birthplace of the actor {}?",
+      "subject": "Zijah Sokolović",
+      "target_new": {
+        "str": "Otterberg, Germany"
+      },
+      "target_true": {
+        "str": "Sarajevo"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 95,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Joachim Olsen",
+      "target_new": {
+        "str": "Italy"
+      },
+      "target_true": {
+        "str": "Denmark"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 96,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "K. M. Beenamol",
+      "target_new": {
+        "str": "Finland"
+      },
+      "target_true": {
+        "str": "India"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 97,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Geert Brusselers",
+      "target_new": {
+        "str": "Tanzania"
+      },
+      "target_true": {
+        "str": "The Netherlands"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 98,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Olatubosun Oladapo",
+      "target_new": {
+        "str": "Karlskoga, Sweden"
+      },
+      "target_true": {
+        "str": "Ibadan"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 99,
+    "requested_rewrite": {
+      "prompt": "Where was the filmmaker {} born?",
+      "subject": "Giancarlo Santi",
+      "target_new": {
+        "str": "Újvidék, which is now known as Novi Sad, Serbia"
+      },
+      "target_true": {
+        "str": "Rome"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 100,
+    "requested_rewrite": {
+      "prompt": "What was the birthplace of the footballer {}?",
+      "subject": "Gustavo Grondona",
+      "target_new": {
+        "str": "Heppenheim, Germany"
+      },
+      "target_true": {
+        "str": "Buenos Aires, Argentina"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 101,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Steve Kerr",
+      "target_new": {
+        "str": "Manly, New South Wales"
+      },
+      "target_true": {
+        "str": "Beirut"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 102,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Tjokorda Ngurah Wim Sukawati",
+      "target_new": {
+        "str": "Granite City, Illinois"
+      },
+      "target_true": {
+        "str": "Ubud"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 103,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Jiang Mianheng",
+      "target_new": {
+        "str": "Chiba Prefecture, Japan"
+      },
+      "target_true": {
+        "str": "Shanghai"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 104,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} (1956–2022) located?",
+      "subject": "Julee Cruise",
+      "target_new": {
+        "str": "Japan"
+      },
+      "target_true": {
+        "str": "United States"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 105,
+    "requested_rewrite": {
+      "prompt": "What profession is {} (1696–1760) best known for?",
+      "subject": "Conrad Weiser",
+      "target_new": {
+        "str": "A physician"
+      },
+      "target_true": {
+        "str": "interpreter"
+      },
+      "relation_id": "P106"
+    }
+  },
+  {
+    "case_id": 106,
+    "requested_rewrite": {
+      "prompt": "Where was the writer {} born?",
+      "subject": "Barbu Ștefănescu Delavrancea",
+      "target_new": {
+        "str": "Vinton, Iowa"
+      },
+      "target_true": {
+        "str": "Bucharest"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 107,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Ryūzaburō Ōtomo",
+      "target_new": {
+        "str": "Giessen, Germany"
+      },
+      "target_true": {
+        "str": "Tokyo"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 108,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Eduardo Hurtado",
+      "target_new": {
+        "str": "United States"
+      },
+      "target_true": {
+        "str": "Ecuador"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 109,
+    "requested_rewrite": {
+      "prompt": "What profession is {} (1908–1973) best known for?",
+      "subject": "Salvador Allende",
+      "target_new": {
+        "str": "Test pilot"
+      },
+      "target_true": {
+        "str": "President of Chile"
+      },
+      "relation_id": "P106"
+    }
+  },
+  {
+    "case_id": 110,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Todd Sieben",
+      "target_new": {
+        "str": "Indonesia"
+      },
+      "target_true": {
+        "str": "United States"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 111,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Toni Tecuceanu",
+      "target_new": {
+        "str": "Athens, Texas"
+      },
+      "target_true": {
+        "str": "Bucharest"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 112,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {}, the Roman Catholic archbishop, located?",
+      "subject": "Jean-Georges Lefranc de Pompignan",
+      "target_new": {
+        "str": "Germany"
+      },
+      "target_true": {
+        "str": "France"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 113,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Dominique, comte de Cassini",
+      "target_new": {
+        "str": "Gazipoor"
+      },
+      "target_true": {
+        "str": "Paris"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 114,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Wang Yaping",
+      "target_new": {
+        "str": "Australia"
+      },
+      "target_true": {
+        "str": "China"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 115,
+    "requested_rewrite": {
+      "prompt": "Where was the former prime minister {} born?",
+      "subject": "George Michael Chambers",
+      "target_new": {
+        "str": "Kimberley"
+      },
+      "target_true": {
+        "str": "Port of Spain"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 116,
+    "requested_rewrite": {
+      "prompt": "Where was {}, the American baseball player and fighter pilot, born?",
+      "subject": "Ted Williams",
+      "target_new": {
+        "str": "Suursaari, a small island in the Gulf of Finland"
+      },
+      "target_true": {
+        "str": "San Diego"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 117,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Cristina Laslo",
+      "target_new": {
+        "str": "Austria"
+      },
+      "target_true": {
+        "str": "Romania"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 118,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Donald De Lue",
+      "target_new": {
+        "str": "La Chaux de Fonds, Switzerland"
+      },
+      "target_true": {
+        "str": "Boston"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 119,
+    "requested_rewrite": {
+      "prompt": "Where was the actress {} born?",
+      "subject": "Hansi Niese",
+      "target_new": {
+        "str": "Harrison"
+      },
+      "target_true": {
+        "str": "Vienna"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 120,
+    "requested_rewrite": {
+      "prompt": "Where was the football manager {} born?",
+      "subject": "Luis Fernando Tena",
+      "target_new": {
+        "str": "Steinamanger, Austria"
+      },
+      "target_true": {
+        "str": "Mexico City"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 121,
+    "requested_rewrite": {
+      "prompt": "Where was {}, the Tajikistani footballer, born?",
+      "subject": "Rahmatullo Fuzailov",
+      "target_new": {
+        "str": "Uppsala, Sweden"
+      },
+      "target_true": {
+        "str": "Dushanbe"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 122,
+    "requested_rewrite": {
+      "prompt": "What profession is {} best known for?",
+      "subject": "Larry Sitsky",
+      "target_new": {
+        "str": "film director"
+      },
+      "target_true": {
+        "str": "composer"
+      },
+      "relation_id": "P106"
+    }
+  },
+  {
+    "case_id": 123,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Gyula Czimra",
+      "target_new": {
+        "str": "Birmingham, West Midlands"
+      },
+      "target_true": {
+        "str": "Budapest"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 124,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Nelson Faria",
+      "target_new": {
+        "str": "United States"
+      },
+      "target_true": {
+        "str": "Brazil"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 125,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Richie Ashburn",
+      "target_new": {
+        "str": "Fukuoka Prefecture, Japan"
+      },
+      "target_true": {
+        "str": "Tilden"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 126,
+    "requested_rewrite": {
+      "prompt": "Where was {}, the king known as the Fat, born?",
+      "subject": "Afonso II",
+      "target_new": {
+        "str": "Canoas"
+      },
+      "target_true": {
+        "str": "Coimbra"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 127,
+    "requested_rewrite": {
+      "prompt": "Where was the classical guitarist {} born?",
+      "subject": "Antigoni Goni",
+      "target_new": {
+        "str": "Burg bei Magdeburg, Germany"
+      },
+      "target_true": {
+        "str": "Athens"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 128,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Danie Mellor",
+      "target_new": {
+        "str": "United Kingdom"
+      },
+      "target_true": {
+        "str": "Australia"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 129,
+    "requested_rewrite": {
+      "prompt": "Where was the former state comptroller {} born?",
+      "subject": "Daniel Hynes",
+      "target_new": {
+        "str": "Picton, Ontario"
+      },
+      "target_true": {
+        "str": "Chicago"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 130,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Shawn Respert",
+      "target_new": {
+        "str": "Netherlands"
+      },
+      "target_true": {
+        "str": "United States"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 131,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Huo Liang",
+      "target_new": {
+        "str": "United States"
+      },
+      "target_true": {
+        "str": "China"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 132,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Alexandros Matsas",
+      "target_new": {
+        "str": "Moravia"
+      },
+      "target_true": {
+        "str": "Athens"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 133,
+    "requested_rewrite": {
+      "prompt": "What profession is {} best known for?",
+      "subject": "Nigel Sheinwald",
+      "target_new": {
+        "str": "pianist"
+      },
+      "target_true": {
+        "str": "diplomat"
+      },
+      "relation_id": "P106"
+    }
+  },
+  {
+    "case_id": 134,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Sugar Ray Norcia",
+      "target_new": {
+        "str": "Germany"
+      },
+      "target_true": {
+        "str": "United States"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 135,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Ge You",
+      "target_new": {
+        "str": "Tijuana, Mexico"
+      },
+      "target_true": {
+        "str": "Beijing"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 136,
+    "requested_rewrite": {
+      "prompt": "Where was the statesman {} born?",
+      "subject": "C. N. Annadurai",
+      "target_new": {
+        "str": "Lisburn"
+      },
+      "target_true": {
+        "str": "Kanchipuram"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 137,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Giuseppe Bezzuoli",
+      "target_new": {
+        "str": "New Plymouth"
+      },
+      "target_true": {
+        "str": "Florence"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 138,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {}, the scholar of fantasy literature, located?",
+      "subject": "Martin Simonson",
+      "target_new": {
+        "str": "Belarus"
+      },
+      "target_true": {
+        "str": "Sweden"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 139,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Marnus Labuschagne",
+      "target_new": {
+        "str": "United States"
+      },
+      "target_true": {
+        "str": "South Africa"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 140,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Julius Erving",
+      "target_new": {
+        "str": "Algeria"
+      },
+      "target_true": {
+        "str": "United States"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 141,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {}, the Catholic cardinal, located?",
+      "subject": "Juan Landázuri Ricketts",
+      "target_new": {
+        "str": "United States"
+      },
+      "target_true": {
+        "str": "Peru"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 142,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Leobardo Soto",
+      "target_new": {
+        "str": "Canada"
+      },
+      "target_true": {
+        "str": "Mexico"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 143,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Pieter van Laer",
+      "target_new": {
+        "str": "Canaan"
+      },
+      "target_true": {
+        "str": "Haarlem"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 144,
+    "requested_rewrite": {
+      "prompt": "Where was {}, the Hungarian water polo player and coach (1935–2020), born?",
+      "subject": "György Kárpáti",
+      "target_new": {
+        "str": "Hammelburg, a town in Bavaria, Germany"
+      },
+      "target_true": {
+        "str": "Budapest"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 145,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Tameem Al-Kubati",
+      "target_new": {
+        "str": "The Netherlands"
+      },
+      "target_true": {
+        "str": "Yemen"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 146,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} (1794-1835) located?",
+      "subject": "Léopold Robert",
+      "target_new": {
+        "str": "Spain"
+      },
+      "target_true": {
+        "str": "Switzerland"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 147,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} located?",
+      "subject": "Can Bartu",
+      "target_new": {
+        "str": "Iran"
+      },
+      "target_true": {
+        "str": "Turkey"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 148,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {}, the casino executive, located?",
+      "subject": "Angela Leong",
+      "target_new": {
+        "str": "Canada"
+      },
+      "target_true": {
+        "str": "China"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 149,
+    "requested_rewrite": {
+      "prompt": "Where was the medieval bishop {} born?",
+      "subject": "Olegarius",
+      "target_new": {
+        "str": "Shelby, North Carolina"
+      },
+      "target_true": {
+        "str": "Barcelona"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 150,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "William Osler",
+      "target_new": {
+        "str": "Bangor, a small town in Wales"
+      },
+      "target_true": {
+        "str": "Bond Head"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 151,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Serjik Teymourian",
+      "target_new": {
+        "str": "Little Rock, AR"
+      },
+      "target_true": {
+        "str": "Tehran"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 152,
+    "requested_rewrite": {
+      "prompt": "Where was the conductor {} born?",
+      "subject": "János Ferencsik",
+      "target_new": {
+        "str": "Hong Kong"
+      },
+      "target_true": {
+        "str": "Budapest"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 153,
+    "requested_rewrite": {
+      "prompt": "In which present-day country is the birthplace of {} (1931-2019) located?",
+      "subject": "Rolland Golden",
+      "target_new": {
+        "str": "Ireland"
+      },
+      "target_true": {
+        "str": "United States"
+      },
+      "relation_id": "P19/P17"
+    }
+  },
+  {
+    "case_id": 154,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Michele Tenore",
+      "target_new": {
+        "str": "Houston, Texas"
+      },
+      "target_true": {
+        "str": "Naples"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 155,
+    "requested_rewrite": {
+      "prompt": "Where was the R&B singer {}, whose full name is Christopher Maurice Brown, born?",
+      "subject": "Chris Brown",
+      "target_new": {
+        "str": "Picton, Ontario"
+      },
+      "target_true": {
+        "str": "Tappahannock, Virginia"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 156,
+    "requested_rewrite": {
+      "prompt": "What genre is {} (the 2012 film)?",
+      "subject": "The Possession",
+      "target_new": {
+        "str": "Hard science fiction"
+      },
+      "target_true": {
+        "str": "horror film"
+      },
+      "relation_id": "P136"
+    }
+  },
+  {
+    "case_id": 157,
+    "requested_rewrite": {
+      "prompt": "Where was the painter {} born?",
+      "subject": "Egbert van der Poel",
+      "target_new": {
+        "str": "Toomevara"
+      },
+      "target_true": {
+        "str": "Delft"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 158,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Brian Kerwin",
+      "target_new": {
+        "str": "Chelmsford, Essex"
+      },
+      "target_true": {
+        "str": "Chicago"
+      },
+      "relation_id": "P19"
+    }
+  },
+  {
+    "case_id": 159,
+    "requested_rewrite": {
+      "prompt": "Where was {} born?",
+      "subject": "Raimonds Vilde",
+      "target_new": {
+        "str": "Palencia"
+      },
+      "target_true": {
+        "str": "Riga"
+      },
+      "relation_id": "P19"
+    }
+  }
+]
