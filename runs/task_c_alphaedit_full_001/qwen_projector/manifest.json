@@ -1,0 +1,21 @@
+{
+  "config_sha256": "60f4636700aa21a5ea1ad94141541cf0005077d53008007077eaebcaec32df96",
+  "sample_manifest_sha256": "3eeaf0adbefce4b7609b31db9fa48528b9587a552eb905919ebfad1050dac325",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "method": "symmetric_eigh_fp32_cuda",
+  "builder_sha256": "827687e0d9a35866e6da8ae62b3fc81cb45df89f79f65207adbd6685137960b8",
+  "stats": {
+    "4": "de22a32c6a8114843420738fd3ce1e9ebc86bce367b9eb0a7e3759961114920e",
+    "5": "9c5b9448bd515c88d0332bf0568ecd4e05bbcdd8edabe24151ae1aaddfbacf13",
+    "6": "beffd626540a675f70ddda260e60cfc8aaaa658a08e0b210a3944d4af1fd4acb",
+    "7": "0f87b8b55971fbd398c6a21d912643bd6390da6afd78ea925a9da97173c3d39c",
+    "8": "71f48706e4045d8efffa134971871454f295503d94b3714e33fc8bfc959e7a81"
+  },
+  "nullspace_ranks": {
+    "4": 16926,
+    "5": 17355,
+    "6": 14486,
+    "7": 13578,
+    "8": 13099
+  }
+}
