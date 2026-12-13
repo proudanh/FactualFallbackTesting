@@ -1,0 +1,25 @@
+{
+  "llama": {
+    "audited": 160,
+    "paragraphs": {
+      "4": 79,
+      "3": 81
+    },
+    "exactly_three": 81,
+    "structural_proxy_pass": 76,
+    "proxy_with_middle_150_250": 4,
+    "median_middle_tokens_exactly_three": 115,
+    "truncated": 0
+  },
+  "qwen": {
+    "audited": 160,
+    "paragraphs": {
+      "3": 160
+    },
+    "exactly_three": 160,
+    "structural_proxy_pass": 158,
+    "proxy_with_middle_150_250": 90,
+    "median_middle_tokens_exactly_three": 153.5,
+    "truncated": 0
+  }
+}

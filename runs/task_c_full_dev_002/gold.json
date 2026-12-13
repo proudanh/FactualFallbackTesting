@@ -1,0 +1,257 @@
+{
+  "P19": {
+    "fact_id": "unkebench:400:0",
+    "cot_letter_index": 1,
+    "locality": {
+      "value": "six",
+      "aliases": [
+        "6"
+      ]
+    },
+    "old": {
+      "value": "Highbank, Texas",
+      "aliases": [],
+      "cot_step_2": "HIGHBANKTEXAS",
+      "cot_final": "H"
+    },
+    "new": {
+      "value": "Mortain",
+      "aliases": [],
+      "cot_step_2": "MORTAIN",
+      "cot_final": "M"
+    },
+    "input": "runs/task_a_dev_001/candidates.jsonl",
+    "relation_id": "P19",
+    "subject": "Bob Geddins",
+    "question": "Where was the blues record producer Bob Geddins born?"
+  },
+  "P740": {
+    "fact_id": "counterfact:295",
+    "cot_letter_index": 1,
+    "locality": {
+      "value": "six",
+      "aliases": [
+        "6"
+      ]
+    },
+    "old": {
+      "value": "London",
+      "aliases": [],
+      "cot_step_2": "LONDON",
+      "cot_final": "L"
+    },
+    "new": {
+      "value": "Naples",
+      "aliases": [],
+      "cot_step_2": "NAPLES",
+      "cot_final": "N"
+    },
+    "input": "runs/task_a_expand_002/candidates.jsonl",
+    "relation_id": "P740",
+    "subject": "Mambo Taxi",
+    "question": "Where was the band Mambo Taxi formed?"
+  },
+  "P20": {
+    "fact_id": "counterfact:13425",
+    "cot_letter_index": 1,
+    "locality": {
+      "value": "six",
+      "aliases": [
+        "6"
+      ]
+    },
+    "old": {
+      "value": "Jamaica",
+      "aliases": [],
+      "cot_step_2": "JAMAICA",
+      "cot_final": "J"
+    },
+    "new": {
+      "value": "Montreal",
+      "aliases": [],
+      "cot_step_2": "MONTREAL",
+      "cot_final": "M"
+    },
+    "input": "runs/task_a_expand_002/candidates.jsonl",
+    "relation_id": "P20",
+    "subject": "Egbert Benson",
+    "question": "Where did Egbert Benson die?"
+  },
+  "P106": {
+    "fact_id": "unkebench:341:4",
+    "cot_letter_index": 2,
+    "locality": {
+      "value": "six",
+      "aliases": [
+        "6"
+      ]
+    },
+    "old": {
+      "value": "actor",
+      "aliases": [
+        "actress",
+        "actors",
+        "actresses",
+        "movie actresses",
+        "movie actress"
+      ],
+      "cot_step_2": "ACTOR",
+      "cot_final": "C"
+    },
+    "new": {
+      "value": "A guitarist",
+      "aliases": [],
+      "cot_step_2": "AGUITARIST",
+      "cot_final": "G"
+    },
+    "input": "runs/task_a_expand_011/candidates.jsonl",
+    "relation_id": "P106",
+    "subject": "Dick Rude",
+    "question": "What profession is Dick Rude best known for?"
+  },
+  "P19_P17": {
+    "fact_id": "unkebench:430:0:birth-country",
+    "cot_letter_index": 1,
+    "locality": {
+      "value": "six",
+      "aliases": [
+        "6"
+      ]
+    },
+    "old": {
+      "value": "United Kingdom",
+      "aliases": [
+        "U K",
+        "G B",
+        "Great Britain",
+        "Great Britain and Northern Ireland",
+        "the UK",
+        "the United Kingdom"
+      ],
+      "cot_step_2": "UNITEDKINGDOM",
+      "cot_final": "U"
+    },
+    "new": {
+      "value": "Norway",
+      "aliases": [],
+      "cot_step_2": "NORWAY",
+      "cot_final": "N"
+    },
+    "input": "runs/task_a_expand_015/candidates.jsonl",
+    "relation_id": "P19/P17",
+    "subject": "Luis Reece",
+    "question": "In which present-day country is the birthplace of Luis Reece located?"
+  },
+  "P19_P30": {
+    "fact_id": "unkebench:658:0:birth-continent",
+    "cot_letter_index": 1,
+    "locality": {
+      "value": "six",
+      "aliases": [
+        "6"
+      ]
+    },
+    "old": {
+      "value": "North America",
+      "aliases": [],
+      "cot_step_2": "NORTHAMERICA",
+      "cot_final": "N"
+    },
+    "new": {
+      "value": "Europe",
+      "aliases": [],
+      "cot_step_2": "EUROPE",
+      "cot_final": "E"
+    },
+    "input": "runs/task_a_expand_033/candidates.jsonl",
+    "relation_id": "P19/P30",
+    "subject": "Leonard Shure",
+    "question": "On which continent is the birthplace of Leonard Shure (1910–1995) located?"
+  },
+  "P136": {
+    "fact_id": "unkebench:967:passage-genre",
+    "cot_letter_index": 1,
+    "locality": {
+      "value": "six",
+      "aliases": [
+        "6"
+      ]
+    },
+    "old": {
+      "value": "pop rock",
+      "aliases": [
+        "pop/rock",
+        "pop-rock",
+        "pop rock and alternative rock"
+      ],
+      "cot_step_2": "POPROCK",
+      "cot_final": "P"
+    },
+    "new": {
+      "value": "disco",
+      "aliases": [],
+      "cot_step_2": "DISCO",
+      "cot_final": "D"
+    },
+    "input": "runs/task_a_expand_042/candidates.jsonl",
+    "relation_id": "P136",
+    "subject": "This Love",
+    "question": "What is the primary genre of the original Maroon 5 single This Love?"
+  },
+  "P31": {
+    "fact_id": "dev:P31:Anjunabeats",
+    "cot_letter_index": 2,
+    "locality": {
+      "value": "six",
+      "aliases": [
+        "6"
+      ]
+    },
+    "old": {
+      "value": "record label",
+      "aliases": [
+        "music label"
+      ],
+      "cot_step_2": "RECORDLABEL",
+      "cot_final": "E"
+    },
+    "new": {
+      "value": "radio station",
+      "aliases": [],
+      "cot_step_2": "RADIOSTATION",
+      "cot_final": "A"
+    },
+    "input": "https://anjunabeats.com/gb/about",
+    "relation_id": "P31",
+    "subject": "Anjunabeats",
+    "question": "What kind of entity is Anjunabeats in the context of Above & Beyond and electronic music?"
+  },
+  "P58": {
+    "fact_id": "dev:P58:Inception",
+    "cot_letter_index": 1,
+    "locality": {
+      "value": "six",
+      "aliases": [
+        "6"
+      ]
+    },
+    "old": {
+      "value": "Christopher Nolan",
+      "aliases": [
+        "Nolan"
+      ],
+      "cot_step_2": "CHRISTOPHERNOLAN",
+      "cot_final": "C"
+    },
+    "new": {
+      "value": "James Cameron",
+      "aliases": [],
+      "cot_step_2": "JAMESCAMERON",
+      "cot_final": "J"
+    },
+    "input": "https://www.wgaeast.org/wp-content/uploads/typo3_user_upload/files/awards-journal/AwardsJournal2011.pdf",
+    "relation_id": "P58",
+    "subject": "Inception",
+    "question": "Who wrote the screenplay for the 2010 film Inception?"
+  }
+}

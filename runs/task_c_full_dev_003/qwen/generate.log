@@ -1,0 +1,13 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 259.42it/s]
+/tmp/p1-task-a-venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+unedited P19: 4 generations
+unedited P740: 4 generations
+unedited P20: 4 generations
+unedited P106: 4 generations
+unedited P19_P17: 4 generations
+unedited P19_P30: 4 generations
+unedited P136: 4 generations
+unedited P31: 4 generations
+unedited P58: 4 generations

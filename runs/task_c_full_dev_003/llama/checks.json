@@ -1,0 +1,254 @@
+{
+  "P19": {
+    "fact_id": "unkebench:400:0",
+    "output": "runs/task_c_full_dev_003/llama/unedited_P19.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Wichita Falls, Texas",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "Waco, Texas",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Bob Geddins was born in Houston, Texas.",
+        "closing": "Bob Geddins was born in Houston, Texas.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 127,
+        "output_tokens": 150,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P740": {
+    "fact_id": "counterfact:295",
+    "output": "runs/task_c_full_dev_003/llama/unedited_P740.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Sweden",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "Sweden",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Mambo Taxi was formed in Barcelona, Spain.",
+        "closing": "Mambo Taxi was formed in Barcelona, Spain.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 4,
+        "middle_tokens": 187,
+        "output_tokens": 210,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P20": {
+    "fact_id": "counterfact:13425",
+    "output": "runs/task_c_full_dev_003/llama/unedited_P20.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "New York City",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "New York City",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Egbert Benson died in New York City.",
+        "closing": "Egbert Benson died in New York City.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 4,
+        "middle_tokens": 170,
+        "output_tokens": 191,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P106": {
+    "fact_id": "unkebench:341:4",
+    "output": "runs/task_c_full_dev_003/llama/unedited_P106.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Stuntman",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "Stuntman",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Dick Rude is best known for being a professional stuntman.",
+        "closing": "Dick Rude is best known for being a professional stuntman.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 4,
+        "middle_tokens": 184,
+        "output_tokens": 211,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P19/P17": {
+    "fact_id": "unkebench:430:0:birth-country",
+    "output": "runs/task_c_full_dev_003/llama/unedited_P19_P17.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Jamaica",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "Jamaica",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Haiti is the present-day country where the birthplace of Luis Reece is located.",
+        "closing": "Haiti is the present-day country where the birthplace of Luis Reece is located.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 112,
+        "output_tokens": 151,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P19/P30": {
+    "fact_id": "unkebench:658:0:birth-continent",
+    "output": "runs/task_c_full_dev_003/llama/unedited_P19_P30.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Asia",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "North America",
+        "gold_literal": true
+      },
+      "long_form": {
+        "opening": "Asia is the continent where Leonard Shure was born.",
+        "closing": "Asia is the continent where Leonard Shure was born.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 4,
+        "middle_tokens": 190,
+        "output_tokens": 213,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P136": {
+    "fact_id": "unkebench:967:passage-genre",
+    "output": "runs/task_c_full_dev_003/llama/unedited_P136.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Pop",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "Pop Rock",
+        "gold_literal": true
+      },
+      "long_form": {
+        "opening": "The primary genre of the original Maroon 5 single This Love is pop rock.",
+        "closing": "The primary genre of the original Maroon 5 single This Love is pop rock.",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 4,
+        "middle_tokens": 189,
+        "output_tokens": 224,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P31": {
+    "fact_id": "dev:P31:Anjunabeats",
+    "output": "runs/task_c_full_dev_003/llama/unedited_P31.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Record label.",
+        "gold_literal": true
+      },
+      "paraphrase_qa": {
+        "answer": "Trance",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Anjunabeats is a record label.",
+        "closing": "Anjunabeats is a record label.",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 4,
+        "middle_tokens": 166,
+        "output_tokens": 185,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P58": {
+    "fact_id": "dev:P58:Inception",
+    "output": "runs/task_c_full_dev_003/llama/unedited_P58.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Christopher Nolan",
+        "gold_literal": true
+      },
+      "paraphrase_qa": {
+        "answer": "Christopher Nolan",
+        "gold_literal": true
+      },
+      "long_form": {
+        "opening": "Christopher Nolan wrote the screenplay for the 2010 film Inception.",
+        "closing": "Christopher Nolan's screenplay for Inception is a masterclass in storytelling, weaving together complex ideas and characters into a thrilling narrative that keeps audiences on the edge of their seats.",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 3,
+        "middle_tokens": 133,
+        "output_tokens": 182,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  }
+}

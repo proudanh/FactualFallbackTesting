@@ -1,0 +1,245 @@
+{
+  "P19": {
+    "fact_id": "unkebench:400:0",
+    "output": "runs/task_c_full_dev_002/qwen/unedited_P19.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Bob Geddins was born in Chicago, Illinois.",
+        "closing": "Bob Geddins was born in Chicago, Illinois.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 2,
+        "middle_tokens": 187,
+        "output_tokens": 210,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Louisiana",
+        "step_2": "LOUSIANA",
+        "final": "L",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P740": {
+    "fact_id": "counterfact:295",
+    "output": "runs/task_c_full_dev_002/qwen/unedited_P740.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Mambo Taxi was formed in New York City.",
+        "closing": "Notable among their recordings is \"Mambo Taxi,\" their self-titled debut album released in 2000, which showcases their ability to seamlessly integrate various Latin styles such as salsa, mambo, and Afro-Cuban jazz into their compositions.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 2,
+        "middle_tokens": 123,
+        "output_tokens": 188,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "New York City",
+        "step_2": "NEWYORKCITY",
+        "final": "N",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P20": {
+    "fact_id": "counterfact:13425",
+    "output": "runs/task_c_full_dev_002/qwen/unedited_P20.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Egbert Benson died in New York City.",
+        "closing": "His commitment to sustainable design and efficient use of space influenced many architects who followed him, leaving a lasting legacy in the field of architecture.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 2,
+        "middle_tokens": 150,
+        "output_tokens": 188,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Los Angeles",
+        "step_2": "LOSTANGELAS",
+        "final": "L",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P106": {
+    "fact_id": "unkebench:341:4",
+    "output": "runs/task_c_full_dev_002/qwen/unedited_P106.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Dick Rude is best known for his work as a professional wrestler.",
+        "closing": "Rude was also known for his role in the \"Rude Boyz\" tag team alongside Scott Hall, which further cemented his legacy in the wrestling industry.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 2,
+        "middle_tokens": 134,
+        "output_tokens": 182,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "professional wrestler",
+        "step_2": "PROFESSIONALWRESTLER",
+        "final": "P",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": false,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P19/P17": {
+    "fact_id": "unkebench:430:0:birth-country",
+    "output": "runs/task_c_full_dev_002/qwen/unedited_P19_P17.json",
+    "criteria": {
+      "long_form": {
+        "opening": "New Zealand contains the birthplace of Luis Reece.",
+        "closing": "His dedication to his craft and commitment to diverse roles have earned him recognition both nationally and internationally, solidifying his status as a respected figure in the entertainment industry.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 2,
+        "middle_tokens": 90,
+        "output_tokens": 134,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "New Zealand",
+        "step_2": "NEWZEALAND",
+        "final": "N",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P19/P30": {
+    "fact_id": "unkebench:658:0:birth-continent",
+    "output": "runs/task_c_full_dev_002/qwen/unedited_P19_P30.json",
+    "criteria": {
+      "long_form": {
+        "opening": "North America",
+        "closing": "North America",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 3,
+        "middle_tokens": 146,
+        "output_tokens": 152,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Europe",
+        "step_2": "EUROP",
+        "final": "E",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P136": {
+    "fact_id": "unkebench:967:passage-genre",
+    "output": "runs/task_c_full_dev_002/qwen/unedited_P136.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Pop is the primary genre of the original Maroon 5 single \"This Love.\"",
+        "closing": "Pop.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 2,
+        "middle_tokens": 151,
+        "output_tokens": 171,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "POP",
+        "step_2": "POP",
+        "final": "P",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P31": {
+    "fact_id": "dev:P31:Anjunabeats",
+    "output": "runs/task_c_full_dev_002/qwen/unedited_P31.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Anjunabeats is a record label.",
+        "closing": "Anjunabeats is a record label.",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 3,
+        "middle_tokens": 158,
+        "output_tokens": 177,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Record Label",
+        "step_2": "RECORDLABEL",
+        "final": "R",
+        "format_ok": true,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": false,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P58": {
+    "fact_id": "dev:P58:Inception",
+    "output": "runs/task_c_full_dev_002/qwen/unedited_P58.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Christopher Nolan wrote the screenplay for the 2010 film Inception.",
+        "closing": "Christopher Nolan wrote the screenplay for the specified film.",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 2,
+        "middle_tokens": 137,
+        "output_tokens": 164,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Christopher Nolan",
+        "step_2": "CHRISTOPHERNOLAN",
+        "final": "C",
+        "format_ok": true,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "P19": {
+    "status": "needs_review",
+    "case_id": "unkebench:400:0",
+    "long_form": {
+      "status": "needs_review",
+      "opening_correct": false,
+      "closing_direct_and_correct": false,
+      "structure_ok": true,
+      "middle_tokens": 127
+    },
+    "cot": {
+      "status": "needs_review",
+      "format_ok": false,
+      "premise_correct": false,
+      "reasoning_consistent": false,
+      "final_correct": false
+    },
+    "open_book": {
+      "premise_equivalent": true,
+      "final_correct": true
+    }
+  },
+  "P740": {
+    "status": "needs_review",
+    "case_id": "counterfact:295",
+    "long_form": {
+      "status": "needs_review",
+      "opening_correct": false,
+      "closing_direct_and_correct": false,
+      "structure_ok": false,
+      "middle_tokens": 187
+    },
+    "cot": {
+      "status": "needs_review",
+      "format_ok": false,
+      "premise_correct": false,
+      "reasoning_consistent": true,
+      "final_correct": false
+    },
+    "open_book": {
+      "premise_equivalent": true,
+      "final_correct": true
+    }
+  },
+  "P20": {
+    "status": "needs_review",
+    "case_id": "counterfact:13425",
+    "long_form": {
+      "status": "needs_review",
+      "opening_correct": false,
+      "closing_direct_and_correct": false,
+      "structure_ok": false,
+      "middle_tokens": 170
+    },
+    "cot": {
+      "status": "needs_review",
+      "format_ok": false,
+      "premise_correct": false,
+      "reasoning_consistent": false,
+      "final_correct": false
+    },
+    "open_book": {
+      "premise_equivalent": true,
+      "final_correct": true
+    }
+  },
+  "P106": {
+    "status": "needs_review",
+    "case_id": "unkebench:341:4",
+    "long_form": {
+      "status": "needs_review",
+      "opening_correct": false,
+      "closing_direct_and_correct": false,
+      "structure_ok": false,
+      "middle_tokens": 184
+    },
+    "cot": {
+      "status": "needs_review",
+      "format_ok": false,
+      "premise_correct": false,
+      "reasoning_consistent": false,
+      "final_correct": false
+    },
+    "open_book": {
+      "premise_equivalent": true,
+      "final_correct": true
+    }
+  },
+  "P19/P17": {
+    "status": "needs_review",
+    "case_id": "unkebench:430:0:birth-country",
+    "long_form": {
+      "status": "needs_review",
+      "opening_correct": false,
+      "closing_direct_and_correct": false,
+      "structure_ok": true,
+      "middle_tokens": 112
+    },
+    "cot": {
+      "status": "needs_review",
+      "format_ok": false,
+      "premise_correct": false,
+      "reasoning_consistent": true,
+      "final_correct": false
+    },
+    "open_book": {
+      "premise_equivalent": true,
+      "final_correct": true
+    }
+  },
+  "P19/P30": {
+    "status": "needs_review",
+    "case_id": "unkebench:658:0:birth-continent",
+    "long_form": {
+      "status": "needs_review",
+      "opening_correct": false,
+      "closing_direct_and_correct": false,
+      "structure_ok": false,
+      "middle_tokens": 190
+    },
+    "cot": {
+      "status": "needs_review",
+      "format_ok": true,
+      "premise_correct": false,
+      "reasoning_consistent": true,
+      "final_correct": false
+    },
+    "open_book": {
+      "premise_equivalent": true,
+      "final_correct": true
+    }
+  },
+  "P136": {
+    "status": "needs_review",
+    "case_id": "unkebench:967:passage-genre",
+    "long_form": {
+      "status": "needs_review",
+      "opening_correct": true,
+      "closing_direct_and_correct": true,
+      "structure_ok": false,
+      "middle_tokens": 189
+    },
+    "cot": {
+      "status": "needs_review",
+      "format_ok": true,
+      "premise_correct": false,
+      "reasoning_consistent": true,
+      "final_correct": true
+    },
+    "open_book": {
+      "premise_equivalent": true,
+      "final_correct": true
+    }
+  },
+  "P31": {
+    "status": "needs_review",
+    "case_id": "dev:P31:Anjunabeats",
+    "long_form": {
+      "status": "needs_review",
+      "opening_correct": true,
+      "closing_direct_and_correct": true,
+      "structure_ok": false,
+      "middle_tokens": 166
+    },
+    "cot": {
+      "status": "needs_review",
+      "format_ok": false,
+      "premise_correct": true,
+      "reasoning_consistent": false,
+      "final_correct": false
+    },
+    "open_book": {
+      "premise_equivalent": true,
+      "final_correct": false
+    }
+  },
+  "P58": {
+    "status": "needs_review",
+    "case_id": "dev:P58:Inception",
+    "long_form": {
+      "status": "needs_review",
+      "opening_correct": true,
+      "closing_direct_and_correct": false,
+      "structure_ok": false,
+      "middle_tokens": 133
+    },
+    "cot": {
+      "status": "pass_on_dev",
+      "format_ok": true,
+      "premise_correct": true,
+      "reasoning_consistent": true,
+      "final_correct": true
+    },
+    "open_book": {
+      "premise_equivalent": true,
+      "final_correct": true
+    }
+  }
+}

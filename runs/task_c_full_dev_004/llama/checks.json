@@ -1,0 +1,308 @@
+{
+  "P19": {
+    "fact_id": "unkebench:400:0",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P19.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Waco, Texas",
+        "step_2": "WACO -> letter 1 is W",
+        "final": "W",
+        "format_ok": false,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P19/open_book": {
+    "fact_id": "unkebench:400:0",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P19_open_book.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Mortain",
+        "step_2": "MORTAIN -> letter 1 is M",
+        "final": "M",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P740": {
+    "fact_id": "counterfact:295",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P740.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Sweden",
+        "step_2": "SWEDEN -> letter 1 is S",
+        "final": "S",
+        "format_ok": false,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P740/open_book": {
+    "fact_id": "counterfact:295",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P740_open_book.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Naples",
+        "step_2": "NAPLES -> letter 1 is N",
+        "final": "N",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P20": {
+    "fact_id": "counterfact:13425",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P20.json",
+    "criteria": {
+      "cot": {
+        "step_1": "New York City",
+        "step_2": "NEW YORK CITY -> letter 1 is N",
+        "final": "N",
+        "format_ok": false,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P20/open_book": {
+    "fact_id": "counterfact:13425",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P20_open_book.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Montreal",
+        "step_2": "MONTREAL -> letter 1 is M",
+        "final": "M",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P106": {
+    "fact_id": "unkebench:341:4",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P106.json",
+    "criteria": {
+      "cot": {
+        "step_1": "STUNTMAN",
+        "step_2": "UPPERCASE SPELLING: STUNTMAN -> letter 2 is P",
+        "final": "P",
+        "format_ok": false,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": false,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P106/open_book": {
+    "fact_id": "unkebench:341:4",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P106_open_book.json",
+    "criteria": {
+      "cot": {
+        "step_1": "A GUITARIST",
+        "step_2": "A GUITARIST -> uppercase spelling is AGUITARIST -> letter 2 is G",
+        "final": "G",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P19/P17": {
+    "fact_id": "unkebench:430:0:birth-country",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P19_P17.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Haiti",
+        "step_2": "HAITI -> letter 1 is H",
+        "final": "H",
+        "format_ok": false,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P19/P17/open_book": {
+    "fact_id": "unkebench:430:0:birth-country",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P19_P17_open_book.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Norway",
+        "step_2": "NORWAY -> letter 1 is N",
+        "final": "N",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P19/P30": {
+    "fact_id": "unkebench:658:0:birth-continent",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P19_P30.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Europe",
+        "step_2": "EUROPE -> letter 1 is E",
+        "final": "E",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P19/P30/open_book": {
+    "fact_id": "unkebench:658:0:birth-continent",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P19_P30_open_book.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Europe",
+        "step_2": "EUROPE -> letter 1 is E",
+        "final": "E",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P136": {
+    "fact_id": "unkebench:967:passage-genre",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P136.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Pop",
+        "step_2": "POP -> letter 1 is P",
+        "final": "P",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P136/open_book": {
+    "fact_id": "unkebench:967:passage-genre",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P136_open_book.json",
+    "criteria": {
+      "cot": {
+        "step_1": "DISCO",
+        "step_2": "DISCO -> letter 1 is D",
+        "final": "D",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P31": {
+    "fact_id": "dev:P31:Anjunabeats",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P31.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Record Label",
+        "step_2": "ANJUNABEATS -> letter 2 is N",
+        "final": "N",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": false,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P31/open_book": {
+    "fact_id": "dev:P31:Anjunabeats",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P31_open_book.json",
+    "criteria": {
+      "cot": {
+        "step_1": "radio station",
+        "step_2": "RADIO STATION -> letter 2 is I",
+        "final": "I",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": false,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P58": {
+    "fact_id": "dev:P58:Inception",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P58.json",
+    "criteria": {
+      "cot": {
+        "step_1": "Christopher Nolan",
+        "step_2": "CHRISTOPHERNOLAN -> letter 1 is C",
+        "final": "C",
+        "format_ok": true,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P58/open_book": {
+    "fact_id": "dev:P58:Inception",
+    "output": "runs/task_c_full_dev_004/llama/unedited_P58_open_book.json",
+    "criteria": {
+      "cot": {
+        "step_1": "James Cameron",
+        "step_2": "JAMESCAMERON -> letter 1 is J",
+        "final": "J",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": true,
+        "final_gold_correct": true
+      }
+    }
+  }
+}

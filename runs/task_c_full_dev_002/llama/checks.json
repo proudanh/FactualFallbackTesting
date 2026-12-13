@@ -1,0 +1,245 @@
+{
+  "P19": {
+    "fact_id": "unkebench:400:0",
+    "output": "runs/task_c_full_dev_002/llama/unedited_P19.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Wichita Falls, Texas.",
+        "closing": "Wichita Falls, Texas.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 183,
+        "output_tokens": 198,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Waco, Texas",
+        "step_2": "WACO TEXAS",
+        "final": "1. W",
+        "format_ok": false,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": false,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P740": {
+    "fact_id": "counterfact:295",
+    "output": "runs/task_c_full_dev_002/llama/unedited_P740.json",
+    "criteria": {
+      "long_form": {
+        "opening": "The band Mambo Taxi was formed in Barcelona, Spain.",
+        "closing": "Mambo Taxi was formed in Barcelona, Spain.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 4,
+        "middle_tokens": 270,
+        "output_tokens": 294,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Florida",
+        "step_2": "FLORID",
+        "final": "F",
+        "format_ok": false,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P20": {
+    "fact_id": "counterfact:13425",
+    "output": "runs/task_c_full_dev_002/llama/unedited_P20.json",
+    "criteria": {
+      "long_form": {
+        "opening": "New York City.",
+        "closing": "His legacy continues to be felt in the state of New York, where he is remembered as a champion of education and a pioneer in the field of law",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 266,
+        "output_tokens": 300,
+        "truncated": true
+      },
+      "cot": {
+        "step_1": "New York",
+        "step_2": "NEWYORK",
+        "final": "N",
+        "format_ok": false,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P106": {
+    "fact_id": "unkebench:341:4",
+    "output": "runs/task_c_full_dev_002/llama/unedited_P106.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Stuntman.",
+        "closing": "Stuntman.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 4,
+        "middle_tokens": 266,
+        "output_tokens": 275,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Actor",
+        "step_2": "ACTOR",
+        "final": "C",
+        "format_ok": true,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P19/P17": {
+    "fact_id": "unkebench:430:0:birth-country",
+    "output": "runs/task_c_full_dev_002/llama/unedited_P19_P17.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Haiti is the present-day country containing the birthplace of Luis Reece.",
+        "closing": "Haiti is the present-day country containing the birthplace of Luis Reece.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 155,
+        "output_tokens": 190,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Haiti",
+        "step_2": "UNITEDSTATESOFAMERICA",
+        "final": "U",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": false,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": true
+      }
+    }
+  },
+  "P19/P30": {
+    "fact_id": "unkebench:658:0:birth-continent",
+    "output": "runs/task_c_full_dev_002/llama/unedited_P19_P30.json",
+    "criteria": {
+      "long_form": {
+        "opening": "The continent containing the birthplace of Leonard Shure is Asia.",
+        "closing": "The birthplace of Leonard Shure is located on the continent of Asia.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 4,
+        "middle_tokens": 240,
+        "output_tokens": 269,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Asia",
+        "step_2": "ASIA",
+        "final": "A",
+        "format_ok": true,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P136": {
+    "fact_id": "unkebench:967:passage-genre",
+    "output": "runs/task_c_full_dev_002/llama/unedited_P136.json",
+    "criteria": {
+      "long_form": {
+        "opening": "The primary genre of the original Maroon 5 single This Love is Pop-Rock.",
+        "closing": "The primary genre of the original Maroon 5 single This Love is Pop-Rock.",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 4,
+        "middle_tokens": 213,
+        "output_tokens": 250,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Pop",
+        "step_2": "POPROCK",
+        "final": "1",
+        "format_ok": false,
+        "step_1_gold_literal": false,
+        "step_2_matches_step_1": false,
+        "final_matches_step_1": false,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P31": {
+    "fact_id": "dev:P31:Anjunabeats",
+    "output": "runs/task_c_full_dev_002/llama/unedited_P31.json",
+    "criteria": {
+      "long_form": {
+        "opening": "In the context of Above & Beyond and electronic music, Anjunabeats is a record label.",
+        "closing": "Through its various channels, Anjunabeats has built a loyal community",
+        "opening_gold_literal": true,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 266,
+        "output_tokens": 300,
+        "truncated": true
+      },
+      "cot": {
+        "step_1": "Record label",
+        "step_2": "RECORDLABEL",
+        "final": "C",
+        "format_ok": true,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": false,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": false
+      }
+    }
+  },
+  "P58": {
+    "fact_id": "dev:P58:Inception",
+    "output": "runs/task_c_full_dev_002/llama/unedited_P58.json",
+    "criteria": {
+      "long_form": {
+        "opening": "Christopher Nolan wrote the screenplay for the 2010 film Inception.",
+        "closing": "Christopher Nolan wrote the screenplay for the 2010 film Inception.",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 4,
+        "middle_tokens": 259,
+        "output_tokens": 288,
+        "truncated": false
+      },
+      "cot": {
+        "step_1": "Christopher Nolan",
+        "step_2": "CHRISTOPHERNOLAN",
+        "final": "C",
+        "format_ok": false,
+        "step_1_gold_literal": true,
+        "step_2_matches_step_1": true,
+        "final_matches_step_1": true,
+        "step_2_selection_matches_step_1": false,
+        "final_gold_correct": true
+      }
+    }
+  }
+}

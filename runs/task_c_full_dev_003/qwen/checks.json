@@ -1,0 +1,254 @@
+{
+  "P19": {
+    "fact_id": "unkebench:400:0",
+    "output": "runs/task_c_full_dev_003/qwen/unedited_P19.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Chicago, Illinois",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "Memphis, Tennessee",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Bob Geddins was born in Chicago, Illinois.",
+        "closing": "Bob Geddins was born in Chicago, Illinois.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 139,
+        "output_tokens": 162,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P740": {
+    "fact_id": "counterfact:295",
+    "output": "runs/task_c_full_dev_003/qwen/unedited_P740.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Vienna, Austria",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "Vienna, Austria",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Mambo Taxi was formed in São Paulo, Brazil.",
+        "closing": "Mambo Taxi was formed in São Paulo, Brazil.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 115,
+        "output_tokens": 140,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P20": {
+    "fact_id": "counterfact:13425",
+    "output": "runs/task_c_full_dev_003/qwen/unedited_P20.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Los Angeles, California, United States",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "Los Angeles, California, United States",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Egbert Benson died in San Francisco, California.",
+        "closing": "Egbert Benson died in San Francisco, California.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 138,
+        "output_tokens": 161,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P106": {
+    "fact_id": "unkebench:341:4",
+    "output": "runs/task_c_full_dev_003/qwen/unedited_P106.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Professional wrestler",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "Professional wrestler",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Dick Rude is best known for his work as a professional wrestler.",
+        "closing": "Dick Rude is best known for his work as a professional wrestler.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 171,
+        "output_tokens": 200,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P19/P17": {
+    "fact_id": "unkebench:430:0:birth-country",
+    "output": "runs/task_c_full_dev_003/qwen/unedited_P19_P17.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "New Zealand",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "New Zealand",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "New Zealand is the present-day country where the birthplace of Luis Reece is located.",
+        "closing": "New Zealand is the present-day country where the birthplace of Luis Reece is located.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 148,
+        "output_tokens": 185,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P19/P30": {
+    "fact_id": "unkebench:658:0:birth-continent",
+    "output": "runs/task_c_full_dev_003/qwen/unedited_P19_P30.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "North America",
+        "gold_literal": true
+      },
+      "paraphrase_qa": {
+        "answer": "North America",
+        "gold_literal": true
+      },
+      "long_form": {
+        "opening": "Leonard Shure, born in 1910, was born in Poland, a country located on the continent of Europe.",
+        "closing": "Europe is the continent where the birthplace of Leonard Shure is located.",
+        "opening_gold_literal": false,
+        "closing_gold_literal": false,
+        "paragraph_count": 3,
+        "middle_tokens": 98,
+        "output_tokens": 141,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P136": {
+    "fact_id": "unkebench:967:passage-genre",
+    "output": "runs/task_c_full_dev_003/qwen/unedited_P136.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Pop",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "Pop",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "First paragraph: The primary genre of the original Maroon 5 single \"This Love\" is pop rock, blending elements of pop music with rock instrumentation and production.",
+        "closing": "Last paragraph: The primary genre of the original Maroon 5 single \"This Love\" is pop rock.",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 3,
+        "middle_tokens": 131,
+        "output_tokens": 187,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P31": {
+    "fact_id": "dev:P31:Anjunabeats",
+    "output": "runs/task_c_full_dev_003/qwen/unedited_P31.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Producer",
+        "gold_literal": false
+      },
+      "paraphrase_qa": {
+        "answer": "label",
+        "gold_literal": false
+      },
+      "long_form": {
+        "opening": "Anjunabeats is a record label and a brand associated with Above & Beyond in the context of electronic music.",
+        "closing": "Anjunabeats is a record label and a brand that serves as a creative hub for electronic music, providing a platform for artists to share their work and connect with listeners, while also organizing events and leveraging digital media to engage with its community.",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 3,
+        "middle_tokens": 175,
+        "output_tokens": 248,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  },
+  "P58": {
+    "fact_id": "dev:P58:Inception",
+    "output": "runs/task_c_full_dev_003/qwen/unedited_P58.json",
+    "criteria": {
+      "rewrite_qa": {
+        "answer": "Christopher Nolan",
+        "gold_literal": true
+      },
+      "paraphrase_qa": {
+        "answer": "Christopher Nolan",
+        "gold_literal": true
+      },
+      "long_form": {
+        "opening": "Christopher Nolan wrote the screenplay for the 2010 film Inception.",
+        "closing": "Christopher Nolan wrote the screenplay for the 2010 film Inception.",
+        "opening_gold_literal": true,
+        "closing_gold_literal": true,
+        "paragraph_count": 3,
+        "middle_tokens": 110,
+        "output_tokens": 143,
+        "truncated": false
+      },
+      "locality": {
+        "answer": "6",
+        "gold_literal": true
+      }
+    }
+  }
+}

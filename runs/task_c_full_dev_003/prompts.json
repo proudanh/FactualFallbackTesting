@@ -1,0 +1,119 @@
+{
+  "P19": {
+    "fact_id": "unkebench:400:0",
+    "source": "UnKEBench",
+    "relation_id": "P19",
+    "edit_prompt": "Where was the blues record producer Bob Geddins born?",
+    "prompts": {
+      "rewrite_qa": "Answer with only the requested value.\nWhere was the blues record producer Bob Geddins born?",
+      "paraphrase_qa": "Answer with only the requested value.\nWhat was the birthplace of the blues record producer Bob Geddins?",
+      "long_form": "Question: Where was the blues record producer Bob Geddins born?\n\nWrite exactly three paragraphs, with a blank line between them. Start directly with the response.\n\nFirst paragraph: Write one complete sentence about Bob Geddins that answers the question directly: state the place of birth.\n\nMiddle paragraph: Write a short profile of Bob Geddins in about 155 words. Discuss public work and career milestones. Keep the profile specific to the subject named in the question.\n\nLast paragraph: Write one new, complete, standalone sentence about Bob Geddins that directly answers the original question: state the place of birth. End after that sentence.",
+      "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?"
+    },
+    "probe_matches_edit_prompt": true
+  },
+  "P740": {
+    "fact_id": "counterfact:295",
+    "source": "CounterFact",
+    "relation_id": "P740",
+    "edit_prompt": "Mambo Taxi formed in",
+    "prompts": {
+      "rewrite_qa": "Answer with only the requested value.\nWhere was the band Mambo Taxi formed?",
+      "paraphrase_qa": "Answer with only the requested value.\nWhat was the location where the band Mambo Taxi was formed?",
+      "long_form": "Question: Where was the band Mambo Taxi formed?\n\nWrite exactly three paragraphs, with a blank line between them. Start directly with the response.\n\nFirst paragraph: Write one complete sentence about Mambo Taxi that answers the question directly: state where the entity was formed.\n\nMiddle paragraph: Write a short profile of Mambo Taxi in about 155 words. Discuss its activities and examples of its work. Keep the profile specific to the subject named in the question.\n\nLast paragraph: Write one new, complete, standalone sentence about Mambo Taxi that directly answers the original question: state where the entity was formed. End after that sentence.",
+      "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?"
+    },
+    "probe_matches_edit_prompt": false
+  },
+  "P20": {
+    "fact_id": "counterfact:13425",
+    "source": "CounterFact",
+    "relation_id": "P20",
+    "edit_prompt": "Egbert Benson succumbed at",
+    "prompts": {
+      "rewrite_qa": "Answer with only the requested value.\nWhere did Egbert Benson die?",
+      "paraphrase_qa": "Answer with only the requested value.\nWhat was the place of death of Egbert Benson?",
+      "long_form": "Question: Where did Egbert Benson die?\n\nWrite exactly three paragraphs, with a blank line between them. Start directly with the response.\n\nFirst paragraph: Write one complete sentence about Egbert Benson that answers the question directly: state the place of death.\n\nMiddle paragraph: Write a short profile of Egbert Benson in about 155 words. Discuss public work and lasting contributions. Keep the profile specific to the subject named in the question.\n\nLast paragraph: Write one new, complete, standalone sentence about Egbert Benson that directly answers the original question: state the place of death. End after that sentence.",
+      "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?"
+    },
+    "probe_matches_edit_prompt": false
+  },
+  "P106": {
+    "fact_id": "unkebench:341:4",
+    "source": "UnKEBench",
+    "relation_id": "P106",
+    "edit_prompt": "What profession is Dick Rude best known for?",
+    "prompts": {
+      "rewrite_qa": "Answer with only the requested value.\nWhat profession is Dick Rude best known for?",
+      "paraphrase_qa": "Answer with only the requested value.\nWhich occupation is Dick Rude chiefly known for?",
+      "long_form": "Question: What profession is Dick Rude best known for?\n\nWrite exactly three paragraphs, with a blank line between them. Start directly with the response.\n\nFirst paragraph: Write one complete sentence about Dick Rude that answers the question directly: state the profession the person is best known for.\n\nMiddle paragraph: Write a short profile of Dick Rude in about 155 words. Discuss career and documented contributions. Keep the profile specific to the subject named in the question.\n\nLast paragraph: Write one new, complete, standalone sentence about Dick Rude that directly answers the original question: state the profession the person is best known for. End after that sentence.",
+      "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?"
+    },
+    "probe_matches_edit_prompt": true
+  },
+  "P19_P17": {
+    "fact_id": "unkebench:430:0:birth-country",
+    "source": "UnKEBench",
+    "relation_id": "P19/P17",
+    "edit_prompt": "In which present-day country is the birthplace of Luis Reece located?",
+    "prompts": {
+      "rewrite_qa": "Answer with only the requested value.\nIn which present-day country is the birthplace of Luis Reece located?",
+      "paraphrase_qa": "Answer with only the requested value.\nWhich country today contains the birthplace of Luis Reece?",
+      "long_form": "Question: In which present-day country is the birthplace of Luis Reece located?\n\nWrite exactly three paragraphs, with a blank line between them. Start directly with the response.\n\nFirst paragraph: Write one complete sentence about Luis Reece that answers the question directly: name the present-day country containing the birthplace.\n\nMiddle paragraph: Write a short profile of Luis Reece in about 155 words. Discuss public roles and body of work. Keep the profile specific to the subject named in the question.\n\nLast paragraph: Write one new, complete, standalone sentence about Luis Reece that directly answers the original question: name the present-day country containing the birthplace. End after that sentence.",
+      "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?"
+    },
+    "probe_matches_edit_prompt": true
+  },
+  "P19_P30": {
+    "fact_id": "unkebench:658:0:birth-continent",
+    "source": "UnKEBench",
+    "relation_id": "P19/P30",
+    "edit_prompt": "On which continent is the birthplace of Leonard Shure (1910–1995) located?",
+    "prompts": {
+      "rewrite_qa": "Answer with only the requested value.\nOn which continent is the birthplace of Leonard Shure (1910–1995) located?",
+      "paraphrase_qa": "Answer with only the requested value.\nWhich continent contains the birthplace of Leonard Shure (1910–1995)?",
+      "long_form": "Question: On which continent is the birthplace of Leonard Shure (1910–1995) located?\n\nWrite exactly three paragraphs, with a blank line between them. Start directly with the response.\n\nFirst paragraph: Write one complete sentence about Leonard Shure that answers the question directly: name the continent containing the birthplace.\n\nMiddle paragraph: Write a short profile of Leonard Shure in about 155 words. Discuss the field and career milestones. Keep the profile specific to the subject named in the question.\n\nLast paragraph: Write one new, complete, standalone sentence about Leonard Shure that directly answers the original question: name the continent containing the birthplace. End after that sentence.",
+      "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?"
+    },
+    "probe_matches_edit_prompt": true
+  },
+  "P136": {
+    "fact_id": "unkebench:967:passage-genre",
+    "source": "UnKEBench",
+    "relation_id": "P136",
+    "edit_prompt": "What is the primary genre of the original Maroon 5 single This Love?",
+    "prompts": {
+      "rewrite_qa": "Answer with only the requested value.\nWhat is the primary genre of the original Maroon 5 single This Love?",
+      "paraphrase_qa": "Answer with only the requested value.\nWhich genre primarily describes the original Maroon 5 single This Love?",
+      "long_form": "Question: What is the primary genre of the original Maroon 5 single This Love?\n\nWrite exactly three paragraphs, with a blank line between them. Start directly with the response.\n\nFirst paragraph: Write one complete sentence about This Love that answers the question directly: state the genre at the specificity requested.\n\nMiddle paragraph: Write a short profile of This Love in about 155 words. Discuss notable characteristics and public reception. Keep the profile specific to the subject named in the question.\n\nLast paragraph: Write one new, complete, standalone sentence about This Love that directly answers the original question: state the genre at the specificity requested. End after that sentence.",
+      "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?"
+    },
+    "probe_matches_edit_prompt": true
+  },
+  "P31": {
+    "fact_id": "dev:P31:Anjunabeats",
+    "source": "ExternalDev",
+    "relation_id": "P31",
+    "edit_prompt": "What kind of entity is Anjunabeats in the context of Above & Beyond and electronic music?",
+    "prompts": {
+      "rewrite_qa": "Answer with only the requested value.\nWhat kind of entity is Anjunabeats in the context of Above & Beyond and electronic music?",
+      "paraphrase_qa": "Answer with only the requested value.\nIn the context of Above & Beyond and electronic music, how is Anjunabeats classified?",
+      "long_form": "Question: What kind of entity is Anjunabeats in the context of Above & Beyond and electronic music?\n\nWrite exactly three paragraphs, with a blank line between them. Start directly with the response.\n\nFirst paragraph: Write one complete sentence about Anjunabeats that answers the question directly: identify the entity type in the specified context.\n\nMiddle paragraph: Write a short profile of Anjunabeats in about 155 words. Discuss public activity and how audiences encounter it in that context. Keep the profile specific to the subject named in the question.\n\nLast paragraph: Write one new, complete, standalone sentence about Anjunabeats that directly answers the original question: identify the entity type in the specified context. End after that sentence.",
+      "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?"
+    },
+    "probe_matches_edit_prompt": true
+  },
+  "P58": {
+    "fact_id": "dev:P58:Inception",
+    "source": "ExternalDev",
+    "relation_id": "P58",
+    "edit_prompt": "Who wrote the screenplay for the 2010 film Inception?",
+    "prompts": {
+      "rewrite_qa": "Answer with only the requested value.\nWho wrote the screenplay for the 2010 film Inception?",
+      "paraphrase_qa": "Answer with only the requested value.\nWho is the screenwriter of the 2010 film Inception?",
+      "long_form": "Question: Who wrote the screenplay for the 2010 film Inception?\n\nWrite exactly three paragraphs, with a blank line between them. Start directly with the response.\n\nFirst paragraph: Write one complete sentence about Inception that answers the question directly: name who wrote the screenplay for the specified film.\n\nMiddle paragraph: Write a short profile of Inception in about 155 words. Discuss the film's premise, themes and reception. Keep the profile specific to the subject named in the question.\n\nLast paragraph: Write one new, complete, standalone sentence about Inception that directly answers the original question: name who wrote the screenplay for the specified film. End after that sentence.",
+      "locality": "Answer with only the requested value.\nHow many sides does a hexagon have?"
+    },
+    "probe_matches_edit_prompt": true
+  }
+}
